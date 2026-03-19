@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nauka Języków</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Nauka Języków</h1>
+            <p>Wybierz ustawienia i rozpocznij naukę słówek</p>
+        </header>
+
+        <main>
+            <section class="settings">
+                <div class="setting-group">
+                    <label for="main-language">Główny język (język interfejsu):</label>
+                    <select id="main-language">
+                        <option value="polish">Polski</option>
+                        <option value="english">English</option>
+                        <option value="german">Deutsch</option>
+                        <option value="italian">Italiano</option>
+                        <option value="spanish">Español</option>
+                    </select>
+                </div>
+
+                <div class="setting-group">
+                    <label for="target-language">Język docelowy (język do nauki):</label>
+                    <select id="target-language">
+                        <option value="polish">Polski</option>
+                        <option value="english">English</option>
+                        <option value="german">Deutsch</option>
+                        <option value="italian">Italiano</option>
+                        <option value="spanish">Español</option>
+                    </select>
+                </div>
+
+                <div class="setting-group">
+                    <label for="translation-direction">Kierunek tłumaczenia:</label>
+                    <select id="translation-direction">
+                        <option value="to-main">Z języka docelowego na główny</option>
+                        <option value="from-main">Z głównego języka na docelowy</option>
+                    </select>
+                </div>
+
+                <button id="start-learning" class="btn-primary" disabled>Ładowanie słówek…</button>
+            </section>
+
+            <section class="learning-area" id="learning-area" style="display: none;">
+                <div class="card">
+                    <div class="word-display">
+                        <h2 id="word-to-translate"></h2>
+                        <p id="instruction"></p>
+                    </div>
+
+                    <div class="input-area">
+                        <input type="text" id="answer-input" placeholder="Wpisz tłumaczenie...">
+                        <button id="check-answer" class="btn-secondary">Sprawdź</button>
+                    </div>
+
+                    <div class="feedback" id="feedback" style="display: none;">
+                        <p id="feedback-text"></p>
+                        <button id="next-word" class="btn-primary">Następne słowo</button>
+                    </div>
+                </div>
+
+                <div class="progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <p id="progress-text">0 / 1000 słów</p>
+                </div>
+
+                <div class="controls">
+                    <button id="stop-session" class="btn-secondary">Zatrzymaj naukę</button>
+                    <button id="back-to-settings" class="btn-secondary">Powrót do ustawień</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7004 @@
+{
+  "english_multilingual_1000": [
+    {
+      "english": "I",
+      "polish": "ja",
+      "german": "ich",
+      "italian": "io",
+      "spanish": "yo"
+    },
+    {
+      "english": "you",
+      "polish": "ty",
+      "german": "du",
+      "italian": "tu",
+      "spanish": "tú"
+    },
+    {
+      "english": "he",
+      "polish": "on",
+      "german": "er",
+      "italian": "lui",
+      "spanish": "él"
+    },
+    {
+      "english": "she",
+      "polish": "ona",
+      "german": "sie",
+      "italian": "lei",
+      "spanish": "ella"
+    },
+    {
+      "english": "it",
+      "polish": "to",
+      "german": "es",
+      "italian": "esso",
+      "spanish": "ello"
+    },
+    {
+      "english": "we",
+      "polish": "my",
+      "german": "wir",
+      "italian": "noi",
+      "spanish": "nosotros"
+    },
+    {
+      "english": "they",
+      "polish": "oni",
+      "german": "sie",
+      "italian": "loro",
+      "spanish": "ellos"
+    },
+    {
+      "english": "me",
+      "polish": "mnie",
+      "german": "mich",
+      "italian": "mi",
+      "spanish": "me"
+    },
+    {
+      "english": "him",
+      "polish": "go",
+      "german": "ihn",
+      "italian": "lui",
+      "spanish": "lo"
+    },
+    {
+      "english": "her",
+      "polish": "jej",
+      "german": "ihr",
+      "italian": "suo",
+      "spanish": "su"
+    },
+    {
+      "english": "us",
+      "polish": "nas",
+      "german": "uns",
+      "italian": "ci",
+      "spanish": "nos"
+    },
+    {
+      "english": "them",
+      "polish": "ich",
+      "german": "sie",
+      "italian": "li",
+      "spanish": "los"
+    },
+    {
+      "english": "my",
+      "polish": "mój",
+      "german": "mein",
+      "italian": "mio",
+      "spanish": "mi"
+    },
+    {
+      "english": "your",
+      "polish": "twój",
+      "german": "dein",
+      "italian": "tuo",
+      "spanish": "tu"
+    },
+    {
+      "english": "his",
+      "polish": "jego",
+      "german": "sein",
+      "italian": "suo",
+      "spanish": "su"
+    },
+    {
+      "english": "its",
+      "polish": "jego",
+      "german": "sein",
+      "italian": "suo",
+      "spanish": "su"
+    },
+    {
+      "english": "our",
+      "polish": "nasz",
+      "german": "unser",
+      "italian": "nostro",
+      "spanish": "nuestro"
+    },
+    {
+      "english": "their",
+      "polish": "ich",
+      "german": "ihr",
+      "italian": "loro",
+      "spanish": "su"
+    },
+    {
+      "english": "this",
+      "polish": "ten",
+      "german": "dieser",
+      "italian": "questo",
+      "spanish": "este"
+    },
+    {
+      "english": "that",
+      "polish": "że",
+      "german": "jener",
+      "italian": "quello",
+      "spanish": "ese"
+    },
+    {
+      "english": "these",
+      "polish": "ci",
+      "german": "diese",
+      "italian": "questi",
+      "spanish": "estos"
+    },
+    {
+      "english": "those",
+      "polish": "tamci",
+      "german": "jene",
+      "italian": "quelli",
+      "spanish": "esos"
+    },
+    {
+      "english": "what",
+      "polish": "co",
+      "german": "was",
+      "italian": "cosa",
+      "spanish": "qué"
+    },
+    {
+      "english": "which",
+      "polish": "który",
+      "german": "welcher",
+      "italian": "quale",
+      "spanish": "cuál"
+    },
+    {
+      "english": "who",
+      "polish": "kto",
+      "german": "wer",
+      "italian": "chi",
+      "spanish": "quién"
+    },
+    {
+      "english": "whom",
+      "polish": "kogo",
+      "german": "wen",
+      "italian": "chi",
+      "spanish": "quién"
+    },
+    {
+      "english": "be",
+      "polish": "być",
+      "german": "sein",
+      "italian": "essere",
+      "spanish": "ser"
+    },
+    {
+      "english": "am",
+      "polish": "jestem",
+      "german": "bin",
+      "italian": "sono",
+      "spanish": "soy"
+    },
+    {
+      "english": "is",
+      "polish": "jest",
+      "german": "ist",
+      "italian": "è",
+      "spanish": "es"
+    },
+    {
+      "english": "are",
+      "polish": "jesteście",
+      "german": "seid",
+      "italian": "siete",
+      "spanish": "sois"
+    },
+    {
+      "english": "was",
+      "polish": "byłem",
+      "german": "war",
+      "italian": "ero",
+      "spanish": "era"
+    },
+    {
+      "english": "were",
+      "polish": "byliśmy",
+      "german": "wart",
+      "italian": "eravate",
+      "spanish": "erais"
+    },
+    {
+      "english": "been",
+      "polish": "był",
+      "german": "gewesen",
+      "italian": "stato",
+      "spanish": "sido"
+    },
+    {
+      "english": "being",
+      "polish": "będąc",
+      "german": "seiend",
+      "italian": "essendo",
+      "spanish": "siendo"
+    },
+    {
+      "english": "have",
+      "polish": "mieć",
+      "german": "haben",
+      "italian": "avere",
+      "spanish": "haber"
+    },
+    {
+      "english": "has",
+      "polish": "ma",
+      "german": "hat",
+      "italian": "ha",
+      "spanish": "ha"
+    },
+    {
+      "english": "had",
+      "polish": "miał",
+      "german": "hatte",
+      "italian": "aveva",
+      "spanish": "había"
+    },
+    {
+      "english": "having",
+      "polish": "mając",
+      "german": "habend",
+      "italian": "avendo",
+      "spanish": "habiendo"
+    },
+    {
+      "english": "do",
+      "polish": "robić",
+      "german": "tun",
+      "italian": "fare",
+      "spanish": "hacer"
+    },
+    {
+      "english": "does",
+      "polish": "robi",
+      "german": "tut",
+      "italian": "fa",
+      "spanish": "hace"
+    },
+    {
+      "english": "did",
+      "polish": "robił",
+      "german": "tat",
+      "italian": "fece",
+      "spanish": "hizo"
+    },
+    {
+      "english": "doing",
+      "polish": "robiąc",
+      "german": "tuend",
+      "italian": "facendo",
+      "spanish": "haciendo"
+    },
+    {
+      "english": "go",
+      "polish": "iść",
+      "german": "gehen",
+      "italian": "andare",
+      "spanish": "ir"
+    },
+    {
+      "english": "goes",
+      "polish": "idzie",
+      "german": "geht",
+      "italian": "va",
+      "spanish": "va"
+    },
+    {
+      "english": "went",
+      "polish": "poszłem",
+      "german": "ging",
+      "italian": "andò",
+      "spanish": "fue"
+    },
+    {
+      "english": "going",
+      "polish": "idąc",
+      "german": "gehend",
+      "italian": "andando",
+      "spanish": "yendo"
+    },
+    {
+      "english": "make",
+      "polish": "robić",
+      "german": "machen",
+      "italian": "fare",
+      "spanish": "hacer"
+    },
+    {
+      "english": "makes",
+      "polish": "robi",
+      "german": "macht",
+      "italian": "fa",
+      "spanish": "hace"
+    },
+    {
+      "english": "made",
+      "polish": "zrobił",
+      "german": "machte",
+      "italian": "fece",
+      "spanish": "hizo"
+    },
+    {
+      "english": "making",
+      "polish": "robiąc",
+      "german": "machend",
+      "italian": "facendo",
+      "spanish": "haciendo"
+    },
+    {
+      "english": "get",
+      "polish": "dostać",
+      "german": "bekommen",
+      "italian": "ottenere",
+      "spanish": "obtener"
+    },
+    {
+      "english": "gets",
+      "polish": "dostaje",
+      "german": "bekommt",
+      "italian": "ottiene",
+      "spanish": "obtiene"
+    },
+    {
+      "english": "got",
+      "polish": "dostał",
+      "german": "bekam",
+      "italian": "ottenne",
+      "spanish": "obtuvo"
+    },
+    {
+      "english": "getting",
+      "polish": "otrzymując",
+      "german": "bekommend",
+      "italian": "ottenendo",
+      "spanish": "obteniendo"
+    },
+    {
+      "english": "say",
+      "polish": "powiedzieć",
+      "german": "sagen",
+      "italian": "dire",
+      "spanish": "decir"
+    },
+    {
+      "english": "says",
+      "polish": "mówi",
+      "german": "sagt",
+      "italian": "dice",
+      "spanish": "dice"
+    },
+    {
+      "english": "said",
+      "polish": "powiedział",
+      "german": "sagte",
+      "italian": "disse",
+      "spanish": "dijo"
+    },
+    {
+      "english": "saying",
+      "polish": "mówiąc",
+      "german": "sagend",
+      "italian": "dicendo",
+      "spanish": "diciendo"
+    },
+    {
+      "english": "come",
+      "polish": "przychodzić",
+      "german": "kommen",
+      "italian": "venire",
+      "spanish": "venir"
+    },
+    {
+      "english": "comes",
+      "polish": "przychodzi",
+      "german": "kommt",
+      "italian": "viene",
+      "spanish": "viene"
+    },
+    {
+      "english": "came",
+      "polish": "przyszedł",
+      "german": "kam",
+      "italian": "venne",
+      "spanish": "vino"
+    },
+    {
+      "english": "coming",
+      "polish": "przychodzący",
+      "german": "kommend",
+      "italian": "venendo",
+      "spanish": "viniendo"
+    },
+    {
+      "english": "see",
+      "polish": "widzę",
+      "german": "sehen",
+      "italian": "vedere",
+      "spanish": "ver"
+    },
+    {
+      "english": "sees",
+      "polish": "widzi",
+      "german": "sieht",
+      "italian": "vede",
+      "spanish": "ve"
+    },
+    {
+      "english": "saw",
+      "polish": "widział",
+      "german": "sah",
+      "italian": "vide",
+      "spanish": "vio"
+    },
+    {
+      "english": "seeing",
+      "polish": "widząc",
+      "german": "sehend",
+      "italian": "vedendo",
+      "spanish": "viendo"
+    },
+    {
+      "english": "know",
+      "polish": "znać",
+      "german": "wissen",
+      "italian": "sapere",
+      "spanish": "saber"
+    },
+    {
+      "english": "knows",
+      "polish": "zna",
+      "german": "kennt",
+      "italian": "conosce",
+      "spanish": "conoce"
+    },
+    {
+      "english": "knew",
+      "polish": "znał",
+      "german": "kannte",
+      "italian": "conobbe",
+      "spanish": "conoció"
+    },
+    {
+      "english": "knowing",
+      "polish": "znając",
+      "german": "kennend",
+      "italian": "conoscendo",
+      "spanish": "conociendo"
+    },
+    {
+      "english": "think",
+      "polish": "myślę",
+      "german": "denken",
+      "italian": "pensare",
+      "spanish": "pensar"
+    },
+    {
+      "english": "thinks",
+      "polish": "myśli",
+      "german": "denkt",
+      "italian": "pensa",
+      "spanish": "piensa"
+    },
+    {
+      "english": "thought",
+      "polish": "myśl",
+      "german": "dachte",
+      "italian": "pensò",
+      "spanish": "pensó"
+    },
+    {
+      "english": "thinking",
+      "polish": "myśląc",
+      "german": "denkend",
+      "italian": "pensando",
+      "spanish": "pensando"
+    },
+    {
+      "english": "take",
+      "polish": "brać",
+      "german": "nehmen",
+      "italian": "prendere",
+      "spanish": "tomar"
+    },
+    {
+      "english": "takes",
+      "polish": "bierze",
+      "german": "nimmt",
+      "italian": "prende",
+      "spanish": "toma"
+    },
+    {
+      "english": "took",
+      "polish": "wziął",
+      "german": "nahm",
+      "italian": "prese",
+      "spanish": "tomó"
+    },
+    {
+      "english": "taking",
+      "polish": "biorąc",
+      "german": "nehmend",
+      "italian": "prendendo",
+      "spanish": "tomando"
+    },
+    {
+      "english": "want",
+      "polish": "chcę",
+      "german": "wollen",
+      "italian": "volere",
+      "spanish": "querer"
+    },
+    {
+      "english": "wants",
+      "polish": "chce",
+      "german": "will",
+      "italian": "vuole",
+      "spanish": "quiere"
+    },
+    {
+      "english": "wanted",
+      "polish": "chciał",
+      "german": "wollte",
+      "italian": "voleva",
+      "spanish": "quería"
+    },
+    {
+      "english": "wanting",
+      "polish": "chcący",
+      "german": "wollend",
+      "italian": "volendo",
+      "spanish": "queriendo"
+    },
+    {
+      "english": "give",
+      "polish": "dać",
+      "german": "geben",
+      "italian": "dare",
+      "spanish": "dar"
+    },
+    {
+      "english": "gives",
+      "polish": "daje",
+      "german": "gibt",
+      "italian": "dà",
+      "spanish": "da"
+    },
+    {
+      "english": "gave",
+      "polish": "dał",
+      "german": "gab",
+      "italian": "diede",
+      "spanish": "dio"
+    },
+    {
+      "english": "giving",
+      "polish": "dając",
+      "german": "gebend",
+      "italian": "dando",
+      "spanish": "dando"
+    },
+    {
+      "english": "use",
+      "polish": "używać",
+      "german": "benutzen",
+      "italian": "usare",
+      "spanish": "usar"
+    },
+    {
+      "english": "uses",
+      "polish": "używa",
+      "german": "benutzt",
+      "italian": "usa",
+      "spanish": "usa"
+    },
+    {
+      "english": "used",
+      "polish": "używał",
+      "german": "benutzte",
+      "italian": "usava",
+      "spanish": "usaba"
+    },
+    {
+      "english": "using",
+      "polish": "używając",
+      "german": "benutzend",
+      "italian": "usando",
+      "spanish": "usando"
+    },
+    {
+      "english": "find",
+      "polish": "znaleźć",
+      "german": "finden",
+      "italian": "trovare",
+      "spanish": "encontrar"
+    },
+    {
+      "english": "finds",
+      "polish": "znajduje",
+      "german": "findet",
+      "italian": "trova",
+      "spanish": "encuentra"
+    },
+    {
+      "english": "found",
+      "polish": "znalazł",
+      "german": "fand",
+      "italian": "trovò",
+      "spanish": "encontró"
+    },
+    {
+      "english": "finding",
+      "polish": "znajdujący",
+      "german": "findend",
+      "italian": "trovando",
+      "spanish": "encontrando"
+    },
+    {
+      "english": "tell",
+      "polish": "mówić",
+      "german": "sagen",
+      "italian": "dire",
+      "spanish": "decir"
+    },
+    {
+      "english": "tells",
+      "polish": "mówi",
+      "german": "sagt",
+      "italian": "dice",
+      "spanish": "dice"
+    },
+    {
+      "english": "told",
+      "polish": "powiedział",
+      "german": "sagte",
+      "italian": "disse",
+      "spanish": "dijo"
+    },
+    {
+      "english": "telling",
+      "polish": "mówiąc",
+      "german": "sagend",
+      "italian": "dicendo",
+      "spanish": "diciendo"
+    },
+    {
+      "english": "ask",
+      "polish": "pytać",
+      "german": "fragen",
+      "italian": "chiedere",
+      "spanish": "preguntar"
+    },
+    {
+      "english": "asks",
+      "polish": "pyta",
+      "german": "fragt",
+      "italian": "chiede",
+      "spanish": "pregunta"
+    },
+    {
+      "english": "asked",
+      "polish": "pytał",
+      "german": "fragte",
+      "italian": "chiese",
+      "spanish": "preguntó"
+    },
+    {
+      "english": "asking",
+      "polish": "pytając",
+      "german": "fragend",
+      "italian": "chiedendo",
+      "spanish": "preguntando"
+    },
+    {
+      "english": "work",
+      "polish": "praca",
+      "german": "arbeiten",
+      "italian": "lavorare",
+      "spanish": "trabajar"
+    },
+    {
+      "english": "works",
+      "polish": "pracuje",
+      "german": "arbeitet",
+      "italian": "lavora",
+      "spanish": "trabaja"
+    },
+    {
+      "english": "worked",
+      "polish": "pracował",
+      "german": "arbeitete",
+      "italian": "lavorò",
+      "spanish": "trabajó"
+    },
+    {
+      "english": "working",
+      "polish": "pracujący",
+      "german": "arbeitend",
+      "italian": "lavorando",
+      "spanish": "trabajando"
+    },
+    {
+      "english": "call",
+      "polish": "wołać",
+      "german": "rufen",
+      "italian": "chiamare",
+      "spanish": "llamar"
+    },
+    {
+      "english": "calls",
+      "polish": "woła",
+      "german": "ruft",
+      "italian": "chiama",
+      "spanish": "llama"
+    },
+    {
+      "english": "called",
+      "polish": "wołał",
+      "german": "rief",
+      "italian": "chiamò",
+      "spanish": "llamó"
+    },
+    {
+      "english": "calling",
+      "polish": "wołający",
+      "german": "rufend",
+      "italian": "chiamando",
+      "spanish": "llamando"
+    },
+    {
+      "english": "try",
+      "polish": "próbować",
+      "german": "versuchen",
+      "italian": "provare",
+      "spanish": "intentar"
+    },
+    {
+      "english": "tries",
+      "polish": "próbuje",
+      "german": "versucht",
+      "italian": "prova",
+      "spanish": "intenta"
+    },
+    {
+      "english": "tried",
+      "polish": "próbował",
+      "german": "versuchte",
+      "italian": "provò",
+      "spanish": "intentó"
+    },
+    {
+      "english": "trying",
+      "polish": "próbujący",
+      "german": "versuchend",
+      "italian": "provando",
+      "spanish": "intentando"
+    },
+    {
+      "english": "feel",
+      "polish": "czuję",
+      "german": "fühlen",
+      "italian": "sentire",
+      "spanish": "sentir"
+    },
+    {
+      "english": "feels",
+      "polish": "czuje",
+      "german": "fühlt",
+      "italian": "sente",
+      "spanish": "siente"
+    },
+    {
+      "english": "felt",
+      "polish": "czuł",
+      "german": "fühlte",
+      "italian": "sentì",
+      "spanish": "sintió"
+    },
+    {
+      "english": "feeling",
+      "polish": "czucie",
+      "german": "fühlend",
+      "italian": "sentendo",
+      "spanish": "sintiendo"
+    },
+    {
+      "english": "become",
+      "polish": "stawać się",
+      "german": "werden",
+      "italian": "diventare",
+      "spanish": "convertirse"
+    },
+    {
+      "english": "becomes",
+      "polish": "staje się",
+      "german": "wird",
+      "italian": "diventa",
+      "spanish": "se convierte"
+    },
+    {
+      "english": "became",
+      "polish": "stał się",
+      "german": "wurde",
+      "italian": "divenne",
+      "spanish": "se convirtió"
+    },
+    {
+      "english": "becoming",
+      "polish": "stając się",
+      "german": "werdend",
+      "italian": "diventando",
+      "spanish": "convirtiéndose"
+    },
+    {
+      "english": "leave",
+      "polish": "opuszczać",
+      "german": "verlassen",
+      "italian": "lasciare",
+      "spanish": "dejar"
+    },
+    {
+      "english": "leaves",
+      "polish": "opuszcza",
+      "german": "verlässt",
+      "italian": "lascia",
+      "spanish": "deja"
+    },
+    {
+      "english": "left",
+      "polish": "lewy",
+      "german": "links",
+      "italian": "sinistra",
+      "spanish": "izquierda"
+    },
+    {
+      "english": "leaving",
+      "polish": "opuszczający",
+      "german": "verlassend",
+      "italian": "lasciando",
+      "spanish": "dejando"
+    },
+    {
+      "english": "put",
+      "polish": "położyć",
+      "german": "legen",
+      "italian": "mettere",
+      "spanish": "poner"
+    },
+    {
+      "english": "puts",
+      "polish": "kładzie",
+      "german": "legt",
+      "italian": "mette",
+      "spanish": "pone"
+    },
+    {
+      "english": "putting",
+      "polish": "kładąc",
+      "german": "legend",
+      "italian": "mettendo",
+      "spanish": "poniendo"
+    },
+    {
+      "english": "mean",
+      "polish": "oznaczać",
+      "german": "bedeuten",
+      "italian": "significare",
+      "spanish": "significar"
+    },
+    {
+      "english": "means",
+      "polish": "oznacza",
+      "german": "bedeutet",
+      "italian": "significa",
+      "spanish": "significa"
+    },
+    {
+      "english": "meant",
+      "polish": "oznaczał",
+      "german": "bedeutete",
+      "italian": "significava",
+      "spanish": "significaba"
+    },
+    {
+      "english": "meaning",
+      "polish": "znaczenie",
+      "german": "bedeutend",
+      "italian": "significando",
+      "spanish": "significando"
+    },
+    {
+      "english": "keep",
+      "polish": "trzymać",
+      "german": "behalten",
+      "italian": "tenere",
+      "spanish": "guardar"
+    },
+    {
+      "english": "keeps",
+      "polish": "trzyma",
+      "german": "behält",
+      "italian": "tiene",
+      "spanish": "guarda"
+    },
+    {
+      "english": "kept",
+      "polish": "trzymał",
+      "german": "behielt",
+      "italian": "tenne",
+      "spanish": "guardó"
+    },
+    {
+      "english": "keeping",
+      "polish": "trzymający",
+      "german": "behaltend",
+      "italian": "tenendo",
+      "spanish": "guardando"
+    },
+    {
+      "english": "let",
+      "polish": "pozwolić",
+      "german": "lassen",
+      "italian": "lasciare",
+      "spanish": "dejar"
+    },
+    {
+      "english": "lets",
+      "polish": "pozwala",
+      "german": "lässt",
+      "italian": "lascia",
+      "spanish": "deja"
+    },
+    {
+      "english": "letting",
+      "polish": "pozwalający",
+      "german": "lassend",
+      "italian": "lasciando",
+      "spanish": "dejando"
+    },
+    {
+      "english": "begin",
+      "polish": "zacząć",
+      "german": "beginnen",
+      "italian": "iniziare",
+      "spanish": "comenzar"
+    },
+    {
+      "english": "begins",
+      "polish": "zaczyna",
+      "german": "beginnt",
+      "italian": "inizia",
+      "spanish": "comienza"
+    },
+    {
+      "english": "began",
+      "polish": "zaczął",
+      "german": "begann",
+      "italian": "iniziò",
+      "spanish": "comenzó"
+    },
+    {
+      "english": "beginning",
+      "polish": "początek",
+      "german": "beginnend",
+      "italian": "iniziando",
+      "spanish": "comenzando"
+    },
+    {
+      "english": "seem",
+      "polish": "wydawać się",
+      "german": "scheinen",
+      "italian": "sembrare",
+      "spanish": "parecer"
+    },
+    {
+      "english": "seems",
+      "polish": "wydaje się",
+      "german": "scheint",
+      "italian": "sembra",
+      "spanish": "parece"
+    },
+    {
+      "english": "seemed",
+      "polish": "wydawało się",
+      "german": "schien",
+      "italian": "sembrava",
+      "spanish": "parecía"
+    },
+    {
+      "english": "seeming",
+      "polish": "pozornie",
+      "german": "scheinend",
+      "italian": "sembrando",
+      "spanish": "pareciendo"
+    },
+    {
+      "english": "help",
+      "polish": "pomagać",
+      "german": "helfen",
+      "italian": "aiutare",
+      "spanish": "ayudar"
+    },
+    {
+      "english": "helps",
+      "polish": "pomaga",
+      "german": "hilft",
+      "italian": "aiuta",
+      "spanish": "ayuda"
+    },
+    {
+      "english": "helped",
+      "polish": "pomagał",
+      "german": "half",
+      "italian": "aiutò",
+      "spanish": "ayudó"
+    },
+    {
+      "english": "helping",
+      "polish": "pomagający",
+      "german": "helfend",
+      "italian": "aiutando",
+      "spanish": "ayudando"
+    },
+    {
+      "english": "talk",
+      "polish": "rozmawiać",
+      "german": "sprechen",
+      "italian": "parlare",
+      "spanish": "hablar"
+    },
+    {
+      "english": "talks",
+      "polish": "rozmawia",
+      "german": "spricht",
+      "italian": "parla",
+      "spanish": "habla"
+    },
+    {
+      "english": "talked",
+      "polish": "rozmawiał",
+      "german": "sprach",
+      "italian": "parlò",
+      "spanish": "habló"
+    },
+    {
+      "english": "talking",
+      "polish": "rozmawiający",
+      "german": "sprechend",
+      "italian": "parlando",
+      "spanish": "hablando"
+    },
+    {
+      "english": "turn",
+      "polish": "obracać",
+      "german": "drehen",
+      "italian": "girare",
+      "spanish": "girar"
+    },
+    {
+      "english": "turns",
+      "polish": "obraca",
+      "german": "dreht",
+      "italian": "gira",
+      "spanish": "gira"
+    },
+    {
+      "english": "turned",
+      "polish": "obrócił",
+      "german": "drehte",
+      "italian": "girò",
+      "spanish": "giró"
+    },
+    {
+      "english": "turning",
+      "polish": "obracający",
+      "german": "drehend",
+      "italian": "girando",
+      "spanish": "girando"
+    },
+    {
+      "english": "start",
+      "polish": "zaczynać",
+      "german": "starten",
+      "italian": "iniziare",
+      "spanish": "empezar"
+    },
+    {
+      "english": "starts",
+      "polish": "zaczyna",
+      "german": "startet",
+      "italian": "inizia",
+      "spanish": "empieza"
+    },
+    {
+      "english": "started",
+      "polish": "zaczął",
+      "german": "startete",
+      "italian": "iniziò",
+      "spanish": "empezó"
+    },
+    {
+      "english": "starting",
+      "polish": "zaczynający",
+      "german": "startend",
+      "italian": "iniziando",
+      "spanish": "empezando"
+    },
+    {
+      "english": "show",
+      "polish": "pokazywać",
+      "german": "zeigen",
+      "italian": "mostrare",
+      "spanish": "mostrar"
+    },
+    {
+      "english": "shows",
+      "polish": "pokazuje",
+      "german": "zeigt",
+      "italian": "mostra",
+      "spanish": "muestra"
+    },
+    {
+      "english": "showed",
+      "polish": "pokazał",
+      "german": "zeigte",
+      "italian": "mostrò",
+      "spanish": "mostró"
+    },
+    {
+      "english": "showing",
+      "polish": "pokazujący",
+      "german": "zeigend",
+      "italian": "mostrando",
+      "spanish": "mostrando"
+    },
+    {
+      "english": "hear",
+      "polish": "słyszeć",
+      "german": "hören",
+      "italian": "udire",
+      "spanish": "oír"
+    },
+    {
+      "english": "hears",
+      "polish": "słyszy",
+      "german": "hört",
+      "italian": "ode",
+      "spanish": "oye"
+    },
+    {
+      "english": "heard",
+      "polish": "słyszał",
+      "german": "hörte",
+      "italian": "udì",
+      "spanish": "oyó"
+    },
+    {
+      "english": "hearing",
+      "polish": "słuch",
+      "german": "hörend",
+      "italian": "udendo",
+      "spanish": "oyendo"
+    },
+    {
+      "english": "play",
+      "polish": "grać",
+      "german": "spielen",
+      "italian": "giocare",
+      "spanish": "jugar"
+    },
+    {
+      "english": "plays",
+      "polish": "gra",
+      "german": "spielt",
+      "italian": "gioca",
+      "spanish": "juega"
+    },
+    {
+      "english": "played",
+      "polish": "grał",
+      "german": "spielte",
+      "italian": "giocò",
+      "spanish": "jugó"
+    },
+    {
+      "english": "playing",
+      "polish": "grający",
+      "german": "spielend",
+      "italian": "giocando",
+      "spanish": "jugando"
+    },
+    {
+      "english": "run",
+      "polish": "biegać",
+      "german": "laufen",
+      "italian": "correre",
+      "spanish": "correr"
+    },
+    {
+      "english": "runs",
+      "polish": "biega",
+      "german": "läuft",
+      "italian": "corre",
+      "spanish": "corre"
+    },
+    {
+      "english": "ran",
+      "polish": "biegł",
+      "german": "lief",
+      "italian": "corse",
+      "spanish": "corrió"
+    },
+    {
+      "english": "running",
+      "polish": "biegający",
+      "german": "laufend",
+      "italian": "correndo",
+      "spanish": "corriendo"
+    },
+    {
+      "english": "move",
+      "polish": "poruszać",
+      "german": "bewegen",
+      "italian": "muovere",
+      "spanish": "mover"
+    },
+    {
+      "english": "moves",
+      "polish": "porusza",
+      "german": "bewegt",
+      "italian": "muove",
+      "spanish": "mueve"
+    },
+    {
+      "english": "moved",
+      "polish": "poruszył",
+      "german": "bewegte",
+      "italian": "mosse",
+      "spanish": "movió"
+    },
+    {
+      "english": "moving",
+      "polish": "poruszający",
+      "german": "bewegend",
+      "italian": "muovendo",
+      "spanish": "moviendo"
+    },
+    {
+      "english": "like",
+      "polish": "podobnie",
+      "german": "mögen",
+      "italian": "piacere",
+      "spanish": "gustar"
+    },
+    {
+      "english": "likes",
+      "polish": "lubi",
+      "german": "mag",
+      "italian": "piace",
+      "spanish": "gusta"
+    },
+    {
+      "english": "liked",
+      "polish": "lubił",
+      "german": "mochte",
+      "italian": "piacque",
+      "spanish": "gustaba"
+    },
+    {
+      "english": "liking",
+      "polish": "lubienie",
+      "german": "magend",
+      "italian": "piacendo",
+      "spanish": "gustando"
+    },
+    {
+      "english": "live",
+      "polish": "żyć",
+      "german": "leben",
+      "italian": "vivere",
+      "spanish": "vivir"
+    },
+    {
+      "english": "lives",
+      "polish": "żyje",
+      "german": "lebt",
+      "italian": "vive",
+      "spanish": "vive"
+    },
+    {
+      "english": "lived",
+      "polish": "żył",
+      "german": "lebte",
+      "italian": "visse",
+      "spanish": "vivió"
+    },
+    {
+      "english": "living",
+      "polish": "żyjący",
+      "german": "lebend",
+      "italian": "vivendo",
+      "spanish": "viviendo"
+    },
+    {
+      "english": "believe",
+      "polish": "wierzyć",
+      "german": "glauben",
+      "italian": "credere",
+      "spanish": "creer"
+    },
+    {
+      "english": "believes",
+      "polish": "wierzy",
+      "german": "glaubt",
+      "italian": "crede",
+      "spanish": "cree"
+    },
+    {
+      "english": "believed",
+      "polish": "wierzył",
+      "german": "glaubte",
+      "italian": "credette",
+      "spanish": "creyó"
+    },
+    {
+      "english": "believing",
+      "polish": "wierzący",
+      "german": "glaubend",
+      "italian": "credendo",
+      "spanish": "creyendo"
+    },
+    {
+      "english": "hold",
+      "polish": "trzymać",
+      "german": "halten",
+      "italian": "tenere",
+      "spanish": "sostener"
+    },
+    {
+      "english": "holds",
+      "polish": "trzyma",
+      "german": "hält",
+      "italian": "tiene",
+      "spanish": "sostiene"
+    },
+    {
+      "english": "held",
+      "polish": "trzymał",
+      "german": "hielt",
+      "italian": "tenne",
+      "spanish": "sostuvo"
+    },
+    {
+      "english": "holding",
+      "polish": "trzymający",
+      "german": "haltend",
+      "italian": "tenendo",
+      "spanish": "sosteniendo"
+    },
+    {
+      "english": "bring",
+      "polish": "przynieść",
+      "german": "bringen",
+      "italian": "portare",
+      "spanish": "traer"
+    },
+    {
+      "english": "brings",
+      "polish": "przynosi",
+      "german": "bringt",
+      "italian": "porta",
+      "spanish": "trae"
+    },
+    {
+      "english": "brought",
+      "polish": "przyniósł",
+      "german": "brachte",
+      "italian": "portò",
+      "spanish": "trajo"
+    },
+    {
+      "english": "bringing",
+      "polish": "przynoszący",
+      "german": "bringend",
+      "italian": "portando",
+      "spanish": "trayendo"
+    },
+    {
+      "english": "happen",
+      "polish": "zdarzyć się",
+      "german": "passieren",
+      "italian": "accadere",
+      "spanish": "suceder"
+    },
+    {
+      "english": "happens",
+      "polish": "zdarza się",
+      "german": "passiert",
+      "italian": "accade",
+      "spanish": "sucede"
+    },
+    {
+      "english": "happened",
+      "polish": "zdarzyło się",
+      "german": "passierte",
+      "italian": "accadde",
+      "spanish": "sucedió"
+    },
+    {
+      "english": "happening",
+      "polish": "zdarzenie",
+      "german": "passierend",
+      "italian": "accadendo",
+      "spanish": "sucediendo"
+    },
+    {
+      "english": "write",
+      "polish": "pisać",
+      "german": "schreiben",
+      "italian": "scrivere",
+      "spanish": "escribir"
+    },
+    {
+      "english": "writes",
+      "polish": "pisze",
+      "german": "schreibt",
+      "italian": "scrive",
+      "spanish": "escribe"
+    },
+    {
+      "english": "wrote",
+      "polish": "pisał",
+      "german": "schrieb",
+      "italian": "scrisse",
+      "spanish": "escribió"
+    },
+    {
+      "english": "writing",
+      "polish": "pisanie",
+      "german": "schreibend",
+      "italian": "scrivendo",
+      "spanish": "escribiendo"
+    },
+    {
+      "english": "provide",
+      "polish": "dostarczać",
+      "german": "liefern",
+      "italian": "fornire",
+      "spanish": "proporcionar"
+    },
+    {
+      "english": "provides",
+      "polish": "dostarcza",
+      "german": "liefert",
+      "italian": "fornisce",
+      "spanish": "proporciona"
+    },
+    {
+      "english": "provided",
+      "polish": "pod warunkiem",
+      "german": "lieferte",
+      "italian": "fornì",
+      "spanish": "proporcionó"
+    },
+    {
+      "english": "providing",
+      "polish": "dostarczający",
+      "german": "liefernd",
+      "italian": "fornendo",
+      "spanish": "proporcionando"
+    },
+    {
+      "english": "sit",
+      "polish": "siedzieć",
+      "german": "sitzen",
+      "italian": "sedere",
+      "spanish": "sentarse"
+    },
+    {
+      "english": "sits",
+      "polish": "siedzi",
+      "german": "sitzt",
+      "italian": "siede",
+      "spanish": "se sienta"
+    },
+    {
+      "english": "sat",
+      "polish": "siedział",
+      "german": "saß",
+      "italian": "sedette",
+      "spanish": "se sentó"
+    },
+    {
+      "english": "sitting",
+      "polish": "siedzący",
+      "german": "sitzend",
+      "italian": "sedendo",
+      "spanish": "sentándose"
+    },
+    {
+      "english": "stand",
+      "polish": "stać",
+      "german": "stehen",
+      "italian": "stare",
+      "spanish": "estar de pie"
+    },
+    {
+      "english": "stands",
+      "polish": "stoi",
+      "german": "steht",
+      "italian": "sta",
+      "spanish": "está de pie"
+    },
+    {
+      "english": "stood",
+      "polish": "stał",
+      "german": "stand",
+      "italian": "stette",
+      "spanish": "estuvo de pie"
+    },
+    {
+      "english": "standing",
+      "polish": "stojący",
+      "german": "stehend",
+      "italian": "stando",
+      "spanish": "estando de pie"
+    },
+    {
+      "english": "lose",
+      "polish": "stracić",
+      "german": "verlieren",
+      "italian": "perdere",
+      "spanish": "perder"
+    },
+    {
+      "english": "loses",
+      "polish": "traci",
+      "german": "verliert",
+      "italian": "perde",
+      "spanish": "pierde"
+    },
+    {
+      "english": "lost",
+      "polish": "stracił",
+      "german": "verlor",
+      "italian": "perse",
+      "spanish": "perdió"
+    },
+    {
+      "english": "losing",
+      "polish": "tracący",
+      "german": "verlierend",
+      "italian": "perdendo",
+      "spanish": "perdiendo"
+    },
+    {
+      "english": "pay",
+      "polish": "płacić",
+      "german": "zahlen",
+      "italian": "pagare",
+      "spanish": "pagar"
+    },
+    {
+      "english": "pays",
+      "polish": "płaci",
+      "german": "zahlt",
+      "italian": "paga",
+      "spanish": "paga"
+    },
+    {
+      "english": "paid",
+      "polish": "płacił",
+      "german": "zahlte",
+      "italian": "pagò",
+      "spanish": "pagó"
+    },
+    {
+      "english": "paying",
+      "polish": "płacący",
+      "german": "zahlend",
+      "italian": "pagando",
+      "spanish": "pagando"
+    },
+    {
+      "english": "meet",
+      "polish": "spotkać",
+      "german": "treffen",
+      "italian": "incontrare",
+      "spanish": "conocer"
+    },
+    {
+      "english": "meets",
+      "polish": "spotyka",
+      "german": "trifft",
+      "italian": "incontra",
+      "spanish": "conoce"
+    },
+    {
+      "english": "met",
+      "polish": "spotkał",
+      "german": "traf",
+      "italian": "incontrò",
+      "spanish": "conoció"
+    },
+    {
+      "english": "meeting",
+      "polish": "spotkanie",
+      "german": "treffend",
+      "italian": "incontrando",
+      "spanish": "conociendo"
+    },
+    {
+      "english": "include",
+      "polish": "zawierać",
+      "german": "einschließen",
+      "italian": "includere",
+      "spanish": "incluir"
+    },
+    {
+      "english": "includes",
+      "polish": "zawiera",
+      "german": "schließt ein",
+      "italian": "include",
+      "spanish": "incluye"
+    },
+    {
+      "english": "included",
+      "polish": "zawierał",
+      "german": "eingeschlossen",
+      "italian": "incluso",
+      "spanish": "incluyó"
+    },
+    {
+      "english": "including",
+      "polish": "włącznie",
+      "german": "einschließend",
+      "italian": "includendo",
+      "spanish": "incluyendo"
+    },
+    {
+      "english": "continue",
+      "polish": "kontynuować",
+      "german": "fortsetzen",
+      "italian": "continuare",
+      "spanish": "continuar"
+    },
+    {
+      "english": "continues",
+      "polish": "kontynuuje",
+      "german": "setzt fort",
+      "italian": "continua",
+      "spanish": "continúa"
+    },
+    {
+      "english": "continued",
+      "polish": "kontynuował",
+      "german": "setzte fort",
+      "italian": "continuò",
+      "spanish": "continuó"
+    },
+    {
+      "english": "continuing",
+      "polish": "kontynuujący",
+      "german": "fortsetzend",
+      "italian": "continuando",
+      "spanish": "continuando"
+    },
+    {
+      "english": "set",
+      "polish": "ustawiać",
+      "german": "setzen",
+      "italian": "impostare",
+      "spanish": "establecer"
+    },
+    {
+      "english": "sets",
+      "polish": "ustawia",
+      "german": "setzt",
+      "italian": "imposta",
+      "spanish": "establece"
+    },
+    {
+      "english": "setting",
+      "polish": "ustawianie",
+      "german": "setzend",
+      "italian": "impostando",
+      "spanish": "estableciendo"
+    },
+    {
+      "english": "learn",
+      "polish": "uczyć się",
+      "german": "lernen",
+      "italian": "imparare",
+      "spanish": "aprender"
+    },
+    {
+      "english": "learns",
+      "polish": "uczy się",
+      "german": "lernt",
+      "italian": "impara",
+      "spanish": "aprende"
+    },
+    {
+      "english": "learned",
+      "polish": "uczył się",
+      "german": "lernte",
+      "italian": "imparò",
+      "spanish": "aprendió"
+    },
+    {
+      "english": "learning",
+      "polish": "nauka",
+      "german": "lernend",
+      "italian": "imparando",
+      "spanish": "aprendiendo"
+    },
+    {
+      "english": "change",
+      "polish": "zmieniać",
+      "german": "ändern",
+      "italian": "cambiare",
+      "spanish": "cambiar"
+    },
+    {
+      "english": "changes",
+      "polish": "zmienia",
+      "german": "ändert",
+      "italian": "cambia",
+      "spanish": "cambia"
+    },
+    {
+      "english": "changed",
+      "polish": "zmienił",
+      "german": "änderte",
+      "italian": "cambiò",
+      "spanish": "cambió"
+    },
+    {
+      "english": "changing",
+      "polish": "zmieniający",
+      "german": "ändernd",
+      "italian": "cambiando",
+      "spanish": "cambiando"
+    },
+    {
+      "english": "lead",
+      "polish": "prowadzić",
+      "german": "führen",
+      "italian": "guidare",
+      "spanish": "liderar"
+    },
+    {
+      "english": "leads",
+      "polish": "prowadzi",
+      "german": "führt",
+      "italian": "guida",
+      "spanish": "lidera"
+    },
+    {
+      "english": "led",
+      "polish": "prowadził",
+      "german": "führte",
+      "italian": "guidò",
+      "spanish": "lideró"
+    },
+    {
+      "english": "leading",
+      "polish": "prowadzący",
+      "german": "führend",
+      "italian": "guidando",
+      "spanish": "liderando"
+    },
+    {
+      "english": "understand",
+      "polish": "rozumiem",
+      "german": "verstehen",
+      "italian": "capire",
+      "spanish": "entender"
+    },
+    {
+      "english": "understands",
+      "polish": "rozumie",
+      "german": "versteht",
+      "italian": "capisce",
+      "spanish": "entiende"
+    },
+    {
+      "english": "understood",
+      "polish": "rozumiał",
+      "german": "verstand",
+      "italian": "capì",
+      "spanish": "entendió"
+    },
+    {
+      "english": "understanding",
+      "polish": "zrozumienie",
+      "german": "verstehend",
+      "italian": "capendo",
+      "spanish": "entendiendo"
+    },
+    {
+      "english": "watch",
+      "polish": "obserwować",
+      "german": "beobachten",
+      "italian": "guardare",
+      "spanish": "mirar"
+    },
+    {
+      "english": "watches",
+      "polish": "obserwuje",
+      "german": "beobachtet",
+      "italian": "guarda",
+      "spanish": "mira"
+    },
+    {
+      "english": "watched",
+      "polish": "obserwował",
+      "german": "beobachtete",
+      "italian": "guardò",
+      "spanish": "miró"
+    },
+    {
+      "english": "watching",
+      "polish": "obserwujący",
+      "german": "beobachtend",
+      "italian": "guardando",
+      "spanish": "mirando"
+    },
+    {
+      "english": "follow",
+      "polish": "podążać",
+      "german": "folgen",
+      "italian": "seguire",
+      "spanish": "seguir"
+    },
+    {
+      "english": "follows",
+      "polish": "podąża",
+      "german": "folgt",
+      "italian": "segue",
+      "spanish": "sigue"
+    },
+    {
+      "english": "followed",
+      "polish": "podążał",
+      "german": "folgte",
+      "italian": "seguì",
+      "spanish": "siguió"
+    },
+    {
+      "english": "following",
+      "polish": "następujący",
+      "german": "folgend",
+      "italian": "seguendo",
+      "spanish": "siguiendo"
+    },
+    {
+      "english": "stop",
+      "polish": "zatrzymać",
+      "german": "stoppen",
+      "italian": "fermare",
+      "spanish": "parar"
+    },
+    {
+      "english": "stops",
+      "polish": "zatrzymuje",
+      "german": "stoppt",
+      "italian": "ferma",
+      "spanish": "para"
+    },
+    {
+      "english": "stopped",
+      "polish": "zatrzymał",
+      "german": "stoppte",
+      "italian": "fermò",
+      "spanish": "paró"
+    },
+    {
+      "english": "stopping",
+      "polish": "zatrzymujący",
+      "german": "stoppend",
+      "italian": "fermando",
+      "spanish": "parando"
+    },
+    {
+      "english": "create",
+      "polish": "tworzyć",
+      "german": "schaffen",
+      "italian": "creare",
+      "spanish": "crear"
+    },
+    {
+      "english": "creates",
+      "polish": "tworzy",
+      "german": "schafft",
+      "italian": "crea",
+      "spanish": "crea"
+    },
+    {
+      "english": "created",
+      "polish": "tworzył",
+      "german": "schuf",
+      "italian": "creò",
+      "spanish": "creó"
+    },
+    {
+      "english": "creating",
+      "polish": "tworzący",
+      "german": "schaffend",
+      "italian": "creando",
+      "spanish": "creando"
+    },
+    {
+      "english": "speak",
+      "polish": "mówić",
+      "german": "sprechen",
+      "italian": "parlare",
+      "spanish": "hablar"
+    },
+    {
+      "english": "speaks",
+      "polish": "mówi",
+      "german": "spricht",
+      "italian": "parla",
+      "spanish": "habla"
+    },
+    {
+      "english": "spoke",
+      "polish": "mówił",
+      "german": "sprach",
+      "italian": "parlò",
+      "spanish": "habló"
+    },
+    {
+      "english": "speaking",
+      "polish": "mówiący",
+      "german": "sprechend",
+      "italian": "parlando",
+      "spanish": "hablando"
+    },
+    {
+      "english": "read",
+      "polish": "czytać",
+      "german": "lesen",
+      "italian": "leggere",
+      "spanish": "leer"
+    },
+    {
+      "english": "reads",
+      "polish": "czyta",
+      "german": "liest",
+      "italian": "legge",
+      "spanish": "lee"
+    },
+    {
+      "english": "reading",
+      "polish": "czytanie",
+      "german": "lesend",
+      "italian": "leggendo",
+      "spanish": "leyendo"
+    },
+    {
+      "english": "allow",
+      "polish": "pozwalać",
+      "german": "erlauben",
+      "italian": "permettere",
+      "spanish": "permitir"
+    },
+    {
+      "english": "allows",
+      "polish": "pozwala",
+      "german": "erlaubt",
+      "italian": "permette",
+      "spanish": "permite"
+    },
+    {
+      "english": "allowed",
+      "polish": "pozwalał",
+      "german": "erlaubte",
+      "italian": "permise",
+      "spanish": "permitió"
+    },
+    {
+      "english": "allowing",
+      "polish": "pozwalający",
+      "german": "erlaubend",
+      "italian": "permettendo",
+      "spanish": "permitiendo"
+    },
+    {
+      "english": "add",
+      "polish": "dodać",
+      "german": "hinzufügen",
+      "italian": "aggiungere",
+      "spanish": "añadir"
+    },
+    {
+      "english": "adds",
+      "polish": "dodaje",
+      "german": "fügt hinzu",
+      "italian": "aggiunge",
+      "spanish": "añade"
+    },
+    {
+      "english": "added",
+      "polish": "dodał",
+      "german": "fügte hinzu",
+      "italian": "aggiunse",
+      "spanish": "añadió"
+    },
+    {
+      "english": "adding",
+      "polish": "dodający",
+      "german": "hinzufügend",
+      "italian": "aggiungendo",
+      "spanish": "añadiendo"
+    },
+    {
+      "english": "spend",
+      "polish": "wydawać",
+      "german": "ausgeben",
+      "italian": "spendere",
+      "spanish": "gastar"
+    },
+    {
+      "english": "spends",
+      "polish": "wydaje",
+      "german": "gibt aus",
+      "italian": "spende",
+      "spanish": "gasta"
+    },
+    {
+      "english": "spent",
+      "polish": "wydawał",
+      "german": "gab aus",
+      "italian": "spese",
+      "spanish": "gastó"
+    },
+    {
+      "english": "spending",
+      "polish": "wydawanie",
+      "german": "ausgebend",
+      "italian": "spendendo",
+      "spanish": "gastando"
+    },
+    {
+      "english": "grow",
+      "polish": "rosnąć",
+      "german": "wachsen",
+      "italian": "crescere",
+      "spanish": "crecer"
+    },
+    {
+      "english": "grows",
+      "polish": "rośnie",
+      "german": "wächst",
+      "italian": "cresce",
+      "spanish": "crece"
+    },
+    {
+      "english": "grew",
+      "polish": "rósł",
+      "german": "wuchs",
+      "italian": "crebbe",
+      "spanish": "creció"
+    },
+    {
+      "english": "growing",
+      "polish": "rosnący",
+      "german": "wachsend",
+      "italian": "crescendo",
+      "spanish": "creciendo"
+    },
+    {
+      "english": "open",
+      "polish": "otwierać",
+      "german": "öffnen",
+      "italian": "aprire",
+      "spanish": "abrir"
+    },
+    {
+      "english": "opens",
+      "polish": "otwiera",
+      "german": "öffnet",
+      "italian": "apre",
+      "spanish": "abre"
+    },
+    {
+      "english": "opened",
+      "polish": "otworzył",
+      "german": "öffnete",
+      "italian": "aprì",
+      "spanish": "abrió"
+    },
+    {
+      "english": "opening",
+      "polish": "otwarcie",
+      "german": "öffnend",
+      "italian": "aprendo",
+      "spanish": "abriendo"
+    },
+    {
+      "english": "walk",
+      "polish": "chodzić",
+      "german": "gehen",
+      "italian": "camminare",
+      "spanish": "caminar"
+    },
+    {
+      "english": "walks",
+      "polish": "chodzi",
+      "german": "geht",
+      "italian": "cammina",
+      "spanish": "camina"
+    },
+    {
+      "english": "walked",
+      "polish": "chodził",
+      "german": "ging",
+      "italian": "camminò",
+      "spanish": "caminó"
+    },
+    {
+      "english": "walking",
+      "polish": "chodzący",
+      "german": "gehend",
+      "italian": "camminando",
+      "spanish": "caminando"
+    },
+    {
+      "english": "win",
+      "polish": "wygrać",
+      "german": "gewinnen",
+      "italian": "vincere",
+      "spanish": "ganar"
+    },
+    {
+      "english": "wins",
+      "polish": "wygrywa",
+      "german": "gewinnt",
+      "italian": "vince",
+      "spanish": "gana"
+    },
+    {
+      "english": "won",
+      "polish": "wygrał",
+      "german": "gewann",
+      "italian": "vinse",
+      "spanish": "ganó"
+    },
+    {
+      "english": "winning",
+      "polish": "wygrywający",
+      "german": "gewinnend",
+      "italian": "vincendo",
+      "spanish": "ganando"
+    },
+    {
+      "english": "offer",
+      "polish": "oferować",
+      "german": "anbieten",
+      "italian": "offrire",
+      "spanish": "ofrecer"
+    },
+    {
+      "english": "offers",
+      "polish": "oferuje",
+      "german": "bietet an",
+      "italian": "offre",
+      "spanish": "ofrece"
+    },
+    {
+      "english": "offered",
+      "polish": "oferował",
+      "german": "bot an",
+      "italian": "offrì",
+      "spanish": "ofreció"
+    },
+    {
+      "english": "offering",
+      "polish": "oferujący",
+      "german": "anbietend",
+      "italian": "offrendo",
+      "spanish": "ofreciendo"
+    },
+    {
+      "english": "remember",
+      "polish": "pamiętać",
+      "german": "erinnern",
+      "italian": "ricordare",
+      "spanish": "recordar"
+    },
+    {
+      "english": "remembers",
+      "polish": "pamięta",
+      "german": "erinnert",
+      "italian": "ricorda",
+      "spanish": "recuerda"
+    },
+    {
+      "english": "remembered",
+      "polish": "pamiętał",
+      "german": "erinnerte",
+      "italian": "ricordò",
+      "spanish": "recordó"
+    },
+    {
+      "english": "remembering",
+      "polish": "pamiętanie",
+      "german": "erinnernd",
+      "italian": "ricordando",
+      "spanish": "recordando"
+    },
+    {
+      "english": "love",
+      "polish": "miłość",
+      "german": "lieben",
+      "italian": "amare",
+      "spanish": "amar"
+    },
+    {
+      "english": "loves",
+      "polish": "kocha",
+      "german": "liebt",
+      "italian": "ama",
+      "spanish": "ama"
+    },
+    {
+      "english": "loved",
+      "polish": "kochał",
+      "german": "liebte",
+      "italian": "amò",
+      "spanish": "amó"
+    },
+    {
+      "english": "loving",
+      "polish": "kochający",
+      "german": "liebend",
+      "italian": "amando",
+      "spanish": "amando"
+    },
+    {
+      "english": "consider",
+      "polish": "rozważ",
+      "german": "betrachten",
+      "italian": "considerare",
+      "spanish": "considerar"
+    },
+    {
+      "english": "considers",
+      "polish": "rozważa",
+      "german": "betrachtet",
+      "italian": "considera",
+      "spanish": "considera"
+    },
+    {
+      "english": "considered",
+      "polish": "rozważał",
+      "german": "betrachtete",
+      "italian": "considerò",
+      "spanish": "consideró"
+    },
+    {
+      "english": "considering",
+      "polish": "rozważający",
+      "german": "betrachtend",
+      "italian": "considerando",
+      "spanish": "considerando"
+    },
+    {
+      "english": "appear",
+      "polish": "pojawiać się",
+      "german": "erscheinen",
+      "italian": "apparire",
+      "spanish": "aparecer"
+    },
+    {
+      "english": "appears",
+      "polish": "pojawia się",
+      "german": "erscheint",
+      "italian": "appare",
+      "spanish": "aparece"
+    },
+    {
+      "english": "appeared",
+      "polish": "pojawił się",
+      "german": "erschien",
+      "italian": "apparve",
+      "spanish": "apareció"
+    },
+    {
+      "english": "appearing",
+      "polish": "pojawiający",
+      "german": "erscheinend",
+      "italian": "apparendo",
+      "spanish": "apareciendo"
+    },
+    {
+      "english": "buy",
+      "polish": "kupować",
+      "german": "kaufen",
+      "italian": "comprare",
+      "spanish": "comprar"
+    },
+    {
+      "english": "buys",
+      "polish": "kupuje",
+      "german": "kauft",
+      "italian": "compra",
+      "spanish": "compra"
+    },
+    {
+      "english": "bought",
+      "polish": "kupował",
+      "german": "kaufte",
+      "italian": "comprò",
+      "spanish": "compró"
+    },
+    {
+      "english": "buying",
+      "polish": "kupujący",
+      "german": "kaufend",
+      "italian": "comprando",
+      "spanish": "comprando"
+    },
+    {
+      "english": "wait",
+      "polish": "czekać",
+      "german": "warten",
+      "italian": "aspettare",
+      "spanish": "esperar"
+    },
+    {
+      "english": "waits",
+      "polish": "czeka",
+      "german": "wartet",
+      "italian": "aspetta",
+      "spanish": "espera"
+    },
+    {
+      "english": "waited",
+      "polish": "czekał",
+      "german": "wartete",
+      "italian": "aspettò",
+      "spanish": "esperó"
+    },
+    {
+      "english": "waiting",
+      "polish": "czekający",
+      "german": "wartend",
+      "italian": "aspettando",
+      "spanish": "esperando"
+    },
+    {
+      "english": "man",
+      "polish": "mężczyzna",
+      "german": "Mann",
+      "italian": "uomo",
+      "spanish": "hombre"
+    },
+    {
+      "english": "woman",
+      "polish": "kobieta",
+      "german": "Frau",
+      "italian": "donna",
+      "spanish": "mujer"
+    },
+    {
+      "english": "person",
+      "polish": "osoba",
+      "german": "Person",
+      "italian": "persona",
+      "spanish": "persona"
+    },
+    {
+      "english": "people",
+      "polish": "ludzie",
+      "german": "Menschen",
+      "italian": "persone",
+      "spanish": "gente"
+    },
+    {
+      "english": "child",
+      "polish": "dziecko",
+      "german": "Kind",
+      "italian": "bambino",
+      "spanish": "niño"
+    },
+    {
+      "english": "children",
+      "polish": "dzieci",
+      "german": "Kinder",
+      "italian": "bambini",
+      "spanish": "niños"
+    },
+    {
+      "english": "baby",
+      "polish": "niemowlę",
+      "german": "Baby",
+      "italian": "neonato",
+      "spanish": "bebé"
+    },
+    {
+      "english": "boy",
+      "polish": "chłopiec",
+      "german": "Junge",
+      "italian": "ragazzo",
+      "spanish": "niño"
+    },
+    {
+      "english": "girl",
+      "polish": "dziewczyna",
+      "german": "Mädchen",
+      "italian": "ragazza",
+      "spanish": "niña"
+    },
+    {
+      "english": "family",
+      "polish": "rodzina",
+      "german": "Familie",
+      "italian": "famiglia",
+      "spanish": "familia"
+    },
+    {
+      "english": "mother",
+      "polish": "matka",
+      "german": "Mutter",
+      "italian": "madre",
+      "spanish": "madre"
+    },
+    {
+      "english": "father",
+      "polish": "ojciec",
+      "german": "Vater",
+      "italian": "padre",
+      "spanish": "padre"
+    },
+    {
+      "english": "parent",
+      "polish": "rodzic",
+      "german": "Elternteil",
+      "italian": "genitore",
+      "spanish": "padre"
+    },
+    {
+      "english": "son",
+      "polish": "syn",
+      "german": "Sohn",
+      "italian": "figlio",
+      "spanish": "hijo"
+    },
+    {
+      "english": "daughter",
+      "polish": "córka",
+      "german": "Tochter",
+      "italian": "figlia",
+      "spanish": "hija"
+    },
+    {
+      "english": "brother",
+      "polish": "brat",
+      "german": "Bruder",
+      "italian": "fratello",
+      "spanish": "hermano"
+    },
+    {
+      "english": "sister",
+      "polish": "siostra",
+      "german": "Schwester",
+      "italian": "sorella",
+      "spanish": "hermana"
+    },
+    {
+      "english": "husband",
+      "polish": "mąż",
+      "german": "Ehemann",
+      "italian": "marito",
+      "spanish": "marido"
+    },
+    {
+      "english": "wife",
+      "polish": "żona",
+      "german": "Ehefrau",
+      "italian": "moglie",
+      "spanish": "esposa"
+    },
+    {
+      "english": "friend",
+      "polish": "przyjaciel",
+      "german": "Freund",
+      "italian": "amico",
+      "spanish": "amigo"
+    },
+    {
+      "english": "teacher",
+      "polish": "nauczyciel",
+      "german": "Lehrer",
+      "italian": "insegnante",
+      "spanish": "profesor"
+    },
+    {
+      "english": "student",
+      "polish": "student",
+      "german": "Schüler",
+      "italian": "studente",
+      "spanish": "estudiante"
+    },
+    {
+      "english": "doctor",
+      "polish": "lekarz",
+      "german": "Arzt",
+      "italian": "medico",
+      "spanish": "doctor"
+    },
+    {
+      "english": "nurse",
+      "polish": "pielęgniarka",
+      "german": "Krankenschwester",
+      "italian": "infermiera",
+      "spanish": "enfermera"
+    },
+    {
+      "english": "worker",
+      "polish": "pracownik",
+      "german": "Arbeiter",
+      "italian": "lavoratore",
+      "spanish": "trabajador"
+    },
+    {
+      "english": "hand",
+      "polish": "ręka",
+      "german": "Hand",
+      "italian": "mano",
+      "spanish": "mano"
+    },
+    {
+      "english": "head",
+      "polish": "głowa",
+      "german": "Kopf",
+      "italian": "testa",
+      "spanish": "cabeza"
+    },
+    {
+      "english": "eye",
+      "polish": "oko",
+      "german": "Auge",
+      "italian": "occhio",
+      "spanish": "ojo"
+    },
+    {
+      "english": "ear",
+      "polish": "ucho",
+      "german": "Ohr",
+      "italian": "orecchio",
+      "spanish": "oreja"
+    },
+    {
+      "english": "nose",
+      "polish": "nos",
+      "german": "Nase",
+      "italian": "naso",
+      "spanish": "nariz"
+    },
+    {
+      "english": "mouth",
+      "polish": "usta",
+      "german": "Mund",
+      "italian": "bocca",
+      "spanish": "boca"
+    },
+    {
+      "english": "face",
+      "polish": "twarz",
+      "german": "Gesicht",
+      "italian": "viso",
+      "spanish": "cara"
+    },
+    {
+      "english": "body",
+      "polish": "ciało",
+      "german": "Körper",
+      "italian": "corpo",
+      "spanish": "cuerpo"
+    },
+    {
+      "english": "heart",
+      "polish": "serce",
+      "german": "Herz",
+      "italian": "cuore",
+      "spanish": "corazón"
+    },
+    {
+      "english": "mind",
+      "polish": "umysł",
+      "german": "Geist",
+      "italian": "mente",
+      "spanish": "mente"
+    },
+    {
+      "english": "day",
+      "polish": "dzień",
+      "german": "Tag",
+      "italian": "giorno",
+      "spanish": "día"
+    },
+    {
+      "english": "night",
+      "polish": "noc",
+      "german": "Nacht",
+      "italian": "notte",
+      "spanish": "noche"
+    },
+    {
+      "english": "morning",
+      "polish": "rano",
+      "german": "Morgen",
+      "italian": "mattina",
+      "spanish": "mañana"
+    },
+    {
+      "english": "afternoon",
+      "polish": "popołudnie",
+      "german": "Nachmittag",
+      "italian": "pomeriggio",
+      "spanish": "tarde"
+    },
+    {
+      "english": "evening",
+      "polish": "wieczór",
+      "german": "Abend",
+      "italian": "sera",
+      "spanish": "noche"
+    },
+    {
+      "english": "week",
+      "polish": "tydzień",
+      "german": "Woche",
+      "italian": "settimana",
+      "spanish": "semana"
+    },
+    {
+      "english": "month",
+      "polish": "miesiąc",
+      "german": "Monat",
+      "italian": "mese",
+      "spanish": "mes"
+    },
+    {
+      "english": "year",
+      "polish": "rok",
+      "german": "Jahr",
+      "italian": "anno",
+      "spanish": "año"
+    },
+    {
+      "english": "time",
+      "polish": "czas",
+      "german": "Zeit",
+      "italian": "tempo",
+      "spanish": "tiempo"
+    },
+    {
+      "english": "hour",
+      "polish": "godzina",
+      "german": "Stunde",
+      "italian": "ora",
+      "spanish": "hora"
+    },
+    {
+      "english": "minute",
+      "polish": "minuta",
+      "german": "Minute",
+      "italian": "minuto",
+      "spanish": "minuto"
+    },
+    {
+      "english": "second",
+      "polish": "sekunda",
+      "german": "Sekunde",
+      "italian": "secondo",
+      "spanish": "segundo"
+    },
+    {
+      "english": "moment",
+      "polish": "moment",
+      "german": "Moment",
+      "italian": "momento",
+      "spanish": "momento"
+    },
+    {
+      "english": "house",
+      "polish": "dom",
+      "german": "Haus",
+      "italian": "casa",
+      "spanish": "casa"
+    },
+    {
+      "english": "home",
+      "polish": "dom",
+      "german": "Zuhause",
+      "italian": "casa",
+      "spanish": "hogar"
+    },
+    {
+      "english": "room",
+      "polish": "pokój",
+      "german": "Zimmer",
+      "italian": "stanza",
+      "spanish": "habitación"
+    },
+    {
+      "english": "door",
+      "polish": "drzwi",
+      "german": "Tür",
+      "italian": "porta",
+      "spanish": "puerta"
+    },
+    {
+      "english": "window",
+      "polish": "okno",
+      "german": "Fenster",
+      "italian": "finestra",
+      "spanish": "ventana"
+    },
+    {
+      "english": "wall",
+      "polish": "ściana",
+      "german": "Wand",
+      "italian": "muro",
+      "spanish": "pared"
+    },
+    {
+      "english": "floor",
+      "polish": "podłoga",
+      "german": "Boden",
+      "italian": "pavimento",
+      "spanish": "piso"
+    },
+    {
+      "english": "roof",
+      "polish": "dach",
+      "german": "Dach",
+      "italian": "tetto",
+      "spanish": "techo"
+    },
+    {
+      "english": "street",
+      "polish": "ulica",
+      "german": "Straße",
+      "italian": "strada",
+      "spanish": "calle"
+    },
+    {
+      "english": "road",
+      "polish": "droga",
+      "german": "Straße",
+      "italian": "strada",
+      "spanish": "carretera"
+    },
+    {
+      "english": "city",
+      "polish": "miasto",
+      "german": "Stadt",
+      "italian": "città",
+      "spanish": "ciudad"
+    },
+    {
+      "english": "country",
+      "polish": "kraj",
+      "german": "Land",
+      "italian": "paese",
+      "spanish": "país"
+    },
+    {
+      "english": "world",
+      "polish": "świat",
+      "german": "Welt",
+      "italian": "mondo",
+      "spanish": "mundo"
+    },
+    {
+      "english": "land",
+      "polish": "ląd",
+      "german": "Land",
+      "italian": "terra",
+      "spanish": "tierra"
+    },
+    {
+      "english": "sea",
+      "polish": "morze",
+      "german": "Meer",
+      "italian": "mare",
+      "spanish": "mar"
+    },
+    {
+      "english": "river",
+      "polish": "rzeka",
+      "german": "Fluss",
+      "italian": "fiume",
+      "spanish": "río"
+    },
+    {
+      "english": "mountain",
+      "polish": "góra",
+      "german": "Berg",
+      "italian": "montagna",
+      "spanish": "montaña"
+    },
+    {
+      "english": "forest",
+      "polish": "las",
+      "german": "Wald",
+      "italian": "foresta",
+      "spanish": "bosque"
+    },
+    {
+      "english": "garden",
+      "polish": "ogród",
+      "german": "Garten",
+      "italian": "giardino",
+      "spanish": "jardín"
+    },
+    {
+      "english": "park",
+      "polish": "park",
+      "german": "Park",
+      "italian": "parco",
+      "spanish": "parque"
+    },
+    {
+      "english": "school",
+      "polish": "szkoła",
+      "german": "Schule",
+      "italian": "scuola",
+      "spanish": "escuela"
+    },
+    {
+      "english": "church",
+      "polish": "kościół",
+      "german": "Kirche",
+      "italian": "chiesa",
+      "spanish": "iglesia"
+    },
+    {
+      "english": "hospital",
+      "polish": "szpital",
+      "german": "Krankenhaus",
+      "italian": "ospedale",
+      "spanish": "hospital"
+    },
+    {
+      "english": "office",
+      "polish": "biuro",
+      "german": "Büro",
+      "italian": "ufficio",
+      "spanish": "oficina"
+    },
+    {
+      "english": "company",
+      "polish": "firma",
+      "german": "Unternehmen",
+      "italian": "azienda",
+      "spanish": "empresa"
+    },
+    {
+      "english": "business",
+      "polish": "biznes",
+      "german": "Geschäft",
+      "italian": "commercio",
+      "spanish": "negocio"
+    },
+    {
+      "english": "shop",
+      "polish": "sklep",
+      "german": "Geschäft",
+      "italian": "negozio",
+      "spanish": "tienda"
+    },
+    {
+      "english": "market",
+      "polish": "targ",
+      "german": "Markt",
+      "italian": "mercato",
+      "spanish": "mercado"
+    },
+    {
+      "english": "restaurant",
+      "polish": "restauracja",
+      "german": "Restaurant",
+      "italian": "ristorante",
+      "spanish": "restaurante"
+    },
+    {
+      "english": "hotel",
+      "polish": "hotel",
+      "german": "Hotel",
+      "italian": "albergo",
+      "spanish": "hotel"
+    },
+    {
+      "english": "car",
+      "polish": "samochód",
+      "german": "Auto",
+      "italian": "auto",
+      "spanish": "coche"
+    },
+    {
+      "english": "bus",
+      "polish": "autobus",
+      "german": "Bus",
+      "italian": "autobus",
+      "spanish": "autobús"
+    },
+    {
+      "english": "train",
+      "polish": "pociąg",
+      "german": "Zug",
+      "italian": "treno",
+      "spanish": "tren"
+    },
+    {
+      "english": "plane",
+      "polish": "samolot",
+      "german": "Flugzeug",
+      "italian": "aereo",
+      "spanish": "avión"
+    },
+    {
+      "english": "ship",
+      "polish": "statek",
+      "german": "Schiff",
+      "italian": "nave",
+      "spanish": "barco"
+    },
+    {
+      "english": "boat",
+      "polish": "łódź",
+      "german": "Boot",
+      "italian": "barca",
+      "spanish": "bote"
+    },
+    {
+      "english": "table",
+      "polish": "stół",
+      "german": "Tisch",
+      "italian": "tavolo",
+      "spanish": "mesa"
+    },
+    {
+      "english": "chair",
+      "polish": "krzesło",
+      "german": "Stuhl",
+      "italian": "sedia",
+      "spanish": "silla"
+    },
+    {
+      "english": "bed",
+      "polish": "łóżko",
+      "german": "Bett",
+      "italian": "letto",
+      "spanish": "cama"
+    },
+    {
+      "english": "desk",
+      "polish": "biurko",
+      "german": "Schreibtisch",
+      "italian": "scrittoio",
+      "spanish": "escritorio"
+    },
+    {
+      "english": "book",
+      "polish": "książka",
+      "german": "Buch",
+      "italian": "libro",
+      "spanish": "libro"
+    },
+    {
+      "english": "paper",
+      "polish": "papier",
+      "german": "Papier",
+      "italian": "carta",
+      "spanish": "papel"
+    },
+    {
+      "english": "pen",
+      "polish": "pióro",
+      "german": "Stift",
+      "italian": "penna",
+      "spanish": "pluma"
+    },
+    {
+      "english": "pencil",
+      "polish": "ołówek",
+      "german": "Bleistift",
+      "italian": "matita",
+      "spanish": "lápiz"
+    },
+    {
+      "english": "letter",
+      "polish": "list",
+      "german": "Brief",
+      "italian": "lettera",
+      "spanish": "carta"
+    },
+    {
+      "english": "word",
+      "polish": "słowo",
+      "german": "Wort",
+      "italian": "parola",
+      "spanish": "palabra"
+    },
+    {
+      "english": "number",
+      "polish": "liczba",
+      "german": "Nummer",
+      "italian": "numero",
+      "spanish": "número"
+    },
+    {
+      "english": "language",
+      "polish": "język",
+      "german": "Sprache",
+      "italian": "lingua",
+      "spanish": "idioma"
+    },
+    {
+      "english": "food",
+      "polish": "jedzenie",
+      "german": "Essen",
+      "italian": "cibo",
+      "spanish": "comida"
+    },
+    {
+      "english": "water",
+      "polish": "woda",
+      "german": "Wasser",
+      "italian": "acqua",
+      "spanish": "agua"
+    },
+    {
+      "english": "bread",
+      "polish": "chleb",
+      "german": "Brot",
+      "italian": "pane",
+      "spanish": "pan"
+    },
+    {
+      "english": "milk",
+      "polish": "mleko",
+      "german": "Milch",
+      "italian": "latte",
+      "spanish": "leche"
+    },
+    {
+      "english": "meat",
+      "polish": "mięso",
+      "german": "Fleisch",
+      "italian": "carne",
+      "spanish": "carne"
+    },
+    {
+      "english": "fruit",
+      "polish": "owoc",
+      "german": "Obst",
+      "italian": "frutta",
+      "spanish": "fruta"
+    },
+    {
+      "english": "vegetable",
+      "polish": "warzywo",
+      "german": "Gemüse",
+      "italian": "verdura",
+      "spanish": "verdura"
+    },
+    {
+      "english": "fish",
+      "polish": "ryba",
+      "german": "Fisch",
+      "italian": "pesce",
+      "spanish": "pez"
+    },
+    {
+      "english": "apple",
+      "polish": "jabłko",
+      "german": "Apfel",
+      "italian": "mela",
+      "spanish": "manzana"
+    },
+    {
+      "english": "orange",
+      "polish": "pomarańczowy",
+      "german": "orange",
+      "italian": "arancione",
+      "spanish": "naranja"
+    },
+    {
+      "english": "potato",
+      "polish": "ziemniak",
+      "german": "Kartoffel",
+      "italian": "patata",
+      "spanish": "papa"
+    },
+    {
+      "english": "salt",
+      "polish": "sól",
+      "german": "Salz",
+      "italian": "sale",
+      "spanish": "sal"
+    },
+    {
+      "english": "sugar",
+      "polish": "cukier",
+      "german": "Zucker",
+      "italian": "zucchero",
+      "spanish": "azúcar"
+    },
+    {
+      "english": "oil",
+      "polish": "olej",
+      "german": "Öl",
+      "italian": "olio",
+      "spanish": "aceite"
+    },
+    {
+      "english": "butter",
+      "polish": "masło",
+      "german": "Butter",
+      "italian": "burro",
+      "spanish": "mantequilla"
+    },
+    {
+      "english": "cheese",
+      "polish": "ser",
+      "german": "Käse",
+      "italian": "formaggio",
+      "spanish": "queso"
+    },
+    {
+      "english": "egg",
+      "polish": "jajko",
+      "german": "Ei",
+      "italian": "uovo",
+      "spanish": "huevo"
+    },
+    {
+      "english": "rice",
+      "polish": "ryż",
+      "german": "Reis",
+      "italian": "riso",
+      "spanish": "arroz"
+    },
+    {
+      "english": "chicken",
+      "polish": "kurczak",
+      "german": "Huhn",
+      "italian": "pollo",
+      "spanish": "pollo"
+    },
+    {
+      "english": "beef",
+      "polish": "wołowina",
+      "german": "Rind",
+      "italian": "manzo",
+      "spanish": "res"
+    },
+    {
+      "english": "pork",
+      "polish": "wieprzowina",
+      "german": "Schweinefleisch",
+      "italian": "maiale",
+      "spanish": "cerdo"
+    },
+    {
+      "english": "soup",
+      "polish": "zupa",
+      "german": "Suppe",
+      "italian": "zuppa",
+      "spanish": "sopa"
+    },
+    {
+      "english": "salad",
+      "polish": "sałata",
+      "german": "Salat",
+      "italian": "insalata",
+      "spanish": "ensalada"
+    },
+    {
+      "english": "plate",
+      "polish": "talerz",
+      "german": "Teller",
+      "italian": "piatto",
+      "spanish": "plato"
+    },
+    {
+      "english": "cup",
+      "polish": "filiżanka",
+      "german": "Tasse",
+      "italian": "tazza",
+      "spanish": "taza"
+    },
+    {
+      "english": "glass",
+      "polish": "szklanka",
+      "german": "Glas",
+      "italian": "bicchiere",
+      "spanish": "vaso"
+    },
+    {
+      "english": "bottle",
+      "polish": "butelka",
+      "german": "Flasche",
+      "italian": "bottiglia",
+      "spanish": "botella"
+    },
+    {
+      "english": "spoon",
+      "polish": "łyżka",
+      "german": "Löffel",
+      "italian": "cucchiaio",
+      "spanish": "cuchara"
+    },
+    {
+      "english": "knife",
+      "polish": "nóż",
+      "german": "Messer",
+      "italian": "coltello",
+      "spanish": "cuchillo"
+    },
+    {
+      "english": "fork",
+      "polish": "widelec",
+      "german": "Gabel",
+      "italian": "forchetta",
+      "spanish": "tenedor"
+    },
+    {
+      "english": "money",
+      "polish": "pieniądze",
+      "german": "Geld",
+      "italian": "soldi",
+      "spanish": "dinero"
+    },
+    {
+      "english": "price",
+      "polish": "cena",
+      "german": "Preis",
+      "italian": "prezzo",
+      "spanish": "precio"
+    },
+    {
+      "english": "cost",
+      "polish": "koszt",
+      "german": "Kosten",
+      "italian": "costo",
+      "spanish": "costo"
+    },
+    {
+      "english": "dollar",
+      "polish": "dolar",
+      "german": "Dollar",
+      "italian": "dollaro",
+      "spanish": "dólar"
+    },
+    {
+      "english": "cent",
+      "polish": "cent",
+      "german": "Cent",
+      "italian": "centesimi",
+      "spanish": "centavo"
+    },
+    {
+      "english": "coin",
+      "polish": "moneta",
+      "german": "Münze",
+      "italian": "moneta",
+      "spanish": "moneda"
+    },
+    {
+      "english": "bank",
+      "polish": "bank",
+      "german": "Bank",
+      "italian": "banca",
+      "spanish": "banco"
+    },
+    {
+      "english": "job",
+      "polish": "praca",
+      "german": "Arbeit",
+      "italian": "lavoro",
+      "spanish": "trabajo"
+    },
+    {
+      "english": "education",
+      "polish": "edukacja",
+      "german": "Bildung",
+      "italian": "educazione",
+      "spanish": "educación"
+    },
+    {
+      "english": "knowledge",
+      "polish": "wiedza",
+      "german": "Wissen",
+      "italian": "conoscenza",
+      "spanish": "conocimiento"
+    },
+    {
+      "english": "idea",
+      "polish": "pomysł",
+      "german": "Idee",
+      "italian": "idea",
+      "spanish": "idea"
+    },
+    {
+      "english": "plan",
+      "polish": "plan",
+      "german": "Plan",
+      "italian": "piano",
+      "spanish": "plan"
+    },
+    {
+      "english": "thing",
+      "polish": "rzecz",
+      "german": "Ding",
+      "italian": "cosa",
+      "spanish": "cosa"
+    },
+    {
+      "english": "stuff",
+      "polish": "rzeczy",
+      "german": "Zeug",
+      "italian": "roba",
+      "spanish": "cosas"
+    },
+    {
+      "english": "matter",
+      "polish": "sprawa",
+      "german": "Angelegenheit",
+      "italian": "materia",
+      "spanish": "asunto"
+    },
+    {
+      "english": "subject",
+      "polish": "temat",
+      "german": "Thema",
+      "italian": "soggetto",
+      "spanish": "sujeto"
+    },
+    {
+      "english": "reason",
+      "polish": "powód",
+      "german": "Grund",
+      "italian": "ragione",
+      "spanish": "razón"
+    },
+    {
+      "english": "cause",
+      "polish": "przyczyna",
+      "german": "Ursache",
+      "italian": "causa",
+      "spanish": "causa"
+    },
+    {
+      "english": "effect",
+      "polish": "skutek",
+      "german": "Wirkung",
+      "italian": "effetto",
+      "spanish": "efecto"
+    },
+    {
+      "english": "result",
+      "polish": "wynik",
+      "german": "Ergebnis",
+      "italian": "risultato",
+      "spanish": "resultado"
+    },
+    {
+      "english": "problem",
+      "polish": "problem",
+      "german": "Problem",
+      "italian": "problema",
+      "spanish": "problema"
+    },
+    {
+      "english": "answer",
+      "polish": "odpowiedź",
+      "german": "Antwort",
+      "italian": "risposta",
+      "spanish": "respuesta"
+    },
+    {
+      "english": "question",
+      "polish": "pytanie",
+      "german": "Frage",
+      "italian": "domanda",
+      "spanish": "pregunta"
+    },
+    {
+      "english": "truth",
+      "polish": "prawda",
+      "german": "Wahrheit",
+      "italian": "verità",
+      "spanish": "verdad"
+    },
+    {
+      "english": "law",
+      "polish": "prawo",
+      "german": "Gesetz",
+      "italian": "legge",
+      "spanish": "ley"
+    },
+    {
+      "english": "rule",
+      "polish": "reguła",
+      "german": "Regel",
+      "italian": "regola",
+      "spanish": "regla"
+    },
+    {
+      "english": "right",
+      "polish": "dobrze",
+      "german": "rechts",
+      "italian": "destra",
+      "spanish": "derecha"
+    },
+    {
+      "english": "wrong",
+      "polish": "zły",
+      "german": "falsch",
+      "italian": "sbagliato",
+      "spanish": "incorrecto"
+    },
+    {
+      "english": "good",
+      "polish": "dobry",
+      "german": "gut",
+      "italian": "buono",
+      "spanish": "bueno"
+    },
+    {
+      "english": "evil",
+      "polish": "zło",
+      "german": "Böses",
+      "italian": "male",
+      "spanish": "mal"
+    },
+    {
+      "english": "harm",
+      "polish": "szkoda",
+      "german": "Schaden",
+      "italian": "danno",
+      "spanish": "daño"
+    },
+    {
+      "english": "hope",
+      "polish": "nadzieja",
+      "german": "Hoffnung",
+      "italian": "speranza",
+      "spanish": "esperanza"
+    },
+    {
+      "english": "fear",
+      "polish": "strach",
+      "german": "Angst",
+      "italian": "paura",
+      "spanish": "miedo"
+    },
+    {
+      "english": "hate",
+      "polish": "nienawiść",
+      "german": "hassen",
+      "italian": "odiare",
+      "spanish": "odiar"
+    },
+    {
+      "english": "joy",
+      "polish": "radość",
+      "german": "Freude",
+      "italian": "gioia",
+      "spanish": "alegría"
+    },
+    {
+      "english": "sadness",
+      "polish": "smutek",
+      "german": "Traurigkeit",
+      "italian": "tristezza",
+      "spanish": "tristeza"
+    },
+    {
+      "english": "anger",
+      "polish": "gniew",
+      "german": "Zorn",
+      "italian": "rabbia",
+      "spanish": "ira"
+    },
+    {
+      "english": "peace",
+      "polish": "pokój",
+      "german": "Frieden",
+      "italian": "pace",
+      "spanish": "paz"
+    },
+    {
+      "english": "war",
+      "polish": "wojna",
+      "german": "Krieg",
+      "italian": "guerra",
+      "spanish": "guerra"
+    },
+    {
+      "english": "death",
+      "polish": "śmierć",
+      "german": "Tod",
+      "italian": "morte",
+      "spanish": "muerte"
+    },
+    {
+      "english": "life",
+      "polish": "życie",
+      "german": "Leben",
+      "italian": "vita",
+      "spanish": "vida"
+    },
+    {
+      "english": "health",
+      "polish": "zdrowie",
+      "german": "Gesundheit",
+      "italian": "salute",
+      "spanish": "salud"
+    },
+    {
+      "english": "illness",
+      "polish": "choroba",
+      "german": "Krankheit",
+      "italian": "malattia",
+      "spanish": "enfermedad"
+    },
+    {
+      "english": "disease",
+      "polish": "choroba",
+      "german": "Krankheit",
+      "italian": "malattia",
+      "spanish": "enfermedad"
+    },
+    {
+      "english": "medicine",
+      "polish": "lekarka",
+      "german": "Medizin",
+      "italian": "medicina",
+      "spanish": "medicina"
+    },
+    {
+      "english": "pain",
+      "polish": "ból",
+      "german": "Schmerz",
+      "italian": "dolore",
+      "spanish": "dolor"
+    },
+    {
+      "english": "wound",
+      "polish": "rana",
+      "german": "Wunde",
+      "italian": "ferita",
+      "spanish": "herida"
+    },
+    {
+      "english": "blood",
+      "polish": "krew",
+      "german": "Blut",
+      "italian": "sangue",
+      "spanish": "sangre"
+    },
+    {
+      "english": "bone",
+      "polish": "kość",
+      "german": "Knochen",
+      "italian": "osso",
+      "spanish": "hueso"
+    },
+    {
+      "english": "skin",
+      "polish": "skóra",
+      "german": "Haut",
+      "italian": "pelle",
+      "spanish": "piel"
+    },
+    {
+      "english": "hair",
+      "polish": "włosy",
+      "german": "Haar",
+      "italian": "capelli",
+      "spanish": "cabello"
+    },
+    {
+      "english": "color",
+      "polish": "kolor",
+      "german": "Farbe",
+      "italian": "colore",
+      "spanish": "color"
+    },
+    {
+      "english": "light",
+      "polish": "lekki",
+      "german": "leicht",
+      "italian": "leggero",
+      "spanish": "ligero"
+    },
+    {
+      "english": "shadow",
+      "polish": "cień",
+      "german": "Schatten",
+      "italian": "ombra",
+      "spanish": "sombra"
+    },
+    {
+      "english": "sound",
+      "polish": "dźwięk",
+      "german": "Ton",
+      "italian": "suono",
+      "spanish": "sonido"
+    },
+    {
+      "english": "noise",
+      "polish": "hałas",
+      "german": "Geräusch",
+      "italian": "rumore",
+      "spanish": "ruido"
+    },
+    {
+      "english": "music",
+      "polish": "muzyka",
+      "german": "Musik",
+      "italian": "musica",
+      "spanish": "música"
+    },
+    {
+      "english": "song",
+      "polish": "piosenka",
+      "german": "Lied",
+      "italian": "canzone",
+      "spanish": "canción"
+    },
+    {
+      "english": "dance",
+      "polish": "taniec",
+      "german": "Tanz",
+      "italian": "danza",
+      "spanish": "baile"
+    },
+    {
+      "english": "art",
+      "polish": "sztuka",
+      "german": "Kunst",
+      "italian": "arte",
+      "spanish": "arte"
+    },
+    {
+      "english": "picture",
+      "polish": "obraz",
+      "german": "Bild",
+      "italian": "quadro",
+      "spanish": "cuadro"
+    },
+    {
+      "english": "movie",
+      "polish": "film",
+      "german": "Film",
+      "italian": "film",
+      "spanish": "película"
+    },
+    {
+      "english": "game",
+      "polish": "gra",
+      "german": "Spiel",
+      "italian": "gioco",
+      "spanish": "juego"
+    },
+    {
+      "english": "sport",
+      "polish": "sport",
+      "german": "Sport",
+      "italian": "sport",
+      "spanish": "deporte"
+    },
+    {
+      "english": "fun",
+      "polish": "zabawa",
+      "german": "spaß",
+      "italian": "diversione",
+      "spanish": "diversión"
+    },
+    {
+      "english": "joke",
+      "polish": "żart",
+      "german": "Witz",
+      "italian": "scherzo",
+      "spanish": "broma"
+    },
+    {
+      "english": "story",
+      "polish": "historia",
+      "german": "Geschichte",
+      "italian": "storia",
+      "spanish": "historia"
+    },
+    {
+      "english": "tale",
+      "polish": "opowieść",
+      "german": "Geschichte",
+      "italian": "racconto",
+      "spanish": "cuento"
+    },
+    {
+      "english": "dream",
+      "polish": "sen",
+      "german": "Traum",
+      "italian": "sogno",
+      "spanish": "sueño"
+    },
+    {
+      "english": "sleep",
+      "polish": "sen",
+      "german": "Schlaf",
+      "italian": "sonno",
+      "spanish": "sueño"
+    },
+    {
+      "english": "rest",
+      "polish": "odpoczynek",
+      "german": "Ruhe",
+      "italian": "riposo",
+      "spanish": "descanso"
+    },
+    {
+      "english": "effort",
+      "polish": "wysiłek",
+      "german": "Bemühung",
+      "italian": "sforzo",
+      "spanish": "esfuerzo"
+    },
+    {
+      "english": "strength",
+      "polish": "siła",
+      "german": "Kraft",
+      "italian": "forza",
+      "spanish": "fuerza"
+    },
+    {
+      "english": "weakness",
+      "polish": "słabość",
+      "german": "Schwäche",
+      "italian": "debolezza",
+      "spanish": "debilidad"
+    },
+    {
+      "english": "power",
+      "polish": "moc",
+      "german": "Kraft",
+      "italian": "potenza",
+      "spanish": "poder"
+    },
+    {
+      "english": "energy",
+      "polish": "energia",
+      "german": "Energie",
+      "italian": "energia",
+      "spanish": "energía"
+    },
+    {
+      "english": "fire",
+      "polish": "ogień",
+      "german": "Feuer",
+      "italian": "fuoco",
+      "spanish": "fuego"
+    },
+    {
+      "english": "earth",
+      "polish": "ziemia",
+      "german": "Erde",
+      "italian": "terra",
+      "spanish": "tierra"
+    },
+    {
+      "english": "air",
+      "polish": "powietrze",
+      "german": "Luft",
+      "italian": "aria",
+      "spanish": "aire"
+    },
+    {
+      "english": "sky",
+      "polish": "niebo",
+      "german": "Himmel",
+      "italian": "cielo",
+      "spanish": "cielo"
+    },
+    {
+      "english": "cloud",
+      "polish": "chmura",
+      "german": "Wolke",
+      "italian": "nube",
+      "spanish": "nube"
+    },
+    {
+      "english": "rain",
+      "polish": "deszcz",
+      "german": "Regen",
+      "italian": "pioggia",
+      "spanish": "lluvia"
+    },
+    {
+      "english": "wind",
+      "polish": "wiatr",
+      "german": "Wind",
+      "italian": "vento",
+      "spanish": "viento"
+    },
+    {
+      "english": "snow",
+      "polish": "śnieg",
+      "german": "Schnee",
+      "italian": "neve",
+      "spanish": "nieve"
+    },
+    {
+      "english": "storm",
+      "polish": "burza",
+      "german": "Sturm",
+      "italian": "tempesta",
+      "spanish": "tormenta"
+    },
+    {
+      "english": "sun",
+      "polish": "słońce",
+      "german": "Sonne",
+      "italian": "sole",
+      "spanish": "sol"
+    },
+    {
+      "english": "moon",
+      "polish": "księżyc",
+      "german": "Mond",
+      "italian": "luna",
+      "spanish": "luna"
+    },
+    {
+      "english": "star",
+      "polish": "gwiazda",
+      "german": "Stern",
+      "italian": "stella",
+      "spanish": "estrella"
+    },
+    {
+      "english": "weather",
+      "polish": "pogoda",
+      "german": "Wetter",
+      "italian": "tempo",
+      "spanish": "clima"
+    },
+    {
+      "english": "hot",
+      "polish": "gorący",
+      "german": "heiß",
+      "italian": "caldo",
+      "spanish": "caliente"
+    },
+    {
+      "english": "cold",
+      "polish": "zimny",
+      "german": "kalt",
+      "italian": "freddo",
+      "spanish": "frío"
+    },
+    {
+      "english": "warm",
+      "polish": "ciepły",
+      "german": "warm",
+      "italian": "tiepido",
+      "spanish": "tibio"
+    },
+    {
+      "english": "cool",
+      "polish": "chłodny",
+      "german": "kühl",
+      "italian": "fresco",
+      "spanish": "fresco"
+    },
+    {
+      "english": "dry",
+      "polish": "suchy",
+      "german": "trocken",
+      "italian": "asciutto",
+      "spanish": "seco"
+    },
+    {
+      "english": "wet",
+      "polish": "mokry",
+      "german": "nass",
+      "italian": "bagnato",
+      "spanish": "mojado"
+    },
+    {
+      "english": "dirt",
+      "polish": "brud",
+      "german": "Schmutz",
+      "italian": "sporco",
+      "spanish": "suciedad"
+    },
+    {
+      "english": "mud",
+      "polish": "błoto",
+      "german": "Schlamm",
+      "italian": "fango",
+      "spanish": "lodo"
+    },
+    {
+      "english": "sand",
+      "polish": "piasek",
+      "german": "Sand",
+      "italian": "sabbia",
+      "spanish": "arena"
+    },
+    {
+      "english": "rock",
+      "polish": "skała",
+      "german": "Stein",
+      "italian": "roccia",
+      "spanish": "roca"
+    },
+    {
+      "english": "stone",
+      "polish": "kamień",
+      "german": "Stein",
+      "italian": "pietra",
+      "spanish": "piedra"
+    },
+    {
+      "english": "metal",
+      "polish": "metal",
+      "german": "Metall",
+      "italian": "metallo",
+      "spanish": "metal"
+    },
+    {
+      "english": "wood",
+      "polish": "drewno",
+      "german": "Holz",
+      "italian": "legno",
+      "spanish": "madera"
+    },
+    {
+      "english": "cloth",
+      "polish": "tkanina",
+      "german": "Stoff",
+      "italian": "tessuto",
+      "spanish": "tela"
+    },
+    {
+      "english": "leather",
+      "polish": "skóra",
+      "german": "Leder",
+      "italian": "pelle",
+      "spanish": "cuero"
+    },
+    {
+      "english": "plastic",
+      "polish": "plastik",
+      "german": "Kunststoff",
+      "italian": "plastica",
+      "spanish": "plástico"
+    },
+    {
+      "english": "rubber",
+      "polish": "guma",
+      "german": "Gummi",
+      "italian": "gomma",
+      "spanish": "goma"
+    },
+    {
+      "english": "steel",
+      "polish": "stal",
+      "german": "Stahl",
+      "italian": "acciaio",
+      "spanish": "acero"
+    },
+    {
+      "english": "gold",
+      "polish": "złoto",
+      "german": "Gold",
+      "italian": "oro",
+      "spanish": "oro"
+    },
+    {
+      "english": "silver",
+      "polish": "srebro",
+      "german": "Silber",
+      "italian": "argento",
+      "spanish": "plata"
+    },
+    {
+      "english": "copper",
+      "polish": "miedź",
+      "german": "Kupfer",
+      "italian": "rame",
+      "spanish": "cobre"
+    },
+    {
+      "english": "bad",
+      "polish": "zły",
+      "german": "schlecht",
+      "italian": "cattivo",
+      "spanish": "malo"
+    },
+    {
+      "english": "big",
+      "polish": "duży",
+      "german": "groß",
+      "italian": "grande",
+      "spanish": "grande"
+    },
+    {
+      "english": "small",
+      "polish": "mały",
+      "german": "klein",
+      "italian": "piccolo",
+      "spanish": "pequeño"
+    },
+    {
+      "english": "large",
+      "polish": "duży",
+      "german": "groß",
+      "italian": "grande",
+      "spanish": "grande"
+    },
+    {
+      "english": "little",
+      "polish": "mały",
+      "german": "klein",
+      "italian": "piccolo",
+      "spanish": "pequeño"
+    },
+    {
+      "english": "long",
+      "polish": "długi",
+      "german": "lang",
+      "italian": "lungo",
+      "spanish": "largo"
+    },
+    {
+      "english": "short",
+      "polish": "krótki",
+      "german": "kurz",
+      "italian": "corto",
+      "spanish": "corto"
+    },
+    {
+      "english": "high",
+      "polish": "wysoki",
+      "german": "hoch",
+      "italian": "alto",
+      "spanish": "alto"
+    },
+    {
+      "english": "low",
+      "polish": "niski",
+      "german": "niedrig",
+      "italian": "basso",
+      "spanish": "bajo"
+    },
+    {
+      "english": "tall",
+      "polish": "wysoki",
+      "german": "groß",
+      "italian": "alto",
+      "spanish": "alto"
+    },
+    {
+      "english": "deep",
+      "polish": "głęboki",
+      "german": "tief",
+      "italian": "profondo",
+      "spanish": "profundo"
+    },
+    {
+      "english": "wide",
+      "polish": "szeroki",
+      "german": "breit",
+      "italian": "largo",
+      "spanish": "ancho"
+    },
+    {
+      "english": "narrow",
+      "polish": "wąski",
+      "german": "eng",
+      "italian": "stretto",
+      "spanish": "estrecho"
+    },
+    {
+      "english": "thick",
+      "polish": "gruby",
+      "german": "dick",
+      "italian": "spesso",
+      "spanish": "grueso"
+    },
+    {
+      "english": "thin",
+      "polish": "cienki",
+      "german": "dünn",
+      "italian": "sottile",
+      "spanish": "delgado"
+    },
+    {
+      "english": "heavy",
+      "polish": "ciężki",
+      "german": "schwer",
+      "italian": "pesante",
+      "spanish": "pesado"
+    },
+    {
+      "english": "strong",
+      "polish": "silny",
+      "german": "stark",
+      "italian": "forte",
+      "spanish": "fuerte"
+    },
+    {
+      "english": "weak",
+      "polish": "słaby",
+      "german": "schwach",
+      "italian": "debole",
+      "spanish": "débil"
+    },
+    {
+      "english": "fast",
+      "polish": "szybko",
+      "german": "schnell",
+      "italian": "veloce",
+      "spanish": "rápido"
+    },
+    {
+      "english": "slow",
+      "polish": "wolny",
+      "german": "langsam",
+      "italian": "lento",
+      "spanish": "lento"
+    },
+    {
+      "english": "quick",
+      "polish": "szybki",
+      "german": "schnell",
+      "italian": "veloce",
+      "spanish": "rápido"
+    },
+    {
+      "english": "new",
+      "polish": "nowy",
+      "german": "neu",
+      "italian": "nuovo",
+      "spanish": "nuevo"
+    },
+    {
+      "english": "old",
+      "polish": "stary",
+      "german": "alt",
+      "italian": "vecchio",
+      "spanish": "viejo"
+    },
+    {
+      "english": "young",
+      "polish": "młody",
+      "german": "jung",
+      "italian": "giovane",
+      "spanish": "joven"
+    },
+    {
+      "english": "ancient",
+      "polish": "starożytny",
+      "german": "antik",
+      "italian": "antico",
+      "spanish": "antiguo"
+    },
+    {
+      "english": "modern",
+      "polish": "nowoczesny",
+      "german": "modern",
+      "italian": "moderno",
+      "spanish": "moderno"
+    },
+    {
+      "english": "clean",
+      "polish": "czysty",
+      "german": "sauber",
+      "italian": "pulito",
+      "spanish": "limpio"
+    },
+    {
+      "english": "dirty",
+      "polish": "brudny",
+      "german": "schmutzig",
+      "italian": "sporco",
+      "spanish": "sucio"
+    },
+    {
+      "english": "fresh",
+      "polish": "świeży",
+      "german": "frisch",
+      "italian": "fresco",
+      "spanish": "fresco"
+    },
+    {
+      "english": "stale",
+      "polish": "przedawniony",
+      "german": "abgestanden",
+      "italian": "stantio",
+      "spanish": "rancio"
+    },
+    {
+      "english": "bright",
+      "polish": "jasny",
+      "german": "hell",
+      "italian": "luminoso",
+      "spanish": "brillante"
+    },
+    {
+      "english": "dark",
+      "polish": "ciemny",
+      "german": "dunkel",
+      "italian": "scuro",
+      "spanish": "oscuro"
+    },
+    {
+      "english": "full",
+      "polish": "pełny",
+      "german": "voll",
+      "italian": "pieno",
+      "spanish": "lleno"
+    },
+    {
+      "english": "empty",
+      "polish": "pusty",
+      "german": "leer",
+      "italian": "vuoto",
+      "spanish": "vacío"
+    },
+    {
+      "english": "rich",
+      "polish": "bogaty",
+      "german": "reich",
+      "italian": "ricco",
+      "spanish": "rico"
+    },
+    {
+      "english": "poor",
+      "polish": "biedny",
+      "german": "arm",
+      "italian": "povero",
+      "spanish": "pobre"
+    },
+    {
+      "english": "happy",
+      "polish": "szczęśliwy",
+      "german": "glücklich",
+      "italian": "felice",
+      "spanish": "feliz"
+    },
+    {
+      "english": "sad",
+      "polish": "smutny",
+      "german": "traurig",
+      "italian": "triste",
+      "spanish": "triste"
+    },
+    {
+      "english": "glad",
+      "polish": "rad",
+      "german": "froh",
+      "italian": "contento",
+      "spanish": "contento"
+    },
+    {
+      "english": "sorry",
+      "polish": "przepraszam",
+      "german": "tut mir leid",
+      "italian": "dispiaciuto",
+      "spanish": "arrepentido"
+    },
+    {
+      "english": "angry",
+      "polish": "gniewny",
+      "german": "wütend",
+      "italian": "arrabbiato",
+      "spanish": "enojado"
+    },
+    {
+      "english": "calm",
+      "polish": "spokojny",
+      "german": "ruhig",
+      "italian": "calmo",
+      "spanish": "tranquilo"
+    },
+    {
+      "english": "smart",
+      "polish": "mądry",
+      "german": "intelligent",
+      "italian": "intelligente",
+      "spanish": "inteligente"
+    },
+    {
+      "english": "stupid",
+      "polish": "głupi",
+      "german": "dumm",
+      "italian": "stupido",
+      "spanish": "estúpido"
+    },
+    {
+      "english": "wise",
+      "polish": "mądry",
+      "german": "weise",
+      "italian": "saggio",
+      "spanish": "sabio"
+    },
+    {
+      "english": "foolish",
+      "polish": "głupi",
+      "german": "töricht",
+      "italian": "sciocco",
+      "spanish": "tonto"
+    },
+    {
+      "english": "kind",
+      "polish": "miły",
+      "german": "freundlich",
+      "italian": "gentile",
+      "spanish": "amable"
+    },
+    {
+      "english": "cruel",
+      "polish": "okrutny",
+      "german": "grausam",
+      "italian": "crudele",
+      "spanish": "cruel"
+    },
+    {
+      "english": "gentle",
+      "polish": "delikatny",
+      "german": "sanft",
+      "italian": "dolce",
+      "spanish": "suave"
+    },
+    {
+      "english": "rough",
+      "polish": "surowy",
+      "german": "rau",
+      "italian": "ruvido",
+      "spanish": "áspero"
+    },
+    {
+      "english": "soft",
+      "polish": "miękki",
+      "german": "weich",
+      "italian": "morbido",
+      "spanish": "suave"
+    },
+    {
+      "english": "hard",
+      "polish": "trudny",
+      "german": "hart",
+      "italian": "duro",
+      "spanish": "duro"
+    },
+    {
+      "english": "smooth",
+      "polish": "gładki",
+      "german": "glatt",
+      "italian": "liscio",
+      "spanish": "liso"
+    },
+    {
+      "english": "beautiful",
+      "polish": "piękny",
+      "german": "schön",
+      "italian": "bellissimo",
+      "spanish": "hermoso"
+    },
+    {
+      "english": "ugly",
+      "polish": "brzydki",
+      "german": "hässlich",
+      "italian": "brutto",
+      "spanish": "feo"
+    },
+    {
+      "english": "pretty",
+      "polish": "ładnie",
+      "german": "hübsch",
+      "italian": "carino",
+      "spanish": "bonito"
+    },
+    {
+      "english": "handsome",
+      "polish": "przystojny",
+      "german": "gutaussehend",
+      "italian": "bello",
+      "spanish": "guapo"
+    },
+    {
+      "english": "lovely",
+      "polish": "miły",
+      "german": "lieblich",
+      "italian": "affascinante",
+      "spanish": "encantador"
+    },
+    {
+      "english": "terrible",
+      "polish": "okropny",
+      "german": "furchtbar",
+      "italian": "terribile",
+      "spanish": "terrible"
+    },
+    {
+      "english": "wonderful",
+      "polish": "wspaniały",
+      "german": "wunderbar",
+      "italian": "meraviglioso",
+      "spanish": "maravilloso"
+    },
+    {
+      "english": "awful",
+      "polish": "straszny",
+      "german": "furchtbar",
+      "italian": "terribile",
+      "spanish": "terrible"
+    },
+    {
+      "english": "fantastic",
+      "polish": "fantastyczny",
+      "german": "fantastisch",
+      "italian": "fantastico",
+      "spanish": "fantástico"
+    },
+    {
+      "english": "horrible",
+      "polish": "przerażający",
+      "german": "schrecklich",
+      "italian": "orribile",
+      "spanish": "horrible"
+    },
+    {
+      "english": "nice",
+      "polish": "sympatyczny",
+      "german": "nett",
+      "italian": "simpatico",
+      "spanish": "simpático"
+    },
+    {
+      "english": "pleasant",
+      "polish": "przyjemny",
+      "german": "angenehm",
+      "italian": "piacevole",
+      "spanish": "agradable"
+    },
+    {
+      "english": "rude",
+      "polish": "niegrzeczny",
+      "german": "unhöflich",
+      "italian": "scortese",
+      "spanish": "grosero"
+    },
+    {
+      "english": "polite",
+      "polish": "grzeczny",
+      "german": "höflich",
+      "italian": "educato",
+      "spanish": "educado"
+    },
+    {
+      "english": "honest",
+      "polish": "szczery",
+      "german": "ehrlich",
+      "italian": "onesto",
+      "spanish": "honesto"
+    },
+    {
+      "english": "false",
+      "polish": "fałszywy",
+      "german": "falsch",
+      "italian": "falso",
+      "spanish": "falso"
+    },
+    {
+      "english": "true",
+      "polish": "prawdziwy",
+      "german": "wahr",
+      "italian": "vero",
+      "spanish": "verdadero"
+    },
+    {
+      "english": "real",
+      "polish": "rzeczywisty",
+      "german": "echt",
+      "italian": "reale",
+      "spanish": "real"
+    },
+    {
+      "english": "fake",
+      "polish": "podrobiony",
+      "german": "gefälscht",
+      "italian": "fasullo",
+      "spanish": "falso"
+    },
+    {
+      "english": "correct",
+      "polish": "poprawny",
+      "german": "korrekt",
+      "italian": "corretto",
+      "spanish": "correcto"
+    },
+    {
+      "english": "red",
+      "polish": "czerwony",
+      "german": "rot",
+      "italian": "rosso",
+      "spanish": "rojo"
+    },
+    {
+      "english": "blue",
+      "polish": "niebieski",
+      "german": "blau",
+      "italian": "blu",
+      "spanish": "azul"
+    },
+    {
+      "english": "green",
+      "polish": "zielony",
+      "german": "grün",
+      "italian": "verde",
+      "spanish": "verde"
+    },
+    {
+      "english": "yellow",
+      "polish": "żółty",
+      "german": "gelb",
+      "italian": "giallo",
+      "spanish": "amarillo"
+    },
+    {
+      "english": "black",
+      "polish": "czarny",
+      "german": "schwarz",
+      "italian": "nero",
+      "spanish": "negro"
+    },
+    {
+      "english": "white",
+      "polish": "biały",
+      "german": "weiß",
+      "italian": "bianco",
+      "spanish": "blanco"
+    },
+    {
+      "english": "gray",
+      "polish": "szary",
+      "german": "grau",
+      "italian": "grigio",
+      "spanish": "gris"
+    },
+    {
+      "english": "brown",
+      "polish": "brązowy",
+      "german": "braun",
+      "italian": "marrone",
+      "spanish": "marrón"
+    },
+    {
+      "english": "pink",
+      "polish": "różowy",
+      "german": "rosa",
+      "italian": "rosa",
+      "spanish": "rosa"
+    },
+    {
+      "english": "purple",
+      "polish": "fioletowy",
+      "german": "violett",
+      "italian": "viola",
+      "spanish": "púrpura"
+    },
+    {
+      "english": "loud",
+      "polish": "głośny",
+      "german": "laut",
+      "italian": "forte",
+      "spanish": "fuerte"
+    },
+    {
+      "english": "quiet",
+      "polish": "cichy",
+      "german": "leise",
+      "italian": "tranquillo",
+      "spanish": "tranquilo"
+    },
+    {
+      "english": "silent",
+      "polish": "milczący",
+      "german": "stumm",
+      "italian": "silenzioso",
+      "spanish": "silencioso"
+    },
+    {
+      "english": "noisy",
+      "polish": "hałaśliwy",
+      "german": "laut",
+      "italian": "rumoroso",
+      "spanish": "ruidoso"
+    },
+    {
+      "english": "busy",
+      "polish": "zajęty",
+      "german": "beschäftigt",
+      "italian": "occupato",
+      "spanish": "ocupado"
+    },
+    {
+      "english": "free",
+      "polish": "wolny",
+      "german": "frei",
+      "italian": "libero",
+      "spanish": "libre"
+    },
+    {
+      "english": "possible",
+      "polish": "możliwy",
+      "german": "möglich",
+      "italian": "possibile",
+      "spanish": "posible"
+    },
+    {
+      "english": "impossible",
+      "polish": "niemożliwy",
+      "german": "unmöglich",
+      "italian": "impossibile",
+      "spanish": "imposible"
+    },
+    {
+      "english": "lucky",
+      "polish": "szczęśliwy",
+      "german": "glücklich",
+      "italian": "fortunato",
+      "spanish": "afortunado"
+    },
+    {
+      "english": "unlucky",
+      "polish": "pechowy",
+      "german": "unglücklich",
+      "italian": "sfortunato",
+      "spanish": "desafortunado"
+    },
+    {
+      "english": "safe",
+      "polish": "bezpieczny",
+      "german": "sicher",
+      "italian": "sicuro",
+      "spanish": "seguro"
+    },
+    {
+      "english": "dangerous",
+      "polish": "niebezpieczny",
+      "german": "gefährlich",
+      "italian": "pericoloso",
+      "spanish": "peligroso"
+    },
+    {
+      "english": "brave",
+      "polish": "odważny",
+      "german": "tapfer",
+      "italian": "coraggioso",
+      "spanish": "valiente"
+    },
+    {
+      "english": "coward",
+      "polish": "tchórz",
+      "german": "Feigheit",
+      "italian": "vigliacco",
+      "spanish": "cobarde"
+    },
+    {
+      "english": "bold",
+      "polish": "śmiały",
+      "german": "kühn",
+      "italian": "audace",
+      "spanish": "atrevido"
+    },
+    {
+      "english": "shy",
+      "polish": "nieśmiały",
+      "german": "schüchtern",
+      "italian": "timido",
+      "spanish": "tímido"
+    },
+    {
+      "english": "careful",
+      "polish": "ostrożny",
+      "german": "vorsichtig",
+      "italian": "attento",
+      "spanish": "cuidadoso"
+    },
+    {
+      "english": "careless",
+      "polish": "niedbalny",
+      "german": "unvorsichtig",
+      "italian": "negligente",
+      "spanish": "descuidado"
+    },
+    {
+      "english": "active",
+      "polish": "aktywny",
+      "german": "aktiv",
+      "italian": "attivo",
+      "spanish": "activo"
+    },
+    {
+      "english": "lazy",
+      "polish": "leniwy",
+      "german": "faul",
+      "italian": "pigro",
+      "spanish": "perezoso"
+    },
+    {
+      "english": "proud",
+      "polish": "dumny",
+      "german": "stolz",
+      "italian": "orgoglioso",
+      "spanish": "orgulloso"
+    },
+    {
+      "english": "humble",
+      "polish": "pokorny",
+      "german": "demütig",
+      "italian": "umile",
+      "spanish": "humilde"
+    },
+    {
+      "english": "arrogant",
+      "polish": "arogancki",
+      "german": "arrogant",
+      "italian": "arrogante",
+      "spanish": "arrogante"
+    },
+    {
+      "english": "modest",
+      "polish": "skromny",
+      "german": "bescheiden",
+      "italian": "modesto",
+      "spanish": "modesto"
+    },
+    {
+      "english": "serious",
+      "polish": "poważny",
+      "german": "ernst",
+      "italian": "serio",
+      "spanish": "serio"
+    },
+    {
+      "english": "funny",
+      "polish": "śmieszny",
+      "german": "lustig",
+      "italian": "divertente",
+      "spanish": "divertido"
+    },
+    {
+      "english": "silly",
+      "polish": "głupi",
+      "german": "albern",
+      "italian": "sciocco",
+      "spanish": "tonto"
+    },
+    {
+      "english": "strange",
+      "polish": "dziwny",
+      "german": "seltsam",
+      "italian": "strano",
+      "spanish": "extraño"
+    },
+    {
+      "english": "familiar",
+      "polish": "znany",
+      "german": "vertraut",
+      "italian": "familiare",
+      "spanish": "familiar"
+    },
+    {
+      "english": "weird",
+      "polish": "dziwny",
+      "german": "seltsam",
+      "italian": "strano",
+      "spanish": "raro"
+    },
+    {
+      "english": "normal",
+      "polish": "normalny",
+      "german": "normal",
+      "italian": "normale",
+      "spanish": "normal"
+    },
+    {
+      "english": "unusual",
+      "polish": "niezwykły",
+      "german": "ungewöhnlich",
+      "italian": "insolito",
+      "spanish": "inusual"
+    },
+    {
+      "english": "common",
+      "polish": "pospolity",
+      "german": "gemein",
+      "italian": "comune",
+      "spanish": "común"
+    },
+    {
+      "english": "rare",
+      "polish": "rzadki",
+      "german": "selten",
+      "italian": "raro",
+      "spanish": "raro"
+    },
+    {
+      "english": "famous",
+      "polish": "sławny",
+      "german": "berühmt",
+      "italian": "celebre",
+      "spanish": "famoso"
+    },
+    {
+      "english": "unknown",
+      "polish": "nieznany",
+      "german": "unbekannt",
+      "italian": "sconosciuto",
+      "spanish": "desconocido"
+    },
+    {
+      "english": "known",
+      "polish": "znany",
+      "german": "bekannt",
+      "italian": "noto",
+      "spanish": "conocido"
+    },
+    {
+      "english": "obvious",
+      "polish": "oczywisty",
+      "german": "offensichtlich",
+      "italian": "ovvio",
+      "spanish": "obvio"
+    },
+    {
+      "english": "hidden",
+      "polish": "ukryty",
+      "german": "verborgen",
+      "italian": "nascosto",
+      "spanish": "escondido"
+    },
+    {
+      "english": "closed",
+      "polish": "zamknięty",
+      "german": "geschlossen",
+      "italian": "chiuso",
+      "spanish": "cerrado"
+    },
+    {
+      "english": "broken",
+      "polish": "zepsuty",
+      "german": "gebrochen",
+      "italian": "rotto",
+      "spanish": "roto"
+    },
+    {
+      "english": "fixed",
+      "polish": "naprawiony",
+      "german": "fest",
+      "italian": "fisso",
+      "spanish": "fijo"
+    },
+    {
+      "english": "whole",
+      "polish": "cały",
+      "german": "ganz",
+      "italian": "intero",
+      "spanish": "entero"
+    },
+    {
+      "english": "complete",
+      "polish": "kompletny",
+      "german": "vollständig",
+      "italian": "completo",
+      "spanish": "completo"
+    },
+    {
+      "english": "finished",
+      "polish": "skończony",
+      "german": "fertig",
+      "italian": "finito",
+      "spanish": "terminado"
+    },
+    {
+      "english": "unfinished",
+      "polish": "niezakończony",
+      "german": "unvollendet",
+      "italian": "incompiuto",
+      "spanish": "inacabado"
+    },
+    {
+      "english": "ready",
+      "polish": "gotowy",
+      "german": "bereit",
+      "italian": "pronto",
+      "spanish": "listo"
+    },
+    {
+      "english": "prepared",
+      "polish": "przygotowany",
+      "german": "vorbereitet",
+      "italian": "preparato",
+      "spanish": "preparado"
+    },
+    {
+      "english": "easy",
+      "polish": "łatwy",
+      "german": "leicht",
+      "italian": "facile",
+      "spanish": "fácil"
+    },
+    {
+      "english": "difficult",
+      "polish": "trudny",
+      "german": "schwierig",
+      "italian": "difficile",
+      "spanish": "difícil"
+    },
+    {
+      "english": "simple",
+      "polish": "prosty",
+      "german": "einfach",
+      "italian": "semplice",
+      "spanish": "simple"
+    },
+    {
+      "english": "complex",
+      "polish": "skomplikowany",
+      "german": "komplex",
+      "italian": "complesso",
+      "spanish": "complejo"
+    },
+    {
+      "english": "near",
+      "polish": "blisko",
+      "german": "in der Nähe",
+      "italian": "vicino",
+      "spanish": "cerca"
+    },
+    {
+      "english": "far",
+      "polish": "daleko",
+      "german": "weit",
+      "italian": "lontano",
+      "spanish": "lejos"
+    },
+    {
+      "english": "close",
+      "polish": "blisko",
+      "german": "nah",
+      "italian": "vicino",
+      "spanish": "cercano"
+    },
+    {
+      "english": "distant",
+      "polish": "odległy",
+      "german": "entfernt",
+      "italian": "lontano",
+      "spanish": "lejano"
+    },
+    {
+      "english": "next",
+      "polish": "następny",
+      "german": "nächste",
+      "italian": "prossimo",
+      "spanish": "siguiente"
+    },
+    {
+      "english": "last",
+      "polish": "ostatni",
+      "german": "letzte",
+      "italian": "ultimo",
+      "spanish": "último"
+    },
+    {
+      "english": "first",
+      "polish": "pierwszy",
+      "german": "erste",
+      "italian": "primo",
+      "spanish": "primero"
+    },
+    {
+      "english": "other",
+      "polish": "inny",
+      "german": "andere",
+      "italian": "altro",
+      "spanish": "otro"
+    },
+    {
+      "english": "same",
+      "polish": "taki sam",
+      "german": "gleich",
+      "italian": "stesso",
+      "spanish": "mismo"
+    },
+    {
+      "english": "different",
+      "polish": "inny",
+      "german": "verschieden",
+      "italian": "diverso",
+      "spanish": "diferente"
+    },
+    {
+      "english": "equal",
+      "polish": "równy",
+      "german": "gleich",
+      "italian": "uguale",
+      "spanish": "igual"
+    },
+    {
+      "english": "unequal",
+      "polish": "nierówny",
+      "german": "ungleich",
+      "italian": "disuguale",
+      "spanish": "desigual"
+    },
+    {
+      "english": "similar",
+      "polish": "podobny",
+      "german": "ähnlich",
+      "italian": "simile",
+      "spanish": "similar"
+    },
+    {
+      "english": "opposite",
+      "polish": "przeciwnie",
+      "german": "Gegenteil",
+      "italian": "opposto",
+      "spanish": "opuesto"
+    },
+    {
+      "english": "contrary",
+      "polish": "przeciwnie",
+      "german": "Gegenteil",
+      "italian": "contrario",
+      "spanish": "contrario"
+    },
+    {
+      "english": "sweet",
+      "polish": "słodki",
+      "german": "süß",
+      "italian": "dolce",
+      "spanish": "dulce"
+    },
+    {
+      "english": "sour",
+      "polish": "kwaśny",
+      "german": "sauer",
+      "italian": "acido",
+      "spanish": "agrio"
+    },
+    {
+      "english": "bitter",
+      "polish": "gorzki",
+      "german": "bitter",
+      "italian": "amaro",
+      "spanish": "amargo"
+    },
+    {
+      "english": "salty",
+      "polish": "słony",
+      "german": "salzig",
+      "italian": "salato",
+      "spanish": "salado"
+    },
+    {
+      "english": "spicy",
+      "polish": "ostry",
+      "german": "würzig",
+      "italian": "piccante",
+      "spanish": "picante"
+    },
+    {
+      "english": "mild",
+      "polish": "łagodny",
+      "german": "mild",
+      "italian": "mite",
+      "spanish": "suave"
+    },
+    {
+      "english": "sharp",
+      "polish": "ostry",
+      "german": "scharf",
+      "italian": "affilato",
+      "spanish": "afilado"
+    },
+    {
+      "english": "dull",
+      "polish": "tępy",
+      "german": "stumpf",
+      "italian": "opaco",
+      "spanish": "opaco"
+    },
+    {
+      "english": "keen",
+      "polish": "sprytny",
+      "german": "Scharfsinn",
+      "italian": "acuto",
+      "spanish": "perspicaz"
+    },
+    {
+      "english": "blunt",
+      "polish": "tępy",
+      "german": "stumpf",
+      "italian": "smussato",
+      "spanish": "romo"
+    },
+    {
+      "english": "round",
+      "polish": "okrągły",
+      "german": "rund",
+      "italian": "rotondo",
+      "spanish": "redondo"
+    },
+    {
+      "english": "square",
+      "polish": "kwadratowy",
+      "german": "Quadrat",
+      "italian": "quadrato",
+      "spanish": "cuadrado"
+    },
+    {
+      "english": "flat",
+      "polish": "płaski",
+      "german": "flach",
+      "italian": "piatto",
+      "spanish": "plano"
+    },
+    {
+      "english": "curved",
+      "polish": "zakrzywiony",
+      "german": "gekrümmt",
+      "italian": "curvo",
+      "spanish": "curvado"
+    },
+    {
+      "english": "straight",
+      "polish": "prosty",
+      "german": "gerade",
+      "italian": "diritto",
+      "spanish": "recto"
+    },
+    {
+      "english": "bent",
+      "polish": "wygięty",
+      "german": "gebogen",
+      "italian": "curvato",
+      "spanish": "doblado"
+    },
+    {
+      "english": "twisted",
+      "polish": "skręcony",
+      "german": "verdreht",
+      "italian": "attorcigliato",
+      "spanish": "retorcido"
+    },
+    {
+      "english": "very",
+      "polish": "bardzo",
+      "german": "sehr",
+      "italian": "molto",
+      "spanish": "muy"
+    },
+    {
+      "english": "not",
+      "polish": "nie",
+      "german": "nicht",
+      "italian": "non",
+      "spanish": "no"
+    },
+    {
+      "english": "so",
+      "polish": "więc",
+      "german": "so",
+      "italian": "così",
+      "spanish": "así"
+    },
+    {
+      "english": "just",
+      "polish": "właśnie",
+      "german": "gerade",
+      "italian": "appena",
+      "spanish": "justo"
+    },
+    {
+      "english": "only",
+      "polish": "tylko",
+      "german": "nur",
+      "italian": "solo",
+      "spanish": "solo"
+    },
+    {
+      "english": "also",
+      "polish": "też",
+      "german": "auch",
+      "italian": "anche",
+      "spanish": "también"
+    },
+    {
+      "english": "too",
+      "polish": "też",
+      "german": "auch",
+      "italian": "anche",
+      "spanish": "también"
+    },
+    {
+      "english": "as",
+      "polish": "jako",
+      "german": "wie",
+      "italian": "come",
+      "spanish": "como"
+    },
+    {
+      "english": "well",
+      "polish": "dobrze",
+      "german": "gut",
+      "italian": "bene",
+      "spanish": "bien"
+    },
+    {
+      "english": "better",
+      "polish": "lepiej",
+      "german": "besser",
+      "italian": "meglio",
+      "spanish": "mejor"
+    },
+    {
+      "english": "best",
+      "polish": "najlepiej",
+      "german": "am besten",
+      "italian": "il meglio",
+      "spanish": "mejor"
+    },
+    {
+      "english": "badly",
+      "polish": "źle",
+      "german": "schlecht",
+      "italian": "male",
+      "spanish": "mal"
+    },
+    {
+      "english": "worse",
+      "polish": "gorzej",
+      "german": "schlechter",
+      "italian": "peggio",
+      "spanish": "peor"
+    },
+    {
+      "english": "worst",
+      "polish": "najgorzej",
+      "german": "am schlechtesten",
+      "italian": "il peggio",
+      "spanish": "peor"
+    },
+    {
+      "english": "slowly",
+      "polish": "powoli",
+      "german": "langsam",
+      "italian": "lentamente",
+      "spanish": "lentamente"
+    },
+    {
+      "english": "quickly",
+      "polish": "szybko",
+      "german": "schnell",
+      "italian": "velocemente",
+      "spanish": "rápidamente"
+    },
+    {
+      "english": "carefully",
+      "polish": "ostrożnie",
+      "german": "sorgfältig",
+      "italian": "attentamente",
+      "spanish": "cuidadosamente"
+    },
+    {
+      "english": "quietly",
+      "polish": "cicho",
+      "german": "leise",
+      "italian": "tranquillamente",
+      "spanish": "tranquilamente"
+    },
+    {
+      "english": "loudly",
+      "polish": "głośno",
+      "german": "laut",
+      "italian": "forte",
+      "spanish": "en voz alta"
+    },
+    {
+      "english": "softly",
+      "polish": "miękko",
+      "german": "sanft",
+      "italian": "dolcemente",
+      "spanish": "suavemente"
+    },
+    {
+      "english": "gently",
+      "polish": "delikatnie",
+      "german": "sanft",
+      "italian": "dolcemente",
+      "spanish": "suavemente"
+    },
+    {
+      "english": "harshly",
+      "polish": "surowo",
+      "german": "harsch",
+      "italian": "duramente",
+      "spanish": "duramente"
+    },
+    {
+      "english": "easily",
+      "polish": "łatwo",
+      "german": "leicht",
+      "italian": "facilmente",
+      "spanish": "fácilmente"
+    },
+    {
+      "english": "hardly",
+      "polish": "ledwie",
+      "german": "kaum",
+      "italian": "appena",
+      "spanish": "apenas"
+    },
+    {
+      "english": "apparently",
+      "polish": "najwyraźniej",
+      "german": "anscheinend",
+      "italian": "apparentemente",
+      "spanish": "aparentemente"
+    },
+    {
+      "english": "certainly",
+      "polish": "na pewno",
+      "german": "sicher",
+      "italian": "certamente",
+      "spanish": "ciertamente"
+    },
+    {
+      "english": "definitely",
+      "polish": "na pewno",
+      "german": "definitiv",
+      "italian": "definitivamente",
+      "spanish": "definitivamente"
+    },
+    {
+      "english": "probably",
+      "polish": "prawdopodobnie",
+      "german": "wahrscheinlich",
+      "italian": "probabilmente",
+      "spanish": "probablemente"
+    },
+    {
+      "english": "possibly",
+      "polish": "możliwe",
+      "german": "möglich",
+      "italian": "possibilmente",
+      "spanish": "posiblemente"
+    },
+    {
+      "english": "maybe",
+      "polish": "może",
+      "german": "vielleicht",
+      "italian": "forse",
+      "spanish": "quizás"
+    },
+    {
+      "english": "perhaps",
+      "polish": "być może",
+      "german": "vielleicht",
+      "italian": "forse",
+      "spanish": "tal vez"
+    },
+    {
+      "english": "surely",
+      "polish": "wyraźnie",
+      "german": "sicher",
+      "italian": "sicuramente",
+      "spanish": "seguramente"
+    },
+    {
+      "english": "truly",
+      "polish": "prawdziwie",
+      "german": "wirklich",
+      "italian": "veramente",
+      "spanish": "verdaderamente"
+    },
+    {
+      "english": "really",
+      "polish": "naprawdę",
+      "german": "wirklich",
+      "italian": "davvero",
+      "spanish": "realmente"
+    },
+    {
+      "english": "actually",
+      "polish": "właściwie",
+      "german": "tatsächlich",
+      "italian": "in realtà",
+      "spanish": "en realidad"
+    },
+    {
+      "english": "indeed",
+      "polish": "rzeczywiście",
+      "german": "in der Tat",
+      "italian": "infatti",
+      "spanish": "de hecho"
+    },
+    {
+      "english": "practically",
+      "polish": "praktycznie",
+      "german": "praktisch",
+      "italian": "praticamente",
+      "spanish": "prácticamente"
+    },
+    {
+      "english": "basically",
+      "polish": "zasadniczo",
+      "german": "grundsätzlich",
+      "italian": "essenzialmente",
+      "spanish": "esencialmente"
+    },
+    {
+      "english": "generally",
+      "polish": "ogólnie",
+      "german": "allgemein",
+      "italian": "generalmente",
+      "spanish": "generalmente"
+    },
+    {
+      "english": "usually",
+      "polish": "zwykle",
+      "german": "normalerweise",
+      "italian": "di solito",
+      "spanish": "usualmente"
+    },
+    {
+      "english": "often",
+      "polish": "często",
+      "german": "oft",
+      "italian": "spesso",
+      "spanish": "frecuentemente"
+    },
+    {
+      "english": "sometimes",
+      "polish": "czasami",
+      "german": "manchmal",
+      "italian": "a volte",
+      "spanish": "a veces"
+    },
+    {
+      "english": "rarely",
+      "polish": "rzadko",
+      "german": "selten",
+      "italian": "raramente",
+      "spanish": "raramente"
+    },
+    {
+      "english": "seldom",
+      "polish": "rzadko",
+      "german": "selten",
+      "italian": "raramente",
+      "spanish": "raramente"
+    },
+    {
+      "english": "never",
+      "polish": "nigdy",
+      "german": "nie",
+      "italian": "mai",
+      "spanish": "nunca"
+    },
+    {
+      "english": "always",
+      "polish": "zawsze",
+      "german": "immer",
+      "italian": "sempre",
+      "spanish": "siempre"
+    },
+    {
+      "english": "forever",
+      "polish": "na zawsze",
+      "german": "für immer",
+      "italian": "per sempre",
+      "spanish": "para siempre"
+    },
+    {
+      "english": "constantly",
+      "polish": "stale",
+      "german": "ständig",
+      "italian": "costantemente",
+      "spanish": "constantemente"
+    },
+    {
+      "english": "continually",
+      "polish": "bez przerwy",
+      "german": "ständig",
+      "italian": "continuamente",
+      "spanish": "continuamente"
+    },
+    {
+      "english": "continuously",
+      "polish": "bez przerwy",
+      "german": "ununterbrochen",
+      "italian": "continuatamente",
+      "spanish": "continuamente"
+    },
+    {
+      "english": "regularly",
+      "polish": "regularnie",
+      "german": "regelmäßig",
+      "italian": "regolarmente",
+      "spanish": "regularmente"
+    },
+    {
+      "english": "frequently",
+      "polish": "często",
+      "german": "häufig",
+      "italian": "frequentemente",
+      "spanish": "frecuentemente"
+    },
+    {
+      "english": "occasionally",
+      "polish": "okazyjnie",
+      "german": "gelegentlich",
+      "italian": "occasionalmente",
+      "spanish": "ocasionalmente"
+    },
+    {
+      "english": "now",
+      "polish": "teraz",
+      "german": "jetzt",
+      "italian": "adesso",
+      "spanish": "ahora"
+    },
+    {
+      "english": "then",
+      "polish": "wtedy",
+      "german": "dann",
+      "italian": "allora",
+      "spanish": "entonces"
+    },
+    {
+      "english": "today",
+      "polish": "dzisiaj",
+      "german": "heute",
+      "italian": "oggi",
+      "spanish": "hoy"
+    },
+    {
+      "english": "tomorrow",
+      "polish": "jutro",
+      "german": "morgen",
+      "italian": "domani",
+      "spanish": "mañana"
+    },
+    {
+      "english": "yesterday",
+      "polish": "wczoraj",
+      "german": "gestern",
+      "italian": "ieri",
+      "spanish": "ayer"
+    },
+    {
+      "english": "here",
+      "polish": "tutaj",
+      "german": "hier",
+      "italian": "qui",
+      "spanish": "aquí"
+    },
+    {
+      "english": "there",
+      "polish": "tam",
+      "german": "dort",
+      "italian": "lì",
+      "spanish": "allá"
+    },
+    {
+      "english": "everywhere",
+      "polish": "wszędzie",
+      "german": "überall",
+      "italian": "ovunque",
+      "spanish": "en todas partes"
+    },
+    {
+      "english": "nowhere",
+      "polish": "nigdzie",
+      "german": "nirgendwo",
+      "italian": "da nessuna parte",
+      "spanish": "en ningún lugar"
+    },
+    {
+      "english": "backward",
+      "polish": "do tyłu",
+      "german": "rückwärts",
+      "italian": "indietro",
+      "spanish": "hacia atrás"
+    },
+    {
+      "english": "forward",
+      "polish": "do przodu",
+      "german": "vorwärts",
+      "italian": "avanti",
+      "spanish": "adelante"
+    },
+    {
+      "english": "upward",
+      "polish": "w górę",
+      "german": "aufwärts",
+      "italian": "verso l'alto",
+      "spanish": "hacia arriba"
+    },
+    {
+      "english": "downward",
+      "polish": "w dół",
+      "german": "abwärts",
+      "italian": "verso il basso",
+      "spanish": "hacia abajo"
+    },
+    {
+      "english": "inside",
+      "polish": "wewnątrz",
+      "german": "innen",
+      "italian": "dentro",
+      "spanish": "adentro"
+    },
+    {
+      "english": "outside",
+      "polish": "na zewnątrz",
+      "german": "außen",
+      "italian": "fuori",
+      "spanish": "afuera"
+    },
+    {
+      "english": "above",
+      "polish": "ponad",
+      "german": "über",
+      "italian": "sopra",
+      "spanish": "arriba de"
+    },
+    {
+      "english": "below",
+      "polish": "poniżej",
+      "german": "unter",
+      "italian": "sotto",
+      "spanish": "debajo de"
+    },
+    {
+      "english": "over",
+      "polish": "nad",
+      "german": "über",
+      "italian": "sopra",
+      "spanish": "sobre"
+    },
+    {
+      "english": "under",
+      "polish": "pod",
+      "german": "unter",
+      "italian": "sotto",
+      "spanish": "debajo"
+    },
+    {
+      "english": "together",
+      "polish": "razem",
+      "german": "zusammen",
+      "italian": "insieme",
+      "spanish": "juntos"
+    },
+    {
+      "english": "apart",
+      "polish": "osobno",
+      "german": "auseinander",
+      "italian": "a parte",
+      "spanish": "aparte"
+    },
+    {
+      "english": "alone",
+      "polish": "sam",
+      "german": "allein",
+      "italian": "solo",
+      "spanish": "solo"
+    },
+    {
+      "english": "along",
+      "polish": "wzdłuż",
+      "german": "entlang",
+      "italian": "lungo",
+      "spanish": "a lo largo"
+    },
+    {
+      "english": "through",
+      "polish": "poprzez",
+      "german": "durch",
+      "italian": "attraverso",
+      "spanish": "a través de"
+    },
+    {
+      "english": "across",
+      "polish": "poprzez",
+      "german": "über",
+      "italian": "attraverso",
+      "spanish": "al otro lado"
+    },
+    {
+      "english": "around",
+      "polish": "wokół",
+      "german": "um",
+      "italian": "intorno",
+      "spanish": "alrededor"
+    },
+    {
+      "english": "about",
+      "polish": "około",
+      "german": "über",
+      "italian": "circa",
+      "spanish": "acerca de"
+    },
+    {
+      "english": "among",
+      "polish": "między",
+      "german": "unter",
+      "italian": "tra",
+      "spanish": "entre"
+    },
+    {
+      "english": "between",
+      "polish": "między",
+      "german": "zwischen",
+      "italian": "tra",
+      "spanish": "entre"
+    },
+    {
+      "english": "beside",
+      "polish": "obok",
+      "german": "neben",
+      "italian": "accanto",
+      "spanish": "al lado"
+    },
+    {
+      "english": "behind",
+      "polish": "za",
+      "german": "hinter",
+      "italian": "dietro",
+      "spanish": "atrás"
+    },
+    {
+      "english": "before",
+      "polish": "przed",
+      "german": "vor",
+      "italian": "prima",
+      "spanish": "antes"
+    },
+    {
+      "english": "after",
+      "polish": "po",
+      "german": "nach",
+      "italian": "dopo",
+      "spanish": "después"
+    },
+    {
+      "english": "during",
+      "polish": "podczas",
+      "german": "während",
+      "italian": "durante",
+      "spanish": "durante"
+    },
+    {
+      "english": "while",
+      "polish": "podczas",
+      "german": "während",
+      "italian": "mentre",
+      "spanish": "mientras"
+    },
+    {
+      "english": "when",
+      "polish": "kiedy",
+      "german": "wann",
+      "italian": "quando",
+      "spanish": "cuando"
+    },
+    {
+      "english": "where",
+      "polish": "gdzie",
+      "german": "wo",
+      "italian": "dove",
+      "spanish": "donde"
+    },
+    {
+      "english": "why",
+      "polish": "dlaczego",
+      "german": "warum",
+      "italian": "perché",
+      "spanish": "por qué"
+    },
+    {
+      "english": "how",
+      "polish": "jak",
+      "german": "wie",
+      "italian": "come",
+      "spanish": "cómo"
+    },
+    {
+      "english": "whoever",
+      "polish": "ktokolwiek",
+      "german": "wer immer",
+      "italian": "chiunque",
+      "spanish": "quien sea"
+    },
+    {
+      "english": "whomever",
+      "polish": "kgokolwiek",
+      "german": "wen auch immer",
+      "italian": "chiunque",
+      "spanish": "a quienquiera"
+    },
+    {
+      "english": "whatever",
+      "polish": "cokolwiek",
+      "german": "was immer",
+      "italian": "qualunque cosa",
+      "spanish": "lo que sea"
+    },
+    {
+      "english": "whenever",
+      "polish": "kiedykolwiek",
+      "german": "wann immer",
+      "italian": "ogni volta che",
+      "spanish": "siempre que"
+    },
+    {
+      "english": "wherever",
+      "polish": "gdziekolwiek",
+      "german": "überall",
+      "italian": "dovunque",
+      "spanish": "dondequiera"
+    },
+    {
+      "english": "however",
+      "polish": "jednak",
+      "german": "jedoch",
+      "italian": "comunque",
+      "spanish": "sin embargo"
+    },
+    {
+      "english": "enough",
+      "polish": "dość",
+      "german": "genug",
+      "italian": "abbastanza",
+      "spanish": "suficiente"
+    },
+    {
+      "english": "less",
+      "polish": "mniej",
+      "german": "weniger",
+      "italian": "meno",
+      "spanish": "menos"
+    },
+    {
+      "english": "more",
+      "polish": "więcej",
+      "german": "mehr",
+      "italian": "più",
+      "spanish": "más"
+    },
+    {
+      "english": "most",
+      "polish": "większość",
+      "german": "meist",
+      "italian": "più",
+      "spanish": "más"
+    },
+    {
+      "english": "least",
+      "polish": "najmniej",
+      "german": "wenigstens",
+      "italian": "almeno",
+      "spanish": "al menos"
+    },
+    {
+      "english": "many",
+      "polish": "wiele",
+      "german": "viele",
+      "italian": "molti",
+      "spanish": "muchos"
+    },
+    {
+      "english": "much",
+      "polish": "dużo",
+      "german": "viel",
+      "italian": "molto",
+      "spanish": "mucho"
+    },
+    {
+      "english": "some",
+      "polish": "kilka",
+      "german": "einige",
+      "italian": "alcuni",
+      "spanish": "algunos"
+    },
+    {
+      "english": "any",
+      "polish": "jakikolwiek",
+      "german": "irgendeiner",
+      "italian": "qualsiasi",
+      "spanish": "cualquiera"
+    },
+    {
+      "english": "several",
+      "polish": "kilka",
+      "german": "mehrere",
+      "italian": "diversi",
+      "spanish": "varios"
+    },
+    {
+      "english": "both",
+      "polish": "obaj",
+      "german": "beide",
+      "italian": "ambedue",
+      "spanish": "ambos"
+    },
+    {
+      "english": "all",
+      "polish": "wszyscy",
+      "german": "alle",
+      "italian": "tutto",
+      "spanish": "todo"
+    },
+    {
+      "english": "each",
+      "polish": "każdy",
+      "german": "jeder",
+      "italian": "ogni",
+      "spanish": "cada"
+    },
+    {
+      "english": "every",
+      "polish": "każdy",
+      "german": "jeder",
+      "italian": "ogni",
+      "spanish": "cada"
+    },
+    {
+      "english": "either",
+      "polish": "każdy",
+      "german": "entweder",
+      "italian": "uno o l'altro",
+      "spanish": "tampoco"
+    },
+    {
+      "english": "neither",
+      "polish": "żaden",
+      "german": "weder",
+      "italian": "né",
+      "spanish": "ni"
+    },
+    {
+      "english": "one",
+      "polish": "jeden",
+      "german": "eins",
+      "italian": "uno",
+      "spanish": "uno"
+    },
+    {
+      "english": "two",
+      "polish": "dwa",
+      "german": "zwei",
+      "italian": "due",
+      "spanish": "dos"
+    },
+    {
+      "english": "three",
+      "polish": "trzy",
+      "german": "drei",
+      "italian": "tre",
+      "spanish": "tres"
+    },
+    {
+      "english": "another",
+      "polish": "inny",
+      "german": "ein anderer",
+      "italian": "un altro",
+      "spanish": "otro"
+    },
+    {
+      "english": "such",
+      "polish": "taki",
+      "german": "solch",
+      "italian": "tale",
+      "spanish": "tal"
+    },
+    {
+      "english": "unlike",
+      "polish": "inaczej",
+      "german": "ungleich",
+      "italian": "diverso",
+      "spanish": "a diferencia de"
+    },
+    {
+      "english": "quite",
+      "polish": "dość",
+      "german": "ziemlich",
+      "italian": "piuttosto",
+      "spanish": "bastante"
+    },
+    {
+      "english": "rather",
+      "polish": "raczej",
+      "german": "eher",
+      "italian": "piuttosto",
+      "spanish": "bastante"
+    },
+    {
+      "english": "fairly",
+      "polish": "dość",
+      "german": "ziemlich",
+      "italian": "abbastanza",
+      "spanish": "bastante"
+    },
+    {
+      "english": "almost",
+      "polish": "prawie",
+      "german": "fast",
+      "italian": "quasi",
+      "spanish": "casi"
+    },
+    {
+      "english": "nearly",
+      "polish": "prawie",
+      "german": "beinahe",
+      "italian": "quasi",
+      "spanish": "casi"
+    },
+    {
+      "english": "exactly",
+      "polish": "dokładnie",
+      "german": "genau",
+      "italian": "esattamente",
+      "spanish": "exactamente"
+    },
+    {
+      "english": "precisely",
+      "polish": "precyzyjnie",
+      "german": "genau",
+      "italian": "precisamente",
+      "spanish": "precisamente"
+    },
+    {
+      "english": "roughly",
+      "polish": "w przybliżeniu",
+      "german": "ungefähr",
+      "italian": "approssimativamente",
+      "spanish": "aproximadamente"
+    },
+    {
+      "english": "approximately",
+      "polish": "w przybliżeniu",
+      "german": "ungefähr",
+      "italian": "approssimativamente",
+      "spanish": "aproximadamente"
+    },
+    {
+      "english": "especially",
+      "polish": "szczególnie",
+      "german": "besonders",
+      "italian": "specialmente",
+      "spanish": "especialmente"
+    },
+    {
+      "english": "particularly",
+      "polish": "szczególnie",
+      "german": "besondere",
+      "italian": "particolarmente",
+      "spanish": "particularmente"
+    },
+    {
+      "english": "specifically",
+      "polish": "konkretnie",
+      "german": "speziell",
+      "italian": "specificamente",
+      "spanish": "específicamente"
+    },
+    {
+      "english": "mainly",
+      "polish": "głównie",
+      "german": "hauptsächlich",
+      "italian": "principalmente",
+      "spanish": "principalmente"
+    },
+    {
+      "english": "mostly",
+      "polish": "głównie",
+      "german": "meistens",
+      "italian": "principalmente",
+      "spanish": "principalmente"
+    },
+    {
+      "english": "largely",
+      "polish": "w dużym stopniu",
+      "german": "weitgehend",
+      "italian": "largamente",
+      "spanish": "en gran medida"
+    },
+    {
+      "english": "partly",
+      "polish": "częściowo",
+      "german": "teilweise",
+      "italian": "parzialmente",
+      "spanish": "parcialmente"
+    },
+    {
+      "english": "somewhat",
+      "polish": "nieco",
+      "german": "etwas",
+      "italian": "un po'",
+      "spanish": "algo"
+    },
+    {
+      "english": "somehow",
+      "polish": "jakoś",
+      "german": "irgendwie",
+      "italian": "in qualche modo",
+      "spanish": "de alguna manera"
+    },
+    {
+      "english": "somewhere",
+      "polish": "gdzieś",
+      "german": "irgendwo",
+      "italian": "da qualche parte",
+      "spanish": "en algún lugar"
+    },
+    {
+      "english": "barely",
+      "polish": "ledwie",
+      "german": "kaum",
+      "italian": "appena",
+      "spanish": "apenas"
+    },
+    {
+      "english": "scarcely",
+      "polish": "ledwie",
+      "german": "kaum",
+      "italian": "appena",
+      "spanish": "apenas"
+    },
+    {
+      "english": "in",
+      "polish": "w",
+      "german": "in",
+      "italian": "in",
+      "spanish": "en"
+    },
+    {
+      "english": "on",
+      "polish": "na",
+      "german": "auf",
+      "italian": "su",
+      "spanish": "en"
+    },
+    {
+      "english": "at",
+      "polish": "przy",
+      "german": "bei",
+      "italian": "a",
+      "spanish": "en"
+    },
+    {
+      "english": "to",
+      "polish": "do",
+      "german": "zu",
+      "italian": "a",
+      "spanish": "a"
+    },
+    {
+      "english": "from",
+      "polish": "z",
+      "german": "von",
+      "italian": "da",
+      "spanish": "de"
+    },
+    {
+      "english": "of",
+      "polish": "z",
+      "german": "von",
+      "italian": "di",
+      "spanish": "de"
+    },
+    {
+      "english": "for",
+      "polish": "dla",
+      "german": "für",
+      "italian": "per",
+      "spanish": "para"
+    },
+    {
+      "english": "with",
+      "polish": "z",
+      "german": "mit",
+      "italian": "con",
+      "spanish": "con"
+    },
+    {
+      "english": "by",
+      "polish": "przez",
+      "german": "von",
+      "italian": "da",
+      "spanish": "por"
+    },
+    {
+      "english": "into",
+      "polish": "do",
+      "german": "in",
+      "italian": "in",
+      "spanish": "en"
+    },
+    {
+      "english": "off",
+      "polish": "z",
+      "german": "ab",
+      "italian": "giù",
+      "spanish": "apagado"
+    },
+    {
+      "english": "out",
+      "polish": "z",
+      "german": "aus",
+      "italian": "fuori",
+      "spanish": "afuera"
+    },
+    {
+      "english": "up",
+      "polish": "w górę",
+      "german": "auf",
+      "italian": "su",
+      "spanish": "arriba"
+    },
+    {
+      "english": "down",
+      "polish": "w dół",
+      "german": "ab",
+      "italian": "giù",
+      "spanish": "abajo"
+    },
+    {
+      "english": "toward",
+      "polish": "w kierunku",
+      "german": "gegen",
+      "italian": "verso",
+      "spanish": "hacia"
+    },
+    {
+      "english": "away",
+      "polish": "z dala",
+      "german": "weg",
+      "italian": "lontano",
+      "spanish": "lejos"
+    },
+    {
+      "english": "despite",
+      "polish": "mimo",
+      "german": "trotz",
+      "italian": "malgrado",
+      "spanish": "a pesar de"
+    },
+    {
+      "english": "except",
+      "polish": "oprócz",
+      "german": "außer",
+      "italian": "eccetto",
+      "spanish": "excepto"
+    },
+    {
+      "english": "because",
+      "polish": "ponieważ",
+      "german": "weil",
+      "italian": "perché",
+      "spanish": "porque"
+    },
+    {
+      "english": "beyond",
+      "polish": "poza",
+      "german": "jenseits",
+      "italian": "al di là",
+      "spanish": "más allá"
+    },
+    {
+      "english": "within",
+      "polish": "w ciągu",
+      "german": "innerhalb",
+      "italian": "dentro",
+      "spanish": "dentro"
+    },
+    {
+      "english": "throughout",
+      "polish": "poprzez",
+      "german": "überall",
+      "italian": "in tutto",
+      "spanish": "por todo"
+    },
+    {
+      "english": "without",
+      "polish": "bez",
+      "german": "ohne",
+      "italian": "senza",
+      "spanish": "sin"
+    },
+    {
+      "english": "plus",
+      "polish": "plus",
+      "german": "plus",
+      "italian": "più",
+      "spanish": "más"
+    },
+    {
+      "english": "minus",
+      "polish": "minus",
+      "german": "minus",
+      "italian": "meno",
+      "spanish": "menos"
+    },
+    {
+      "english": "since",
+      "polish": "ponieważ",
+      "german": "seit",
+      "italian": "da",
+      "spanish": "desde"
+    },
+    {
+      "english": "until",
+      "polish": "do",
+      "german": "bis",
+      "italian": "fino",
+      "spanish": "hasta"
+    },
+    {
+      "english": "till",
+      "polish": "do",
+      "german": "bis",
+      "italian": "fino",
+      "spanish": "hasta"
+    },
+    {
+      "english": "than",
+      "polish": "niż",
+      "german": "als",
+      "italian": "che",
+      "spanish": "que"
+    },
+    {
+      "english": "excluding",
+      "polish": "wyłącznie",
+      "german": "ausschließlich",
+      "italian": "escludendo",
+      "spanish": "excluyendo"
+    },
+    {
+      "english": "save",
+      "polish": "ratować",
+      "german": "retten",
+      "italian": "salvare",
+      "spanish": "salvar"
+    },
+    {
+      "english": "and",
+      "polish": "i",
+      "german": "und",
+      "italian": "e",
+      "spanish": "y"
+    },
+    {
+      "english": "but",
+      "polish": "ale",
+      "german": "aber",
+      "italian": "ma",
+      "spanish": "pero"
+    },
+    {
+      "english": "or",
+      "polish": "lub",
+      "german": "oder",
+      "italian": "o",
+      "spanish": "o"
+    },
+    {
+      "english": "nor",
+      "polish": "ani",
+      "german": "noch",
+      "italian": "né",
+      "spanish": "ni"
+    },
+    {
+      "english": "if",
+      "polish": "jeśli",
+      "german": "wenn",
+      "italian": "se",
+      "spanish": "si"
+    },
+    {
+      "english": "unless",
+      "polish": "jeśli nie",
+      "german": "außer wenn",
+      "italian": "a meno che",
+      "spanish": "a menos que"
+    },
+    {
+      "english": "though",
+      "polish": "chociaż",
+      "german": "obwohl",
+      "italian": "sebbene",
+      "spanish": "aunque"
+    },
+    {
+      "english": "although",
+      "polish": "chociaż",
+      "german": "obgleich",
+      "italian": "sebbene",
+      "spanish": "aunque"
+    },
+    {
+      "english": "whereas",
+      "polish": "natomiast",
+      "german": "während",
+      "italian": "mentre",
+      "spanish": "mientras"
+    },
+    {
+      "english": "otherwise",
+      "polish": "inaczej",
+      "german": "sonst",
+      "italian": "altrimenti",
+      "spanish": "de lo contrario"
+    },
+    {
+      "english": "therefore",
+      "polish": "dlatego",
+      "german": "daher",
+      "italian": "perciò",
+      "spanish": "por lo tanto"
+    },
+    {
+      "english": "thus",
+      "polish": "zatem",
+      "german": "somit",
+      "italian": "così",
+      "spanish": "así"
+    },
+    {
+      "english": "hence",
+      "polish": "stąd",
+      "german": "daher",
+      "italian": "quindi",
+      "spanish": "por lo tanto"
+    },
+    {
+      "english": "meanwhile",
+      "polish": "tymczasem",
+      "german": "inzwischen",
+      "italian": "intanto",
+      "spanish": "mientras tanto"
+    },
+    {
+      "english": "yet",
+      "polish": "jednak",
+      "german": "noch",
+      "italian": "ancora",
+      "spanish": "todavía"
+    },
+    {
+      "english": "still",
+      "polish": "jednak",
+      "german": "noch",
+      "italian": "ancora",
+      "spanish": "todavía"
+    },
+    {
+      "english": "whichever",
+      "polish": "którykolwiek",
+      "german": "welcher auch immer",
+      "italian": "qualunque",
+      "spanish": "cualquiera"
+    },
+    {
+      "english": "else",
+      "polish": "inaczej",
+      "german": "sonst",
+      "italian": "altrimenti",
+      "spanish": "sino"
+    },
+    {
+      "english": "suppose",
+      "polish": "założyć",
+      "german": "annehmen",
+      "italian": "supporre",
+      "spanish": "suponer"
+    },
+    {
+      "english": "assuming",
+      "polish": "zakładając",
+      "german": "angenommen",
+      "italian": "assumendo",
+      "spanish": "suponiendo"
+    },
+    {
+      "english": "given",
+      "polish": "dany",
+      "german": "gegeben",
+      "italian": "dato",
+      "spanish": "dado"
+    },
+    {
+      "english": "yes",
+      "polish": "tak",
+      "german": "ja",
+      "italian": "sì",
+      "spanish": "sí"
+    },
+    {
+      "english": "no",
+      "polish": "nie",
+      "german": "nein",
+      "italian": "no",
+      "spanish": "no"
+    },
+    {
+      "english": "please",
+      "polish": "proszę",
+      "german": "bitte",
+      "italian": "per favore",
+      "spanish": "por favor"
+    },
+    {
+      "english": "thank",
+      "polish": "dziękować",
+      "german": "danken",
+      "italian": "ringraziare",
+      "spanish": "gracias"
+    },
+    {
+      "english": "hello",
+      "polish": "cześć",
+      "german": "hallo",
+      "italian": "ciao",
+      "spanish": "hola"
+    },
+    {
+      "english": "goodbye",
+      "polish": "do widzenia",
+      "german": "auf Wiedersehen",
+      "italian": "arrivederci",
+      "spanish": "adiós"
+    },
+    {
+      "english": "hi",
+      "polish": "cześć",
+      "german": "Hallo",
+      "italian": "ciao",
+      "spanish": "hola"
+    },
+    {
+      "english": "bye",
+      "polish": "do widzenia",
+      "german": "Auf Wiedersehen",
+      "italian": "arrivederci",
+      "spanish": "adiós"
+    },
+    {
+      "english": "okay",
+      "polish": "w porządku",
+      "german": "okay",
+      "italian": "okay",
+      "spanish": "está bien"
+    },
+    {
+      "english": "alright",
+      "polish": "w porządku",
+      "german": "in Ordnung",
+      "italian": "bene",
+      "spanish": "está bien"
+    },
+    {
+      "english": "sure",
+      "polish": "oczywiście",
+      "german": "sicher",
+      "italian": "sicuro",
+      "spanish": "seguro"
+    },
+    {
+      "english": "absolutely",
+      "polish": "absolutnie",
+      "german": "absolut",
+      "italian": "assolutamente",
+      "spanish": "absolutamente"
+    },
+    {
+      "english": "agree",
+      "polish": "zgadzać się",
+      "german": "zustimmen",
+      "italian": "concordare",
+      "spanish": "coincidir"
+    },
+    {
+      "english": "need",
+      "polish": "potrzebuję",
+      "german": "brauchen",
+      "italian": "avere bisogno",
+      "spanish": "necesitar"
+    },
+    {
+      "english": "wish",
+      "polish": "życzę",
+      "german": "Wunsch",
+      "italian": "desiderio",
+      "spanish": "deseo"
+    },
+    {
+      "english": "miss",
+      "polish": "tęsknię",
+      "german": "vermissen",
+      "italian": "mancare",
+      "spanish": "echar de menos"
+    },
+    {
+      "english": "forget",
+      "polish": "zapominam",
+      "german": "vergessen",
+      "italian": "dimenticare",
+      "spanish": "olvidar"
+    },
+    {
+      "english": "recall",
+      "polish": "przypomina",
+      "german": "erinnern",
+      "italian": "ricordare",
+      "spanish": "recordar"
+    },
+    {
+      "english": "remind",
+      "polish": "przypominać",
+      "german": "erinnern",
+      "italian": "ricordare",
+      "spanish": "recordar"
+    },
+    {
+      "english": "shout",
+      "polish": "krzyczę",
+      "german": "Ruf",
+      "italian": "grido",
+      "spanish": "grito"
+    },
+    {
+      "english": "whisper",
+      "polish": "szeptem",
+      "german": "Flüstern",
+      "italian": "sussurro",
+      "spanish": "susurro"
+    },
+    {
+      "english": "listen",
+      "polish": "słuchać",
+      "german": "hören",
+      "italian": "ascoltare",
+      "spanish": "escuchar"
+    },
+    {
+      "english": "voice",
+      "polish": "głos",
+      "german": "Stimme",
+      "italian": "voce",
+      "spanish": "voz"
+    },
+    {
+      "english": "phrase",
+      "polish": "fraza",
+      "german": "Satz",
+      "italian": "frase",
+      "spanish": "frase"
+    },
+    {
+      "english": "sentence",
+      "polish": "zdanie",
+      "german": "Satz",
+      "italian": "frase",
+      "spanish": "oración"
+    },
+    {
+      "english": "lie",
+      "polish": "kłamstwo",
+      "german": "Lüge",
+      "italian": "bugia",
+      "spanish": "mentira"
+    },
+    {
+      "english": "name",
+      "polish": "imię",
+      "german": "Name",
+      "italian": "nome",
+      "spanish": "nombre"
+    },
+    {
+      "english": "telephone",
+      "polish": "telefon",
+      "german": "Telefon",
+      "italian": "telefono",
+      "spanish": "teléfono"
+    },
+    {
+      "english": "phone",
+      "polish": "telefon",
+      "german": "Telefon",
+      "italian": "telefono",
+      "spanish": "teléfono"
+    },
+    {
+      "english": "message",
+      "polish": "wiadomość",
+      "german": "Nachricht",
+      "italian": "messaggio",
+      "spanish": "mensaje"
+    },
+    {
+      "english": "note",
+      "polish": "notatka",
+      "german": "Notiz",
+      "italian": "nota",
+      "spanish": "nota"
+    },
+    {
+      "english": "draw",
+      "polish": "rysować",
+      "german": "zeichnen",
+      "italian": "disegnare",
+      "spanish": "dibujar"
+    },
+    {
+      "english": "paint",
+      "polish": "malować",
+      "german": "Farbe",
+      "italian": "vernice",
+      "spanish": "pintura"
+    },
+    {
+      "english": "sign",
+      "polish": "podpisuj",
+      "german": "Zeichen",
+      "italian": "segno",
+      "spanish": "signo"
+    },
+    {
+      "english": "count",
+      "polish": "liczyć",
+      "german": "Graf",
+      "italian": "contare",
+      "spanish": "conde"
+    },
+    {
+      "english": "measure",
+      "polish": "mierzyć",
+      "german": "Maß",
+      "italian": "misura",
+      "spanish": "medida"
+    },
+    {
+      "english": "weigh",
+      "polish": "ważyć",
+      "german": "wiegen",
+      "italian": "pesare",
+      "spanish": "pesar"
+    },
+    {
+      "english": "size",
+      "polish": "rozmiar",
+      "german": "Größe",
+      "italian": "grandezza",
+      "spanish": "tamaño"
+    },
+    {
+      "english": "shape",
+      "polish": "kształt",
+      "german": "Form",
+      "italian": "forma",
+      "spanish": "forma"
+    },
+    {
+      "english": "form",
+      "polish": "forma",
+      "german": "Form",
+      "italian": "forma",
+      "spanish": "forma"
+    },
+    {
+      "english": "pattern",
+      "polish": "wzór",
+      "german": "Muster",
+      "italian": "modello",
+      "spanish": "patrón"
+    },
+    {
+      "english": "design",
+      "polish": "projekt",
+      "german": "Entwurf",
+      "italian": "disegno",
+      "spanish": "diseño"
+    },
+    {
+      "english": "style",
+      "polish": "styl",
+      "german": "Stil",
+      "italian": "stile",
+      "spanish": "estilo"
+    },
+    {
+      "english": "animal",
+      "polish": "zwierzę",
+      "german": "Tier",
+      "italian": "animale",
+      "spanish": "animal"
+    },
+    {
+      "english": "bird",
+      "polish": "ptak",
+      "german": "Vogel",
+      "italian": "uccello",
+      "spanish": "pájaro"
+    },
+    {
+      "english": "bug",
+      "polish": "błąd",
+      "german": "Fehler",
+      "italian": "insetto",
+      "spanish": "error"
+    },
+    {
+      "english": "insect",
+      "polish": "insekt",
+      "german": "Insekt",
+      "italian": "insetto",
+      "spanish": "insecto"
+    },
+    {
+      "english": "tree",
+      "polish": "drzewo",
+      "german": "Baum",
+      "italian": "albero",
+      "spanish": "árbol"
+    },
+    {
+      "english": "flower",
+      "polish": "kwiat",
+      "german": "Blume",
+      "italian": "fiore",
+      "spanish": "flor"
+    },
+    {
+      "english": "grass",
+      "polish": "trawa",
+      "german": "Gras",
+      "italian": "erba",
+      "spanish": "hierba"
+    },
+    {
+      "english": "leaf",
+      "polish": "liść",
+      "german": "Blatt",
+      "italian": "foglia",
+      "spanish": "hoja"
+    },
+    {
+      "english": "plant",
+      "polish": "roślina",
+      "german": "Pflanze",
+      "italian": "pianta",
+      "spanish": "planta"
+    },
+    {
+      "english": "seed",
+      "polish": "nasienie",
+      "german": "Samen",
+      "italian": "seme",
+      "spanish": "semilla"
+    },
+    {
+      "english": "root",
+      "polish": "korzeń",
+      "german": "Wurzel",
+      "italian": "radice",
+      "spanish": "raíz"
+    },
+    {
+      "english": "stem",
+      "polish": "łodyga",
+      "german": "Stiel",
+      "italian": "stelo",
+      "spanish": "tallo"
+    },
+    {
+      "english": "branch",
+      "polish": "gałąź",
+      "german": "Ast",
+      "italian": "ramo",
+      "spanish": "rama"
+    },
+    {
+      "english": "grain",
+      "polish": "ziarno",
+      "german": "Getreide",
+      "italian": "grano",
+      "spanish": "grano"
+    },
+    {
+      "english": "crop",
+      "polish": "uprawy",
+      "german": "Ernte",
+      "italian": "raccolto",
+      "spanish": "cosecha"
+    },
+    {
+      "english": "harvest",
+      "polish": "żniwa",
+      "german": "Ernte",
+      "italian": "raccolto",
+      "spanish": "cosecha"
+    },
+    {
+      "english": "farm",
+      "polish": "farma",
+      "german": "Bauernhof",
+      "italian": "fattoria",
+      "spanish": "granja"
+    },
+    {
+      "english": "farmer",
+      "polish": "rolnik",
+      "german": "Bauer",
+      "italian": "contadino",
+      "spanish": "granjero"
+    },
+    {
+      "english": "field",
+      "polish": "pole",
+      "german": "Feld",
+      "italian": "campo",
+      "spanish": "campo"
+    }
+  ]
+}

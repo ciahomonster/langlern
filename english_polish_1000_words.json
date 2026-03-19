@@ -1,0 +1,4004 @@
+{
+  "english_polish_1000": [
+    {
+      "english": "I",
+      "polish": "ja"
+    },
+    {
+      "english": "you",
+      "polish": "ty"
+    },
+    {
+      "english": "he",
+      "polish": "on"
+    },
+    {
+      "english": "she",
+      "polish": "ona"
+    },
+    {
+      "english": "it",
+      "polish": "to"
+    },
+    {
+      "english": "we",
+      "polish": "my"
+    },
+    {
+      "english": "they",
+      "polish": "oni"
+    },
+    {
+      "english": "me",
+      "polish": "mnie"
+    },
+    {
+      "english": "him",
+      "polish": "go"
+    },
+    {
+      "english": "her",
+      "polish": "jej"
+    },
+    {
+      "english": "us",
+      "polish": "nas"
+    },
+    {
+      "english": "them",
+      "polish": "ich"
+    },
+    {
+      "english": "my",
+      "polish": "mój"
+    },
+    {
+      "english": "your",
+      "polish": "twój"
+    },
+    {
+      "english": "his",
+      "polish": "jego"
+    },
+    {
+      "english": "its",
+      "polish": "jego"
+    },
+    {
+      "english": "our",
+      "polish": "nasz"
+    },
+    {
+      "english": "their",
+      "polish": "ich"
+    },
+    {
+      "english": "this",
+      "polish": "ten"
+    },
+    {
+      "english": "that",
+      "polish": "że"
+    },
+    {
+      "english": "these",
+      "polish": "ci"
+    },
+    {
+      "english": "those",
+      "polish": "tamci"
+    },
+    {
+      "english": "what",
+      "polish": "co"
+    },
+    {
+      "english": "which",
+      "polish": "który"
+    },
+    {
+      "english": "who",
+      "polish": "kto"
+    },
+    {
+      "english": "whom",
+      "polish": "kogo"
+    },
+    {
+      "english": "be",
+      "polish": "być"
+    },
+    {
+      "english": "am",
+      "polish": "jestem"
+    },
+    {
+      "english": "is",
+      "polish": "jest"
+    },
+    {
+      "english": "are",
+      "polish": "jesteście"
+    },
+    {
+      "english": "was",
+      "polish": "byłem"
+    },
+    {
+      "english": "were",
+      "polish": "byliśmy"
+    },
+    {
+      "english": "been",
+      "polish": "był"
+    },
+    {
+      "english": "being",
+      "polish": "będąc"
+    },
+    {
+      "english": "have",
+      "polish": "mieć"
+    },
+    {
+      "english": "has",
+      "polish": "ma"
+    },
+    {
+      "english": "had",
+      "polish": "miał"
+    },
+    {
+      "english": "having",
+      "polish": "mając"
+    },
+    {
+      "english": "do",
+      "polish": "robić"
+    },
+    {
+      "english": "does",
+      "polish": "robi"
+    },
+    {
+      "english": "did",
+      "polish": "robił"
+    },
+    {
+      "english": "doing",
+      "polish": "robiąc"
+    },
+    {
+      "english": "go",
+      "polish": "iść"
+    },
+    {
+      "english": "goes",
+      "polish": "idzie"
+    },
+    {
+      "english": "went",
+      "polish": "poszłem"
+    },
+    {
+      "english": "going",
+      "polish": "idąc"
+    },
+    {
+      "english": "make",
+      "polish": "robić"
+    },
+    {
+      "english": "makes",
+      "polish": "robi"
+    },
+    {
+      "english": "made",
+      "polish": "zrobił"
+    },
+    {
+      "english": "making",
+      "polish": "robiąc"
+    },
+    {
+      "english": "get",
+      "polish": "dostać"
+    },
+    {
+      "english": "gets",
+      "polish": "dostaje"
+    },
+    {
+      "english": "got",
+      "polish": "dostał"
+    },
+    {
+      "english": "getting",
+      "polish": "otrzymując"
+    },
+    {
+      "english": "say",
+      "polish": "powiedzieć"
+    },
+    {
+      "english": "says",
+      "polish": "mówi"
+    },
+    {
+      "english": "said",
+      "polish": "powiedział"
+    },
+    {
+      "english": "saying",
+      "polish": "mówiąc"
+    },
+    {
+      "english": "come",
+      "polish": "przychodzić"
+    },
+    {
+      "english": "comes",
+      "polish": "przychodzi"
+    },
+    {
+      "english": "came",
+      "polish": "przyszedł"
+    },
+    {
+      "english": "coming",
+      "polish": "przychodzący"
+    },
+    {
+      "english": "see",
+      "polish": "widzę"
+    },
+    {
+      "english": "sees",
+      "polish": "widzi"
+    },
+    {
+      "english": "saw",
+      "polish": "widział"
+    },
+    {
+      "english": "seeing",
+      "polish": "widząc"
+    },
+    {
+      "english": "know",
+      "polish": "znać"
+    },
+    {
+      "english": "knows",
+      "polish": "zna"
+    },
+    {
+      "english": "knew",
+      "polish": "znał"
+    },
+    {
+      "english": "knowing",
+      "polish": "znając"
+    },
+    {
+      "english": "think",
+      "polish": "myślę"
+    },
+    {
+      "english": "thinks",
+      "polish": "myśli"
+    },
+    {
+      "english": "thought",
+      "polish": "myśl"
+    },
+    {
+      "english": "thinking",
+      "polish": "myśląc"
+    },
+    {
+      "english": "take",
+      "polish": "brać"
+    },
+    {
+      "english": "takes",
+      "polish": "bierze"
+    },
+    {
+      "english": "took",
+      "polish": "wziął"
+    },
+    {
+      "english": "taking",
+      "polish": "biorąc"
+    },
+    {
+      "english": "want",
+      "polish": "chcę"
+    },
+    {
+      "english": "wants",
+      "polish": "chce"
+    },
+    {
+      "english": "wanted",
+      "polish": "chciał"
+    },
+    {
+      "english": "wanting",
+      "polish": "chcący"
+    },
+    {
+      "english": "give",
+      "polish": "dać"
+    },
+    {
+      "english": "gives",
+      "polish": "daje"
+    },
+    {
+      "english": "gave",
+      "polish": "dał"
+    },
+    {
+      "english": "giving",
+      "polish": "dając"
+    },
+    {
+      "english": "use",
+      "polish": "używać"
+    },
+    {
+      "english": "uses",
+      "polish": "używa"
+    },
+    {
+      "english": "used",
+      "polish": "używał"
+    },
+    {
+      "english": "using",
+      "polish": "używając"
+    },
+    {
+      "english": "find",
+      "polish": "znaleźć"
+    },
+    {
+      "english": "finds",
+      "polish": "znajduje"
+    },
+    {
+      "english": "found",
+      "polish": "znalazł"
+    },
+    {
+      "english": "finding",
+      "polish": "znajdujący"
+    },
+    {
+      "english": "tell",
+      "polish": "mówić"
+    },
+    {
+      "english": "tells",
+      "polish": "mówi"
+    },
+    {
+      "english": "told",
+      "polish": "powiedział"
+    },
+    {
+      "english": "telling",
+      "polish": "mówiąc"
+    },
+    {
+      "english": "ask",
+      "polish": "pytać"
+    },
+    {
+      "english": "asks",
+      "polish": "pyta"
+    },
+    {
+      "english": "asked",
+      "polish": "pytał"
+    },
+    {
+      "english": "asking",
+      "polish": "pytając"
+    },
+    {
+      "english": "work",
+      "polish": "praca"
+    },
+    {
+      "english": "works",
+      "polish": "pracuje"
+    },
+    {
+      "english": "worked",
+      "polish": "pracował"
+    },
+    {
+      "english": "working",
+      "polish": "pracujący"
+    },
+    {
+      "english": "call",
+      "polish": "wołać"
+    },
+    {
+      "english": "calls",
+      "polish": "woła"
+    },
+    {
+      "english": "called",
+      "polish": "wołał"
+    },
+    {
+      "english": "calling",
+      "polish": "wołający"
+    },
+    {
+      "english": "try",
+      "polish": "próbować"
+    },
+    {
+      "english": "tries",
+      "polish": "próbuje"
+    },
+    {
+      "english": "tried",
+      "polish": "próbował"
+    },
+    {
+      "english": "trying",
+      "polish": "próbujący"
+    },
+    {
+      "english": "feel",
+      "polish": "czuję"
+    },
+    {
+      "english": "feels",
+      "polish": "czuje"
+    },
+    {
+      "english": "felt",
+      "polish": "czuł"
+    },
+    {
+      "english": "feeling",
+      "polish": "czucie"
+    },
+    {
+      "english": "become",
+      "polish": "stawać się"
+    },
+    {
+      "english": "becomes",
+      "polish": "staje się"
+    },
+    {
+      "english": "became",
+      "polish": "stał się"
+    },
+    {
+      "english": "becoming",
+      "polish": "stając się"
+    },
+    {
+      "english": "leave",
+      "polish": "opuszczać"
+    },
+    {
+      "english": "leaves",
+      "polish": "opuszcza"
+    },
+    {
+      "english": "left",
+      "polish": "lewy"
+    },
+    {
+      "english": "leaving",
+      "polish": "opuszczający"
+    },
+    {
+      "english": "put",
+      "polish": "położyć"
+    },
+    {
+      "english": "puts",
+      "polish": "kładzie"
+    },
+    {
+      "english": "putting",
+      "polish": "kładąc"
+    },
+    {
+      "english": "mean",
+      "polish": "oznaczać"
+    },
+    {
+      "english": "means",
+      "polish": "oznacza"
+    },
+    {
+      "english": "meant",
+      "polish": "oznaczał"
+    },
+    {
+      "english": "meaning",
+      "polish": "znaczenie"
+    },
+    {
+      "english": "keep",
+      "polish": "trzymać"
+    },
+    {
+      "english": "keeps",
+      "polish": "trzyma"
+    },
+    {
+      "english": "kept",
+      "polish": "trzymał"
+    },
+    {
+      "english": "keeping",
+      "polish": "trzymający"
+    },
+    {
+      "english": "let",
+      "polish": "pozwolić"
+    },
+    {
+      "english": "lets",
+      "polish": "pozwala"
+    },
+    {
+      "english": "letting",
+      "polish": "pozwalający"
+    },
+    {
+      "english": "begin",
+      "polish": "zacząć"
+    },
+    {
+      "english": "begins",
+      "polish": "zaczyna"
+    },
+    {
+      "english": "began",
+      "polish": "zaczął"
+    },
+    {
+      "english": "beginning",
+      "polish": "początek"
+    },
+    {
+      "english": "seem",
+      "polish": "wydawać się"
+    },
+    {
+      "english": "seems",
+      "polish": "wydaje się"
+    },
+    {
+      "english": "seemed",
+      "polish": "wydawało się"
+    },
+    {
+      "english": "seeming",
+      "polish": "pozornie"
+    },
+    {
+      "english": "help",
+      "polish": "pomagać"
+    },
+    {
+      "english": "helps",
+      "polish": "pomaga"
+    },
+    {
+      "english": "helped",
+      "polish": "pomagał"
+    },
+    {
+      "english": "helping",
+      "polish": "pomagający"
+    },
+    {
+      "english": "talk",
+      "polish": "rozmawiać"
+    },
+    {
+      "english": "talks",
+      "polish": "rozmawia"
+    },
+    {
+      "english": "talked",
+      "polish": "rozmawiał"
+    },
+    {
+      "english": "talking",
+      "polish": "rozmawiający"
+    },
+    {
+      "english": "turn",
+      "polish": "obracać"
+    },
+    {
+      "english": "turns",
+      "polish": "obraca"
+    },
+    {
+      "english": "turned",
+      "polish": "obrócił"
+    },
+    {
+      "english": "turning",
+      "polish": "obracający"
+    },
+    {
+      "english": "start",
+      "polish": "zaczynać"
+    },
+    {
+      "english": "starts",
+      "polish": "zaczyna"
+    },
+    {
+      "english": "started",
+      "polish": "zaczął"
+    },
+    {
+      "english": "starting",
+      "polish": "zaczynający"
+    },
+    {
+      "english": "show",
+      "polish": "pokazywać"
+    },
+    {
+      "english": "shows",
+      "polish": "pokazuje"
+    },
+    {
+      "english": "showed",
+      "polish": "pokazał"
+    },
+    {
+      "english": "showing",
+      "polish": "pokazujący"
+    },
+    {
+      "english": "hear",
+      "polish": "słyszeć"
+    },
+    {
+      "english": "hears",
+      "polish": "słyszy"
+    },
+    {
+      "english": "heard",
+      "polish": "słyszał"
+    },
+    {
+      "english": "hearing",
+      "polish": "słuch"
+    },
+    {
+      "english": "play",
+      "polish": "grać"
+    },
+    {
+      "english": "plays",
+      "polish": "gra"
+    },
+    {
+      "english": "played",
+      "polish": "grał"
+    },
+    {
+      "english": "playing",
+      "polish": "grający"
+    },
+    {
+      "english": "run",
+      "polish": "biegać"
+    },
+    {
+      "english": "runs",
+      "polish": "biega"
+    },
+    {
+      "english": "ran",
+      "polish": "biegł"
+    },
+    {
+      "english": "running",
+      "polish": "biegający"
+    },
+    {
+      "english": "move",
+      "polish": "poruszać"
+    },
+    {
+      "english": "moves",
+      "polish": "porusza"
+    },
+    {
+      "english": "moved",
+      "polish": "poruszył"
+    },
+    {
+      "english": "moving",
+      "polish": "poruszający"
+    },
+    {
+      "english": "like",
+      "polish": "podobnie"
+    },
+    {
+      "english": "likes",
+      "polish": "lubi"
+    },
+    {
+      "english": "liked",
+      "polish": "lubił"
+    },
+    {
+      "english": "liking",
+      "polish": "lubienie"
+    },
+    {
+      "english": "live",
+      "polish": "żyć"
+    },
+    {
+      "english": "lives",
+      "polish": "żyje"
+    },
+    {
+      "english": "lived",
+      "polish": "żył"
+    },
+    {
+      "english": "living",
+      "polish": "żyjący"
+    },
+    {
+      "english": "believe",
+      "polish": "wierzyć"
+    },
+    {
+      "english": "believes",
+      "polish": "wierzy"
+    },
+    {
+      "english": "believed",
+      "polish": "wierzył"
+    },
+    {
+      "english": "believing",
+      "polish": "wierzący"
+    },
+    {
+      "english": "hold",
+      "polish": "trzymać"
+    },
+    {
+      "english": "holds",
+      "polish": "trzyma"
+    },
+    {
+      "english": "held",
+      "polish": "trzymał"
+    },
+    {
+      "english": "holding",
+      "polish": "trzymający"
+    },
+    {
+      "english": "bring",
+      "polish": "przynieść"
+    },
+    {
+      "english": "brings",
+      "polish": "przynosi"
+    },
+    {
+      "english": "brought",
+      "polish": "przyniósł"
+    },
+    {
+      "english": "bringing",
+      "polish": "przynoszący"
+    },
+    {
+      "english": "happen",
+      "polish": "zdarzyć się"
+    },
+    {
+      "english": "happens",
+      "polish": "zdarza się"
+    },
+    {
+      "english": "happened",
+      "polish": "zdarzyło się"
+    },
+    {
+      "english": "happening",
+      "polish": "zdarzenie"
+    },
+    {
+      "english": "write",
+      "polish": "pisać"
+    },
+    {
+      "english": "writes",
+      "polish": "pisze"
+    },
+    {
+      "english": "wrote",
+      "polish": "pisał"
+    },
+    {
+      "english": "writing",
+      "polish": "pisanie"
+    },
+    {
+      "english": "provide",
+      "polish": "dostarczać"
+    },
+    {
+      "english": "provides",
+      "polish": "dostarcza"
+    },
+    {
+      "english": "provided",
+      "polish": "pod warunkiem"
+    },
+    {
+      "english": "providing",
+      "polish": "dostarczający"
+    },
+    {
+      "english": "sit",
+      "polish": "siedzieć"
+    },
+    {
+      "english": "sits",
+      "polish": "siedzi"
+    },
+    {
+      "english": "sat",
+      "polish": "siedział"
+    },
+    {
+      "english": "sitting",
+      "polish": "siedzący"
+    },
+    {
+      "english": "stand",
+      "polish": "stać"
+    },
+    {
+      "english": "stands",
+      "polish": "stoi"
+    },
+    {
+      "english": "stood",
+      "polish": "stał"
+    },
+    {
+      "english": "standing",
+      "polish": "stojący"
+    },
+    {
+      "english": "lose",
+      "polish": "stracić"
+    },
+    {
+      "english": "loses",
+      "polish": "traci"
+    },
+    {
+      "english": "lost",
+      "polish": "stracił"
+    },
+    {
+      "english": "losing",
+      "polish": "tracący"
+    },
+    {
+      "english": "pay",
+      "polish": "płacić"
+    },
+    {
+      "english": "pays",
+      "polish": "płaci"
+    },
+    {
+      "english": "paid",
+      "polish": "płacił"
+    },
+    {
+      "english": "paying",
+      "polish": "płacący"
+    },
+    {
+      "english": "meet",
+      "polish": "spotkać"
+    },
+    {
+      "english": "meets",
+      "polish": "spotyka"
+    },
+    {
+      "english": "met",
+      "polish": "spotkał"
+    },
+    {
+      "english": "meeting",
+      "polish": "spotkanie"
+    },
+    {
+      "english": "include",
+      "polish": "zawierać"
+    },
+    {
+      "english": "includes",
+      "polish": "zawiera"
+    },
+    {
+      "english": "included",
+      "polish": "zawierał"
+    },
+    {
+      "english": "including",
+      "polish": "włącznie"
+    },
+    {
+      "english": "continue",
+      "polish": "kontynuować"
+    },
+    {
+      "english": "continues",
+      "polish": "kontynuuje"
+    },
+    {
+      "english": "continued",
+      "polish": "kontynuował"
+    },
+    {
+      "english": "continuing",
+      "polish": "kontynuujący"
+    },
+    {
+      "english": "set",
+      "polish": "ustawiać"
+    },
+    {
+      "english": "sets",
+      "polish": "ustawia"
+    },
+    {
+      "english": "setting",
+      "polish": "ustawianie"
+    },
+    {
+      "english": "learn",
+      "polish": "uczyć się"
+    },
+    {
+      "english": "learns",
+      "polish": "uczy się"
+    },
+    {
+      "english": "learned",
+      "polish": "uczył się"
+    },
+    {
+      "english": "learning",
+      "polish": "nauka"
+    },
+    {
+      "english": "change",
+      "polish": "zmieniać"
+    },
+    {
+      "english": "changes",
+      "polish": "zmienia"
+    },
+    {
+      "english": "changed",
+      "polish": "zmienił"
+    },
+    {
+      "english": "changing",
+      "polish": "zmieniający"
+    },
+    {
+      "english": "lead",
+      "polish": "prowadzić"
+    },
+    {
+      "english": "leads",
+      "polish": "prowadzi"
+    },
+    {
+      "english": "led",
+      "polish": "prowadził"
+    },
+    {
+      "english": "leading",
+      "polish": "prowadzący"
+    },
+    {
+      "english": "understand",
+      "polish": "rozumiem"
+    },
+    {
+      "english": "understands",
+      "polish": "rozumie"
+    },
+    {
+      "english": "understood",
+      "polish": "rozumiał"
+    },
+    {
+      "english": "understanding",
+      "polish": "zrozumienie"
+    },
+    {
+      "english": "watch",
+      "polish": "obserwować"
+    },
+    {
+      "english": "watches",
+      "polish": "obserwuje"
+    },
+    {
+      "english": "watched",
+      "polish": "obserwował"
+    },
+    {
+      "english": "watching",
+      "polish": "obserwujący"
+    },
+    {
+      "english": "follow",
+      "polish": "podążać"
+    },
+    {
+      "english": "follows",
+      "polish": "podąża"
+    },
+    {
+      "english": "followed",
+      "polish": "podążał"
+    },
+    {
+      "english": "following",
+      "polish": "następujący"
+    },
+    {
+      "english": "stop",
+      "polish": "zatrzymać"
+    },
+    {
+      "english": "stops",
+      "polish": "zatrzymuje"
+    },
+    {
+      "english": "stopped",
+      "polish": "zatrzymał"
+    },
+    {
+      "english": "stopping",
+      "polish": "zatrzymujący"
+    },
+    {
+      "english": "create",
+      "polish": "tworzyć"
+    },
+    {
+      "english": "creates",
+      "polish": "tworzy"
+    },
+    {
+      "english": "created",
+      "polish": "tworzył"
+    },
+    {
+      "english": "creating",
+      "polish": "tworzący"
+    },
+    {
+      "english": "speak",
+      "polish": "mówić"
+    },
+    {
+      "english": "speaks",
+      "polish": "mówi"
+    },
+    {
+      "english": "spoke",
+      "polish": "mówił"
+    },
+    {
+      "english": "speaking",
+      "polish": "mówiący"
+    },
+    {
+      "english": "read",
+      "polish": "czytać"
+    },
+    {
+      "english": "reads",
+      "polish": "czyta"
+    },
+    {
+      "english": "reading",
+      "polish": "czytanie"
+    },
+    {
+      "english": "allow",
+      "polish": "pozwalać"
+    },
+    {
+      "english": "allows",
+      "polish": "pozwala"
+    },
+    {
+      "english": "allowed",
+      "polish": "pozwalał"
+    },
+    {
+      "english": "allowing",
+      "polish": "pozwalający"
+    },
+    {
+      "english": "add",
+      "polish": "dodać"
+    },
+    {
+      "english": "adds",
+      "polish": "dodaje"
+    },
+    {
+      "english": "added",
+      "polish": "dodał"
+    },
+    {
+      "english": "adding",
+      "polish": "dodający"
+    },
+    {
+      "english": "spend",
+      "polish": "wydawać"
+    },
+    {
+      "english": "spends",
+      "polish": "wydaje"
+    },
+    {
+      "english": "spent",
+      "polish": "wydawał"
+    },
+    {
+      "english": "spending",
+      "polish": "wydawanie"
+    },
+    {
+      "english": "grow",
+      "polish": "rosnąć"
+    },
+    {
+      "english": "grows",
+      "polish": "rośnie"
+    },
+    {
+      "english": "grew",
+      "polish": "rósł"
+    },
+    {
+      "english": "growing",
+      "polish": "rosnący"
+    },
+    {
+      "english": "open",
+      "polish": "otwierać"
+    },
+    {
+      "english": "opens",
+      "polish": "otwiera"
+    },
+    {
+      "english": "opened",
+      "polish": "otworzył"
+    },
+    {
+      "english": "opening",
+      "polish": "otwarcie"
+    },
+    {
+      "english": "walk",
+      "polish": "chodzić"
+    },
+    {
+      "english": "walks",
+      "polish": "chodzi"
+    },
+    {
+      "english": "walked",
+      "polish": "chodził"
+    },
+    {
+      "english": "walking",
+      "polish": "chodzący"
+    },
+    {
+      "english": "win",
+      "polish": "wygrać"
+    },
+    {
+      "english": "wins",
+      "polish": "wygrywa"
+    },
+    {
+      "english": "won",
+      "polish": "wygrał"
+    },
+    {
+      "english": "winning",
+      "polish": "wygrywający"
+    },
+    {
+      "english": "offer",
+      "polish": "oferować"
+    },
+    {
+      "english": "offers",
+      "polish": "oferuje"
+    },
+    {
+      "english": "offered",
+      "polish": "oferował"
+    },
+    {
+      "english": "offering",
+      "polish": "oferujący"
+    },
+    {
+      "english": "remember",
+      "polish": "pamiętać"
+    },
+    {
+      "english": "remembers",
+      "polish": "pamięta"
+    },
+    {
+      "english": "remembered",
+      "polish": "pamiętał"
+    },
+    {
+      "english": "remembering",
+      "polish": "pamiętanie"
+    },
+    {
+      "english": "love",
+      "polish": "miłość"
+    },
+    {
+      "english": "loves",
+      "polish": "kocha"
+    },
+    {
+      "english": "loved",
+      "polish": "kochał"
+    },
+    {
+      "english": "loving",
+      "polish": "kochający"
+    },
+    {
+      "english": "consider",
+      "polish": "rozważ"
+    },
+    {
+      "english": "considers",
+      "polish": "rozważa"
+    },
+    {
+      "english": "considered",
+      "polish": "rozważał"
+    },
+    {
+      "english": "considering",
+      "polish": "rozważający"
+    },
+    {
+      "english": "appear",
+      "polish": "pojawiać się"
+    },
+    {
+      "english": "appears",
+      "polish": "pojawia się"
+    },
+    {
+      "english": "appeared",
+      "polish": "pojawił się"
+    },
+    {
+      "english": "appearing",
+      "polish": "pojawiający"
+    },
+    {
+      "english": "buy",
+      "polish": "kupować"
+    },
+    {
+      "english": "buys",
+      "polish": "kupuje"
+    },
+    {
+      "english": "bought",
+      "polish": "kupował"
+    },
+    {
+      "english": "buying",
+      "polish": "kupujący"
+    },
+    {
+      "english": "wait",
+      "polish": "czekać"
+    },
+    {
+      "english": "waits",
+      "polish": "czeka"
+    },
+    {
+      "english": "waited",
+      "polish": "czekał"
+    },
+    {
+      "english": "waiting",
+      "polish": "czekający"
+    },
+    {
+      "english": "man",
+      "polish": "mężczyzna"
+    },
+    {
+      "english": "woman",
+      "polish": "kobieta"
+    },
+    {
+      "english": "person",
+      "polish": "osoba"
+    },
+    {
+      "english": "people",
+      "polish": "ludzie"
+    },
+    {
+      "english": "child",
+      "polish": "dziecko"
+    },
+    {
+      "english": "children",
+      "polish": "dzieci"
+    },
+    {
+      "english": "baby",
+      "polish": "niemowlę"
+    },
+    {
+      "english": "boy",
+      "polish": "chłopiec"
+    },
+    {
+      "english": "girl",
+      "polish": "dziewczyna"
+    },
+    {
+      "english": "family",
+      "polish": "rodzina"
+    },
+    {
+      "english": "mother",
+      "polish": "matka"
+    },
+    {
+      "english": "father",
+      "polish": "ojciec"
+    },
+    {
+      "english": "parent",
+      "polish": "rodzic"
+    },
+    {
+      "english": "son",
+      "polish": "syn"
+    },
+    {
+      "english": "daughter",
+      "polish": "córka"
+    },
+    {
+      "english": "brother",
+      "polish": "brat"
+    },
+    {
+      "english": "sister",
+      "polish": "siostra"
+    },
+    {
+      "english": "husband",
+      "polish": "mąż"
+    },
+    {
+      "english": "wife",
+      "polish": "żona"
+    },
+    {
+      "english": "friend",
+      "polish": "przyjaciel"
+    },
+    {
+      "english": "teacher",
+      "polish": "nauczyciel"
+    },
+    {
+      "english": "student",
+      "polish": "student"
+    },
+    {
+      "english": "doctor",
+      "polish": "lekarz"
+    },
+    {
+      "english": "nurse",
+      "polish": "pielęgniarka"
+    },
+    {
+      "english": "worker",
+      "polish": "pracownik"
+    },
+    {
+      "english": "hand",
+      "polish": "ręka"
+    },
+    {
+      "english": "head",
+      "polish": "głowa"
+    },
+    {
+      "english": "eye",
+      "polish": "oko"
+    },
+    {
+      "english": "ear",
+      "polish": "ucho"
+    },
+    {
+      "english": "nose",
+      "polish": "nos"
+    },
+    {
+      "english": "mouth",
+      "polish": "usta"
+    },
+    {
+      "english": "face",
+      "polish": "twarz"
+    },
+    {
+      "english": "body",
+      "polish": "ciało"
+    },
+    {
+      "english": "heart",
+      "polish": "serce"
+    },
+    {
+      "english": "mind",
+      "polish": "umysł"
+    },
+    {
+      "english": "day",
+      "polish": "dzień"
+    },
+    {
+      "english": "night",
+      "polish": "noc"
+    },
+    {
+      "english": "morning",
+      "polish": "rano"
+    },
+    {
+      "english": "afternoon",
+      "polish": "popołudnie"
+    },
+    {
+      "english": "evening",
+      "polish": "wieczór"
+    },
+    {
+      "english": "week",
+      "polish": "tydzień"
+    },
+    {
+      "english": "month",
+      "polish": "miesiąc"
+    },
+    {
+      "english": "year",
+      "polish": "rok"
+    },
+    {
+      "english": "time",
+      "polish": "czas"
+    },
+    {
+      "english": "hour",
+      "polish": "godzina"
+    },
+    {
+      "english": "minute",
+      "polish": "minuta"
+    },
+    {
+      "english": "second",
+      "polish": "sekunda"
+    },
+    {
+      "english": "moment",
+      "polish": "moment"
+    },
+    {
+      "english": "house",
+      "polish": "dom"
+    },
+    {
+      "english": "home",
+      "polish": "dom"
+    },
+    {
+      "english": "room",
+      "polish": "pokój"
+    },
+    {
+      "english": "door",
+      "polish": "drzwi"
+    },
+    {
+      "english": "window",
+      "polish": "okno"
+    },
+    {
+      "english": "wall",
+      "polish": "ściana"
+    },
+    {
+      "english": "floor",
+      "polish": "podłoga"
+    },
+    {
+      "english": "roof",
+      "polish": "dach"
+    },
+    {
+      "english": "street",
+      "polish": "ulica"
+    },
+    {
+      "english": "road",
+      "polish": "droga"
+    },
+    {
+      "english": "city",
+      "polish": "miasto"
+    },
+    {
+      "english": "country",
+      "polish": "kraj"
+    },
+    {
+      "english": "world",
+      "polish": "świat"
+    },
+    {
+      "english": "land",
+      "polish": "ląd"
+    },
+    {
+      "english": "sea",
+      "polish": "morze"
+    },
+    {
+      "english": "river",
+      "polish": "rzeka"
+    },
+    {
+      "english": "mountain",
+      "polish": "góra"
+    },
+    {
+      "english": "forest",
+      "polish": "las"
+    },
+    {
+      "english": "garden",
+      "polish": "ogród"
+    },
+    {
+      "english": "park",
+      "polish": "park"
+    },
+    {
+      "english": "school",
+      "polish": "szkoła"
+    },
+    {
+      "english": "church",
+      "polish": "kościół"
+    },
+    {
+      "english": "hospital",
+      "polish": "szpital"
+    },
+    {
+      "english": "office",
+      "polish": "biuro"
+    },
+    {
+      "english": "company",
+      "polish": "firma"
+    },
+    {
+      "english": "business",
+      "polish": "biznes"
+    },
+    {
+      "english": "shop",
+      "polish": "sklep"
+    },
+    {
+      "english": "market",
+      "polish": "targ"
+    },
+    {
+      "english": "restaurant",
+      "polish": "restauracja"
+    },
+    {
+      "english": "hotel",
+      "polish": "hotel"
+    },
+    {
+      "english": "car",
+      "polish": "samochód"
+    },
+    {
+      "english": "bus",
+      "polish": "autobus"
+    },
+    {
+      "english": "train",
+      "polish": "pociąg"
+    },
+    {
+      "english": "plane",
+      "polish": "samolot"
+    },
+    {
+      "english": "ship",
+      "polish": "statek"
+    },
+    {
+      "english": "boat",
+      "polish": "łódź"
+    },
+    {
+      "english": "table",
+      "polish": "stół"
+    },
+    {
+      "english": "chair",
+      "polish": "krzesło"
+    },
+    {
+      "english": "bed",
+      "polish": "łóżko"
+    },
+    {
+      "english": "desk",
+      "polish": "biurko"
+    },
+    {
+      "english": "book",
+      "polish": "książka"
+    },
+    {
+      "english": "paper",
+      "polish": "papier"
+    },
+    {
+      "english": "pen",
+      "polish": "pióro"
+    },
+    {
+      "english": "pencil",
+      "polish": "ołówek"
+    },
+    {
+      "english": "letter",
+      "polish": "list"
+    },
+    {
+      "english": "word",
+      "polish": "słowo"
+    },
+    {
+      "english": "number",
+      "polish": "liczba"
+    },
+    {
+      "english": "language",
+      "polish": "język"
+    },
+    {
+      "english": "food",
+      "polish": "jedzenie"
+    },
+    {
+      "english": "water",
+      "polish": "woda"
+    },
+    {
+      "english": "bread",
+      "polish": "chleb"
+    },
+    {
+      "english": "milk",
+      "polish": "mleko"
+    },
+    {
+      "english": "meat",
+      "polish": "mięso"
+    },
+    {
+      "english": "fruit",
+      "polish": "owoc"
+    },
+    {
+      "english": "vegetable",
+      "polish": "warzywo"
+    },
+    {
+      "english": "fish",
+      "polish": "ryba"
+    },
+    {
+      "english": "apple",
+      "polish": "jabłko"
+    },
+    {
+      "english": "orange",
+      "polish": "pomarańczowy"
+    },
+    {
+      "english": "potato",
+      "polish": "ziemniak"
+    },
+    {
+      "english": "salt",
+      "polish": "sól"
+    },
+    {
+      "english": "sugar",
+      "polish": "cukier"
+    },
+    {
+      "english": "oil",
+      "polish": "olej"
+    },
+    {
+      "english": "butter",
+      "polish": "masło"
+    },
+    {
+      "english": "cheese",
+      "polish": "ser"
+    },
+    {
+      "english": "egg",
+      "polish": "jajko"
+    },
+    {
+      "english": "rice",
+      "polish": "ryż"
+    },
+    {
+      "english": "chicken",
+      "polish": "kurczak"
+    },
+    {
+      "english": "beef",
+      "polish": "wołowina"
+    },
+    {
+      "english": "pork",
+      "polish": "wieprzowina"
+    },
+    {
+      "english": "soup",
+      "polish": "zupa"
+    },
+    {
+      "english": "salad",
+      "polish": "sałata"
+    },
+    {
+      "english": "plate",
+      "polish": "talerz"
+    },
+    {
+      "english": "cup",
+      "polish": "filiżanka"
+    },
+    {
+      "english": "glass",
+      "polish": "szklanka"
+    },
+    {
+      "english": "bottle",
+      "polish": "butelka"
+    },
+    {
+      "english": "spoon",
+      "polish": "łyżka"
+    },
+    {
+      "english": "knife",
+      "polish": "nóż"
+    },
+    {
+      "english": "fork",
+      "polish": "widelec"
+    },
+    {
+      "english": "money",
+      "polish": "pieniądze"
+    },
+    {
+      "english": "price",
+      "polish": "cena"
+    },
+    {
+      "english": "cost",
+      "polish": "koszt"
+    },
+    {
+      "english": "dollar",
+      "polish": "dolar"
+    },
+    {
+      "english": "cent",
+      "polish": "cent"
+    },
+    {
+      "english": "coin",
+      "polish": "moneta"
+    },
+    {
+      "english": "bank",
+      "polish": "bank"
+    },
+    {
+      "english": "job",
+      "polish": "praca"
+    },
+    {
+      "english": "education",
+      "polish": "edukacja"
+    },
+    {
+      "english": "knowledge",
+      "polish": "wiedza"
+    },
+    {
+      "english": "idea",
+      "polish": "pomysł"
+    },
+    {
+      "english": "plan",
+      "polish": "plan"
+    },
+    {
+      "english": "thing",
+      "polish": "rzecz"
+    },
+    {
+      "english": "stuff",
+      "polish": "rzeczy"
+    },
+    {
+      "english": "matter",
+      "polish": "sprawa"
+    },
+    {
+      "english": "subject",
+      "polish": "temat"
+    },
+    {
+      "english": "reason",
+      "polish": "powód"
+    },
+    {
+      "english": "cause",
+      "polish": "przyczyna"
+    },
+    {
+      "english": "effect",
+      "polish": "skutek"
+    },
+    {
+      "english": "result",
+      "polish": "wynik"
+    },
+    {
+      "english": "problem",
+      "polish": "problem"
+    },
+    {
+      "english": "answer",
+      "polish": "odpowiedź"
+    },
+    {
+      "english": "question",
+      "polish": "pytanie"
+    },
+    {
+      "english": "truth",
+      "polish": "prawda"
+    },
+    {
+      "english": "law",
+      "polish": "prawo"
+    },
+    {
+      "english": "rule",
+      "polish": "reguła"
+    },
+    {
+      "english": "right",
+      "polish": "dobrze"
+    },
+    {
+      "english": "wrong",
+      "polish": "zły"
+    },
+    {
+      "english": "good",
+      "polish": "dobry"
+    },
+    {
+      "english": "evil",
+      "polish": "zło"
+    },
+    {
+      "english": "harm",
+      "polish": "szkoda"
+    },
+    {
+      "english": "hope",
+      "polish": "nadzieja"
+    },
+    {
+      "english": "fear",
+      "polish": "strach"
+    },
+    {
+      "english": "hate",
+      "polish": "nienawiść"
+    },
+    {
+      "english": "joy",
+      "polish": "radość"
+    },
+    {
+      "english": "sadness",
+      "polish": "smutek"
+    },
+    {
+      "english": "anger",
+      "polish": "gniew"
+    },
+    {
+      "english": "peace",
+      "polish": "pokój"
+    },
+    {
+      "english": "war",
+      "polish": "wojna"
+    },
+    {
+      "english": "death",
+      "polish": "śmierć"
+    },
+    {
+      "english": "life",
+      "polish": "życie"
+    },
+    {
+      "english": "health",
+      "polish": "zdrowie"
+    },
+    {
+      "english": "illness",
+      "polish": "choroba"
+    },
+    {
+      "english": "disease",
+      "polish": "choroba"
+    },
+    {
+      "english": "medicine",
+      "polish": "lekarka"
+    },
+    {
+      "english": "pain",
+      "polish": "ból"
+    },
+    {
+      "english": "wound",
+      "polish": "rana"
+    },
+    {
+      "english": "blood",
+      "polish": "krew"
+    },
+    {
+      "english": "bone",
+      "polish": "kość"
+    },
+    {
+      "english": "skin",
+      "polish": "skóra"
+    },
+    {
+      "english": "hair",
+      "polish": "włosy"
+    },
+    {
+      "english": "color",
+      "polish": "kolor"
+    },
+    {
+      "english": "light",
+      "polish": "lekki"
+    },
+    {
+      "english": "shadow",
+      "polish": "cień"
+    },
+    {
+      "english": "sound",
+      "polish": "dźwięk"
+    },
+    {
+      "english": "noise",
+      "polish": "hałas"
+    },
+    {
+      "english": "music",
+      "polish": "muzyka"
+    },
+    {
+      "english": "song",
+      "polish": "piosenka"
+    },
+    {
+      "english": "dance",
+      "polish": "taniec"
+    },
+    {
+      "english": "art",
+      "polish": "sztuka"
+    },
+    {
+      "english": "picture",
+      "polish": "obraz"
+    },
+    {
+      "english": "movie",
+      "polish": "film"
+    },
+    {
+      "english": "game",
+      "polish": "gra"
+    },
+    {
+      "english": "sport",
+      "polish": "sport"
+    },
+    {
+      "english": "fun",
+      "polish": "zabawa"
+    },
+    {
+      "english": "joke",
+      "polish": "żart"
+    },
+    {
+      "english": "story",
+      "polish": "historia"
+    },
+    {
+      "english": "tale",
+      "polish": "opowieść"
+    },
+    {
+      "english": "dream",
+      "polish": "sen"
+    },
+    {
+      "english": "sleep",
+      "polish": "sen"
+    },
+    {
+      "english": "rest",
+      "polish": "odpoczynek"
+    },
+    {
+      "english": "effort",
+      "polish": "wysiłek"
+    },
+    {
+      "english": "strength",
+      "polish": "siła"
+    },
+    {
+      "english": "weakness",
+      "polish": "słabość"
+    },
+    {
+      "english": "power",
+      "polish": "moc"
+    },
+    {
+      "english": "energy",
+      "polish": "energia"
+    },
+    {
+      "english": "fire",
+      "polish": "ogień"
+    },
+    {
+      "english": "earth",
+      "polish": "ziemia"
+    },
+    {
+      "english": "air",
+      "polish": "powietrze"
+    },
+    {
+      "english": "sky",
+      "polish": "niebo"
+    },
+    {
+      "english": "cloud",
+      "polish": "chmura"
+    },
+    {
+      "english": "rain",
+      "polish": "deszcz"
+    },
+    {
+      "english": "wind",
+      "polish": "wiatr"
+    },
+    {
+      "english": "snow",
+      "polish": "śnieg"
+    },
+    {
+      "english": "storm",
+      "polish": "burza"
+    },
+    {
+      "english": "sun",
+      "polish": "słońce"
+    },
+    {
+      "english": "moon",
+      "polish": "księżyc"
+    },
+    {
+      "english": "star",
+      "polish": "gwiazda"
+    },
+    {
+      "english": "weather",
+      "polish": "pogoda"
+    },
+    {
+      "english": "hot",
+      "polish": "gorący"
+    },
+    {
+      "english": "cold",
+      "polish": "zimny"
+    },
+    {
+      "english": "warm",
+      "polish": "ciepły"
+    },
+    {
+      "english": "cool",
+      "polish": "chłodny"
+    },
+    {
+      "english": "dry",
+      "polish": "suchy"
+    },
+    {
+      "english": "wet",
+      "polish": "mokry"
+    },
+    {
+      "english": "dirt",
+      "polish": "brud"
+    },
+    {
+      "english": "mud",
+      "polish": "błoto"
+    },
+    {
+      "english": "sand",
+      "polish": "piasek"
+    },
+    {
+      "english": "rock",
+      "polish": "skała"
+    },
+    {
+      "english": "stone",
+      "polish": "kamień"
+    },
+    {
+      "english": "metal",
+      "polish": "metal"
+    },
+    {
+      "english": "wood",
+      "polish": "drewno"
+    },
+    {
+      "english": "cloth",
+      "polish": "tkanina"
+    },
+    {
+      "english": "leather",
+      "polish": "skóra"
+    },
+    {
+      "english": "plastic",
+      "polish": "plastik"
+    },
+    {
+      "english": "rubber",
+      "polish": "guma"
+    },
+    {
+      "english": "steel",
+      "polish": "stal"
+    },
+    {
+      "english": "gold",
+      "polish": "złoto"
+    },
+    {
+      "english": "silver",
+      "polish": "srebro"
+    },
+    {
+      "english": "copper",
+      "polish": "miedź"
+    },
+    {
+      "english": "bad",
+      "polish": "zły"
+    },
+    {
+      "english": "big",
+      "polish": "duży"
+    },
+    {
+      "english": "small",
+      "polish": "mały"
+    },
+    {
+      "english": "large",
+      "polish": "duży"
+    },
+    {
+      "english": "little",
+      "polish": "mały"
+    },
+    {
+      "english": "long",
+      "polish": "długi"
+    },
+    {
+      "english": "short",
+      "polish": "krótki"
+    },
+    {
+      "english": "high",
+      "polish": "wysoki"
+    },
+    {
+      "english": "low",
+      "polish": "niski"
+    },
+    {
+      "english": "tall",
+      "polish": "wysoki"
+    },
+    {
+      "english": "deep",
+      "polish": "głęboki"
+    },
+    {
+      "english": "wide",
+      "polish": "szeroki"
+    },
+    {
+      "english": "narrow",
+      "polish": "wąski"
+    },
+    {
+      "english": "thick",
+      "polish": "gruby"
+    },
+    {
+      "english": "thin",
+      "polish": "cienki"
+    },
+    {
+      "english": "heavy",
+      "polish": "ciężki"
+    },
+    {
+      "english": "strong",
+      "polish": "silny"
+    },
+    {
+      "english": "weak",
+      "polish": "słaby"
+    },
+    {
+      "english": "fast",
+      "polish": "szybko"
+    },
+    {
+      "english": "slow",
+      "polish": "wolny"
+    },
+    {
+      "english": "quick",
+      "polish": "szybki"
+    },
+    {
+      "english": "new",
+      "polish": "nowy"
+    },
+    {
+      "english": "old",
+      "polish": "stary"
+    },
+    {
+      "english": "young",
+      "polish": "młody"
+    },
+    {
+      "english": "ancient",
+      "polish": "starożytny"
+    },
+    {
+      "english": "modern",
+      "polish": "nowoczesny"
+    },
+    {
+      "english": "clean",
+      "polish": "czysty"
+    },
+    {
+      "english": "dirty",
+      "polish": "brudny"
+    },
+    {
+      "english": "fresh",
+      "polish": "świeży"
+    },
+    {
+      "english": "stale",
+      "polish": "przedawniony"
+    },
+    {
+      "english": "bright",
+      "polish": "jasny"
+    },
+    {
+      "english": "dark",
+      "polish": "ciemny"
+    },
+    {
+      "english": "full",
+      "polish": "pełny"
+    },
+    {
+      "english": "empty",
+      "polish": "pusty"
+    },
+    {
+      "english": "rich",
+      "polish": "bogaty"
+    },
+    {
+      "english": "poor",
+      "polish": "biedny"
+    },
+    {
+      "english": "happy",
+      "polish": "szczęśliwy"
+    },
+    {
+      "english": "sad",
+      "polish": "smutny"
+    },
+    {
+      "english": "glad",
+      "polish": "rad"
+    },
+    {
+      "english": "sorry",
+      "polish": "przepraszam"
+    },
+    {
+      "english": "angry",
+      "polish": "gniewny"
+    },
+    {
+      "english": "calm",
+      "polish": "spokojny"
+    },
+    {
+      "english": "smart",
+      "polish": "mądry"
+    },
+    {
+      "english": "stupid",
+      "polish": "głupi"
+    },
+    {
+      "english": "wise",
+      "polish": "mądry"
+    },
+    {
+      "english": "foolish",
+      "polish": "głupi"
+    },
+    {
+      "english": "kind",
+      "polish": "miły"
+    },
+    {
+      "english": "cruel",
+      "polish": "okrutny"
+    },
+    {
+      "english": "gentle",
+      "polish": "delikatny"
+    },
+    {
+      "english": "rough",
+      "polish": "surowy"
+    },
+    {
+      "english": "soft",
+      "polish": "miękki"
+    },
+    {
+      "english": "hard",
+      "polish": "trudny"
+    },
+    {
+      "english": "smooth",
+      "polish": "gładki"
+    },
+    {
+      "english": "beautiful",
+      "polish": "piękny"
+    },
+    {
+      "english": "ugly",
+      "polish": "brzydki"
+    },
+    {
+      "english": "pretty",
+      "polish": "ładnie"
+    },
+    {
+      "english": "handsome",
+      "polish": "przystojny"
+    },
+    {
+      "english": "lovely",
+      "polish": "miły"
+    },
+    {
+      "english": "terrible",
+      "polish": "okropny"
+    },
+    {
+      "english": "wonderful",
+      "polish": "wspaniały"
+    },
+    {
+      "english": "awful",
+      "polish": "straszny"
+    },
+    {
+      "english": "fantastic",
+      "polish": "fantastyczny"
+    },
+    {
+      "english": "horrible",
+      "polish": "przerażający"
+    },
+    {
+      "english": "nice",
+      "polish": "sympatyczny"
+    },
+    {
+      "english": "pleasant",
+      "polish": "przyjemny"
+    },
+    {
+      "english": "rude",
+      "polish": "niegrzeczny"
+    },
+    {
+      "english": "polite",
+      "polish": "grzeczny"
+    },
+    {
+      "english": "honest",
+      "polish": "szczery"
+    },
+    {
+      "english": "false",
+      "polish": "fałszywy"
+    },
+    {
+      "english": "true",
+      "polish": "prawdziwy"
+    },
+    {
+      "english": "real",
+      "polish": "rzeczywisty"
+    },
+    {
+      "english": "fake",
+      "polish": "podrobiony"
+    },
+    {
+      "english": "correct",
+      "polish": "poprawny"
+    },
+    {
+      "english": "red",
+      "polish": "czerwony"
+    },
+    {
+      "english": "blue",
+      "polish": "niebieski"
+    },
+    {
+      "english": "green",
+      "polish": "zielony"
+    },
+    {
+      "english": "yellow",
+      "polish": "żółty"
+    },
+    {
+      "english": "black",
+      "polish": "czarny"
+    },
+    {
+      "english": "white",
+      "polish": "biały"
+    },
+    {
+      "english": "gray",
+      "polish": "szary"
+    },
+    {
+      "english": "brown",
+      "polish": "brązowy"
+    },
+    {
+      "english": "pink",
+      "polish": "różowy"
+    },
+    {
+      "english": "purple",
+      "polish": "fioletowy"
+    },
+    {
+      "english": "loud",
+      "polish": "głośny"
+    },
+    {
+      "english": "quiet",
+      "polish": "cichy"
+    },
+    {
+      "english": "silent",
+      "polish": "milczący"
+    },
+    {
+      "english": "noisy",
+      "polish": "hałaśliwy"
+    },
+    {
+      "english": "busy",
+      "polish": "zajęty"
+    },
+    {
+      "english": "free",
+      "polish": "wolny"
+    },
+    {
+      "english": "possible",
+      "polish": "możliwy"
+    },
+    {
+      "english": "impossible",
+      "polish": "niemożliwy"
+    },
+    {
+      "english": "lucky",
+      "polish": "szczęśliwy"
+    },
+    {
+      "english": "unlucky",
+      "polish": "pechowy"
+    },
+    {
+      "english": "safe",
+      "polish": "bezpieczny"
+    },
+    {
+      "english": "dangerous",
+      "polish": "niebezpieczny"
+    },
+    {
+      "english": "brave",
+      "polish": "odważny"
+    },
+    {
+      "english": "coward",
+      "polish": "tchórz"
+    },
+    {
+      "english": "bold",
+      "polish": "śmiały"
+    },
+    {
+      "english": "shy",
+      "polish": "nieśmiały"
+    },
+    {
+      "english": "careful",
+      "polish": "ostrożny"
+    },
+    {
+      "english": "careless",
+      "polish": "niedbalny"
+    },
+    {
+      "english": "active",
+      "polish": "aktywny"
+    },
+    {
+      "english": "lazy",
+      "polish": "leniwy"
+    },
+    {
+      "english": "proud",
+      "polish": "dumny"
+    },
+    {
+      "english": "humble",
+      "polish": "pokorny"
+    },
+    {
+      "english": "arrogant",
+      "polish": "arogancki"
+    },
+    {
+      "english": "modest",
+      "polish": "skromny"
+    },
+    {
+      "english": "serious",
+      "polish": "poważny"
+    },
+    {
+      "english": "funny",
+      "polish": "śmieszny"
+    },
+    {
+      "english": "silly",
+      "polish": "głupi"
+    },
+    {
+      "english": "strange",
+      "polish": "dziwny"
+    },
+    {
+      "english": "familiar",
+      "polish": "znany"
+    },
+    {
+      "english": "weird",
+      "polish": "dziwny"
+    },
+    {
+      "english": "normal",
+      "polish": "normalny"
+    },
+    {
+      "english": "unusual",
+      "polish": "niezwykły"
+    },
+    {
+      "english": "common",
+      "polish": "pospolity"
+    },
+    {
+      "english": "rare",
+      "polish": "rzadki"
+    },
+    {
+      "english": "famous",
+      "polish": "sławny"
+    },
+    {
+      "english": "unknown",
+      "polish": "nieznany"
+    },
+    {
+      "english": "known",
+      "polish": "znany"
+    },
+    {
+      "english": "obvious",
+      "polish": "oczywisty"
+    },
+    {
+      "english": "hidden",
+      "polish": "ukryty"
+    },
+    {
+      "english": "closed",
+      "polish": "zamknięty"
+    },
+    {
+      "english": "broken",
+      "polish": "zepsuty"
+    },
+    {
+      "english": "fixed",
+      "polish": "naprawiony"
+    },
+    {
+      "english": "whole",
+      "polish": "cały"
+    },
+    {
+      "english": "complete",
+      "polish": "kompletny"
+    },
+    {
+      "english": "finished",
+      "polish": "skończony"
+    },
+    {
+      "english": "unfinished",
+      "polish": "niezakończony"
+    },
+    {
+      "english": "ready",
+      "polish": "gotowy"
+    },
+    {
+      "english": "prepared",
+      "polish": "przygotowany"
+    },
+    {
+      "english": "easy",
+      "polish": "łatwy"
+    },
+    {
+      "english": "difficult",
+      "polish": "trudny"
+    },
+    {
+      "english": "simple",
+      "polish": "prosty"
+    },
+    {
+      "english": "complex",
+      "polish": "skomplikowany"
+    },
+    {
+      "english": "near",
+      "polish": "blisko"
+    },
+    {
+      "english": "far",
+      "polish": "daleko"
+    },
+    {
+      "english": "close",
+      "polish": "blisko"
+    },
+    {
+      "english": "distant",
+      "polish": "odległy"
+    },
+    {
+      "english": "next",
+      "polish": "następny"
+    },
+    {
+      "english": "last",
+      "polish": "ostatni"
+    },
+    {
+      "english": "first",
+      "polish": "pierwszy"
+    },
+    {
+      "english": "other",
+      "polish": "inny"
+    },
+    {
+      "english": "same",
+      "polish": "taki sam"
+    },
+    {
+      "english": "different",
+      "polish": "inny"
+    },
+    {
+      "english": "equal",
+      "polish": "równy"
+    },
+    {
+      "english": "unequal",
+      "polish": "nierówny"
+    },
+    {
+      "english": "similar",
+      "polish": "podobny"
+    },
+    {
+      "english": "opposite",
+      "polish": "przeciwnie"
+    },
+    {
+      "english": "contrary",
+      "polish": "przeciwnie"
+    },
+    {
+      "english": "sweet",
+      "polish": "słodki"
+    },
+    {
+      "english": "sour",
+      "polish": "kwaśny"
+    },
+    {
+      "english": "bitter",
+      "polish": "gorzki"
+    },
+    {
+      "english": "salty",
+      "polish": "słony"
+    },
+    {
+      "english": "spicy",
+      "polish": "ostry"
+    },
+    {
+      "english": "mild",
+      "polish": "łagodny"
+    },
+    {
+      "english": "sharp",
+      "polish": "ostry"
+    },
+    {
+      "english": "dull",
+      "polish": "tępy"
+    },
+    {
+      "english": "keen",
+      "polish": "sprytny"
+    },
+    {
+      "english": "blunt",
+      "polish": "tępy"
+    },
+    {
+      "english": "round",
+      "polish": "okrągły"
+    },
+    {
+      "english": "square",
+      "polish": "kwadratowy"
+    },
+    {
+      "english": "flat",
+      "polish": "płaski"
+    },
+    {
+      "english": "curved",
+      "polish": "zakrzywiony"
+    },
+    {
+      "english": "straight",
+      "polish": "prosty"
+    },
+    {
+      "english": "bent",
+      "polish": "wygięty"
+    },
+    {
+      "english": "twisted",
+      "polish": "skręcony"
+    },
+    {
+      "english": "very",
+      "polish": "bardzo"
+    },
+    {
+      "english": "not",
+      "polish": "nie"
+    },
+    {
+      "english": "so",
+      "polish": "więc"
+    },
+    {
+      "english": "just",
+      "polish": "właśnie"
+    },
+    {
+      "english": "only",
+      "polish": "tylko"
+    },
+    {
+      "english": "also",
+      "polish": "też"
+    },
+    {
+      "english": "too",
+      "polish": "też"
+    },
+    {
+      "english": "as",
+      "polish": "jako"
+    },
+    {
+      "english": "well",
+      "polish": "dobrze"
+    },
+    {
+      "english": "better",
+      "polish": "lepiej"
+    },
+    {
+      "english": "best",
+      "polish": "najlepiej"
+    },
+    {
+      "english": "badly",
+      "polish": "źle"
+    },
+    {
+      "english": "worse",
+      "polish": "gorzej"
+    },
+    {
+      "english": "worst",
+      "polish": "najgorzej"
+    },
+    {
+      "english": "slowly",
+      "polish": "powoli"
+    },
+    {
+      "english": "quickly",
+      "polish": "szybko"
+    },
+    {
+      "english": "carefully",
+      "polish": "ostrożnie"
+    },
+    {
+      "english": "quietly",
+      "polish": "cicho"
+    },
+    {
+      "english": "loudly",
+      "polish": "głośno"
+    },
+    {
+      "english": "softly",
+      "polish": "miękko"
+    },
+    {
+      "english": "gently",
+      "polish": "delikatnie"
+    },
+    {
+      "english": "harshly",
+      "polish": "surowo"
+    },
+    {
+      "english": "easily",
+      "polish": "łatwo"
+    },
+    {
+      "english": "hardly",
+      "polish": "ledwie"
+    },
+    {
+      "english": "apparently",
+      "polish": "najwyraźniej"
+    },
+    {
+      "english": "certainly",
+      "polish": "na pewno"
+    },
+    {
+      "english": "definitely",
+      "polish": "na pewno"
+    },
+    {
+      "english": "probably",
+      "polish": "prawdopodobnie"
+    },
+    {
+      "english": "possibly",
+      "polish": "możliwe"
+    },
+    {
+      "english": "maybe",
+      "polish": "może"
+    },
+    {
+      "english": "perhaps",
+      "polish": "być może"
+    },
+    {
+      "english": "surely",
+      "polish": "wyraźnie"
+    },
+    {
+      "english": "truly",
+      "polish": "prawdziwie"
+    },
+    {
+      "english": "really",
+      "polish": "naprawdę"
+    },
+    {
+      "english": "actually",
+      "polish": "właściwie"
+    },
+    {
+      "english": "indeed",
+      "polish": "rzeczywiście"
+    },
+    {
+      "english": "practically",
+      "polish": "praktycznie"
+    },
+    {
+      "english": "basically",
+      "polish": "zasadniczo"
+    },
+    {
+      "english": "generally",
+      "polish": "ogólnie"
+    },
+    {
+      "english": "usually",
+      "polish": "zwykle"
+    },
+    {
+      "english": "often",
+      "polish": "często"
+    },
+    {
+      "english": "sometimes",
+      "polish": "czasami"
+    },
+    {
+      "english": "rarely",
+      "polish": "rzadko"
+    },
+    {
+      "english": "seldom",
+      "polish": "rzadko"
+    },
+    {
+      "english": "never",
+      "polish": "nigdy"
+    },
+    {
+      "english": "always",
+      "polish": "zawsze"
+    },
+    {
+      "english": "forever",
+      "polish": "na zawsze"
+    },
+    {
+      "english": "constantly",
+      "polish": "stale"
+    },
+    {
+      "english": "continually",
+      "polish": "bez przerwy"
+    },
+    {
+      "english": "continuously",
+      "polish": "bez przerwy"
+    },
+    {
+      "english": "regularly",
+      "polish": "regularnie"
+    },
+    {
+      "english": "frequently",
+      "polish": "często"
+    },
+    {
+      "english": "occasionally",
+      "polish": "okazyjnie"
+    },
+    {
+      "english": "now",
+      "polish": "teraz"
+    },
+    {
+      "english": "then",
+      "polish": "wtedy"
+    },
+    {
+      "english": "today",
+      "polish": "dzisiaj"
+    },
+    {
+      "english": "tomorrow",
+      "polish": "jutro"
+    },
+    {
+      "english": "yesterday",
+      "polish": "wczoraj"
+    },
+    {
+      "english": "here",
+      "polish": "tutaj"
+    },
+    {
+      "english": "there",
+      "polish": "tam"
+    },
+    {
+      "english": "everywhere",
+      "polish": "wszędzie"
+    },
+    {
+      "english": "nowhere",
+      "polish": "nigdzie"
+    },
+    {
+      "english": "backward",
+      "polish": "do tyłu"
+    },
+    {
+      "english": "forward",
+      "polish": "do przodu"
+    },
+    {
+      "english": "upward",
+      "polish": "w górę"
+    },
+    {
+      "english": "downward",
+      "polish": "w dół"
+    },
+    {
+      "english": "inside",
+      "polish": "wewnątrz"
+    },
+    {
+      "english": "outside",
+      "polish": "na zewnątrz"
+    },
+    {
+      "english": "above",
+      "polish": "ponad"
+    },
+    {
+      "english": "below",
+      "polish": "poniżej"
+    },
+    {
+      "english": "over",
+      "polish": "nad"
+    },
+    {
+      "english": "under",
+      "polish": "pod"
+    },
+    {
+      "english": "together",
+      "polish": "razem"
+    },
+    {
+      "english": "apart",
+      "polish": "osobno"
+    },
+    {
+      "english": "alone",
+      "polish": "sam"
+    },
+    {
+      "english": "along",
+      "polish": "wzdłuż"
+    },
+    {
+      "english": "through",
+      "polish": "poprzez"
+    },
+    {
+      "english": "across",
+      "polish": "poprzez"
+    },
+    {
+      "english": "around",
+      "polish": "wokół"
+    },
+    {
+      "english": "about",
+      "polish": "około"
+    },
+    {
+      "english": "among",
+      "polish": "między"
+    },
+    {
+      "english": "between",
+      "polish": "między"
+    },
+    {
+      "english": "beside",
+      "polish": "obok"
+    },
+    {
+      "english": "behind",
+      "polish": "za"
+    },
+    {
+      "english": "before",
+      "polish": "przed"
+    },
+    {
+      "english": "after",
+      "polish": "po"
+    },
+    {
+      "english": "during",
+      "polish": "podczas"
+    },
+    {
+      "english": "while",
+      "polish": "podczas"
+    },
+    {
+      "english": "when",
+      "polish": "kiedy"
+    },
+    {
+      "english": "where",
+      "polish": "gdzie"
+    },
+    {
+      "english": "why",
+      "polish": "dlaczego"
+    },
+    {
+      "english": "how",
+      "polish": "jak"
+    },
+    {
+      "english": "whoever",
+      "polish": "ktokolwiek"
+    },
+    {
+      "english": "whomever",
+      "polish": "kgokolwiek"
+    },
+    {
+      "english": "whatever",
+      "polish": "cokolwiek"
+    },
+    {
+      "english": "whenever",
+      "polish": "kiedykolwiek"
+    },
+    {
+      "english": "wherever",
+      "polish": "gdziekolwiek"
+    },
+    {
+      "english": "however",
+      "polish": "jednak"
+    },
+    {
+      "english": "enough",
+      "polish": "dość"
+    },
+    {
+      "english": "less",
+      "polish": "mniej"
+    },
+    {
+      "english": "more",
+      "polish": "więcej"
+    },
+    {
+      "english": "most",
+      "polish": "większość"
+    },
+    {
+      "english": "least",
+      "polish": "najmniej"
+    },
+    {
+      "english": "many",
+      "polish": "wiele"
+    },
+    {
+      "english": "much",
+      "polish": "dużo"
+    },
+    {
+      "english": "some",
+      "polish": "kilka"
+    },
+    {
+      "english": "any",
+      "polish": "jakikolwiek"
+    },
+    {
+      "english": "several",
+      "polish": "kilka"
+    },
+    {
+      "english": "both",
+      "polish": "obaj"
+    },
+    {
+      "english": "all",
+      "polish": "wszyscy"
+    },
+    {
+      "english": "each",
+      "polish": "każdy"
+    },
+    {
+      "english": "every",
+      "polish": "każdy"
+    },
+    {
+      "english": "either",
+      "polish": "każdy"
+    },
+    {
+      "english": "neither",
+      "polish": "żaden"
+    },
+    {
+      "english": "one",
+      "polish": "jeden"
+    },
+    {
+      "english": "two",
+      "polish": "dwa"
+    },
+    {
+      "english": "three",
+      "polish": "trzy"
+    },
+    {
+      "english": "another",
+      "polish": "inny"
+    },
+    {
+      "english": "such",
+      "polish": "taki"
+    },
+    {
+      "english": "unlike",
+      "polish": "inaczej"
+    },
+    {
+      "english": "quite",
+      "polish": "dość"
+    },
+    {
+      "english": "rather",
+      "polish": "raczej"
+    },
+    {
+      "english": "fairly",
+      "polish": "dość"
+    },
+    {
+      "english": "almost",
+      "polish": "prawie"
+    },
+    {
+      "english": "nearly",
+      "polish": "prawie"
+    },
+    {
+      "english": "exactly",
+      "polish": "dokładnie"
+    },
+    {
+      "english": "precisely",
+      "polish": "precyzyjnie"
+    },
+    {
+      "english": "roughly",
+      "polish": "w przybliżeniu"
+    },
+    {
+      "english": "approximately",
+      "polish": "w przybliżeniu"
+    },
+    {
+      "english": "especially",
+      "polish": "szczególnie"
+    },
+    {
+      "english": "particularly",
+      "polish": "szczególnie"
+    },
+    {
+      "english": "specifically",
+      "polish": "konkretnie"
+    },
+    {
+      "english": "mainly",
+      "polish": "głównie"
+    },
+    {
+      "english": "mostly",
+      "polish": "głównie"
+    },
+    {
+      "english": "largely",
+      "polish": "w dużym stopniu"
+    },
+    {
+      "english": "partly",
+      "polish": "częściowo"
+    },
+    {
+      "english": "somewhat",
+      "polish": "nieco"
+    },
+    {
+      "english": "somehow",
+      "polish": "jakoś"
+    },
+    {
+      "english": "somewhere",
+      "polish": "gdzieś"
+    },
+    {
+      "english": "barely",
+      "polish": "ledwie"
+    },
+    {
+      "english": "scarcely",
+      "polish": "ledwie"
+    },
+    {
+      "english": "in",
+      "polish": "w"
+    },
+    {
+      "english": "on",
+      "polish": "na"
+    },
+    {
+      "english": "at",
+      "polish": "przy"
+    },
+    {
+      "english": "to",
+      "polish": "do"
+    },
+    {
+      "english": "from",
+      "polish": "z"
+    },
+    {
+      "english": "of",
+      "polish": "z"
+    },
+    {
+      "english": "for",
+      "polish": "dla"
+    },
+    {
+      "english": "with",
+      "polish": "z"
+    },
+    {
+      "english": "by",
+      "polish": "przez"
+    },
+    {
+      "english": "into",
+      "polish": "do"
+    },
+    {
+      "english": "off",
+      "polish": "z"
+    },
+    {
+      "english": "out",
+      "polish": "z"
+    },
+    {
+      "english": "up",
+      "polish": "w górę"
+    },
+    {
+      "english": "down",
+      "polish": "w dół"
+    },
+    {
+      "english": "toward",
+      "polish": "w kierunku"
+    },
+    {
+      "english": "away",
+      "polish": "z dala"
+    },
+    {
+      "english": "despite",
+      "polish": "mimo"
+    },
+    {
+      "english": "except",
+      "polish": "oprócz"
+    },
+    {
+      "english": "because",
+      "polish": "ponieważ"
+    },
+    {
+      "english": "beyond",
+      "polish": "poza"
+    },
+    {
+      "english": "within",
+      "polish": "w ciągu"
+    },
+    {
+      "english": "throughout",
+      "polish": "poprzez"
+    },
+    {
+      "english": "without",
+      "polish": "bez"
+    },
+    {
+      "english": "plus",
+      "polish": "plus"
+    },
+    {
+      "english": "minus",
+      "polish": "minus"
+    },
+    {
+      "english": "since",
+      "polish": "ponieważ"
+    },
+    {
+      "english": "until",
+      "polish": "do"
+    },
+    {
+      "english": "till",
+      "polish": "do"
+    },
+    {
+      "english": "than",
+      "polish": "niż"
+    },
+    {
+      "english": "excluding",
+      "polish": "wyłącznie"
+    },
+    {
+      "english": "save",
+      "polish": "ratować"
+    },
+    {
+      "english": "and",
+      "polish": "i"
+    },
+    {
+      "english": "but",
+      "polish": "ale"
+    },
+    {
+      "english": "or",
+      "polish": "lub"
+    },
+    {
+      "english": "nor",
+      "polish": "ani"
+    },
+    {
+      "english": "if",
+      "polish": "jeśli"
+    },
+    {
+      "english": "unless",
+      "polish": "jeśli nie"
+    },
+    {
+      "english": "though",
+      "polish": "chociaż"
+    },
+    {
+      "english": "although",
+      "polish": "chociaż"
+    },
+    {
+      "english": "whereas",
+      "polish": "natomiast"
+    },
+    {
+      "english": "otherwise",
+      "polish": "inaczej"
+    },
+    {
+      "english": "therefore",
+      "polish": "dlatego"
+    },
+    {
+      "english": "thus",
+      "polish": "zatem"
+    },
+    {
+      "english": "hence",
+      "polish": "stąd"
+    },
+    {
+      "english": "meanwhile",
+      "polish": "tymczasem"
+    },
+    {
+      "english": "yet",
+      "polish": "jednak"
+    },
+    {
+      "english": "still",
+      "polish": "jednak"
+    },
+    {
+      "english": "whichever",
+      "polish": "którykolwiek"
+    },
+    {
+      "english": "else",
+      "polish": "inaczej"
+    },
+    {
+      "english": "suppose",
+      "polish": "założyć"
+    },
+    {
+      "english": "assuming",
+      "polish": "zakładając"
+    },
+    {
+      "english": "given",
+      "polish": "dany"
+    },
+    {
+      "english": "yes",
+      "polish": "tak"
+    },
+    {
+      "english": "no",
+      "polish": "nie"
+    },
+    {
+      "english": "please",
+      "polish": "proszę"
+    },
+    {
+      "english": "thank",
+      "polish": "dziękować"
+    },
+    {
+      "english": "hello",
+      "polish": "cześć"
+    },
+    {
+      "english": "goodbye",
+      "polish": "do widzenia"
+    },
+    {
+      "english": "hi",
+      "polish": "cześć"
+    },
+    {
+      "english": "bye",
+      "polish": "do widzenia"
+    },
+    {
+      "english": "okay",
+      "polish": "w porządku"
+    },
+    {
+      "english": "alright",
+      "polish": "w porządku"
+    },
+    {
+      "english": "sure",
+      "polish": "oczywiście"
+    },
+    {
+      "english": "absolutely",
+      "polish": "absolutnie"
+    },
+    {
+      "english": "agree",
+      "polish": "zgadzać się"
+    },
+    {
+      "english": "need",
+      "polish": "potrzebuję"
+    },
+    {
+      "english": "wish",
+      "polish": "życzę"
+    },
+    {
+      "english": "miss",
+      "polish": "tęsknię"
+    },
+    {
+      "english": "forget",
+      "polish": "zapominam"
+    },
+    {
+      "english": "recall",
+      "polish": "przypomina"
+    },
+    {
+      "english": "remind",
+      "polish": "przypominać"
+    },
+    {
+      "english": "shout",
+      "polish": "krzyczę"
+    },
+    {
+      "english": "whisper",
+      "polish": "szeptem"
+    },
+    {
+      "english": "listen",
+      "polish": "słuchać"
+    },
+    {
+      "english": "voice",
+      "polish": "głos"
+    },
+    {
+      "english": "phrase",
+      "polish": "fraza"
+    },
+    {
+      "english": "sentence",
+      "polish": "zdanie"
+    },
+    {
+      "english": "lie",
+      "polish": "kłamstwo"
+    },
+    {
+      "english": "name",
+      "polish": "imię"
+    },
+    {
+      "english": "telephone",
+      "polish": "telefon"
+    },
+    {
+      "english": "phone",
+      "polish": "telefon"
+    },
+    {
+      "english": "message",
+      "polish": "wiadomość"
+    },
+    {
+      "english": "note",
+      "polish": "notatka"
+    },
+    {
+      "english": "draw",
+      "polish": "rysować"
+    },
+    {
+      "english": "paint",
+      "polish": "malować"
+    },
+    {
+      "english": "sign",
+      "polish": "podpisuj"
+    },
+    {
+      "english": "count",
+      "polish": "liczyć"
+    },
+    {
+      "english": "measure",
+      "polish": "mierzyć"
+    },
+    {
+      "english": "weigh",
+      "polish": "ważyć"
+    },
+    {
+      "english": "size",
+      "polish": "rozmiar"
+    },
+    {
+      "english": "shape",
+      "polish": "kształt"
+    },
+    {
+      "english": "form",
+      "polish": "forma"
+    },
+    {
+      "english": "pattern",
+      "polish": "wzór"
+    },
+    {
+      "english": "design",
+      "polish": "projekt"
+    },
+    {
+      "english": "style",
+      "polish": "styl"
+    },
+    {
+      "english": "animal",
+      "polish": "zwierzę"
+    },
+    {
+      "english": "bird",
+      "polish": "ptak"
+    },
+    {
+      "english": "bug",
+      "polish": "błąd"
+    },
+    {
+      "english": "insect",
+      "polish": "insekt"
+    },
+    {
+      "english": "tree",
+      "polish": "drzewo"
+    },
+    {
+      "english": "flower",
+      "polish": "kwiat"
+    },
+    {
+      "english": "grass",
+      "polish": "trawa"
+    },
+    {
+      "english": "leaf",
+      "polish": "liść"
+    },
+    {
+      "english": "plant",
+      "polish": "roślina"
+    },
+    {
+      "english": "seed",
+      "polish": "nasienie"
+    },
+    {
+      "english": "root",
+      "polish": "korzeń"
+    },
+    {
+      "english": "stem",
+      "polish": "łodyga"
+    },
+    {
+      "english": "branch",
+      "polish": "gałąź"
+    },
+    {
+      "english": "grain",
+      "polish": "ziarno"
+    },
+    {
+      "english": "crop",
+      "polish": "uprawy"
+    },
+    {
+      "english": "harvest",
+      "polish": "żniwa"
+    },
+    {
+      "english": "farm",
+      "polish": "farma"
+    },
+    {
+      "english": "farmer",
+      "polish": "rolnik"
+    },
+    {
+      "english": "field",
+      "polish": "pole"
+    }
+  ]
+}
